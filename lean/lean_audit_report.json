@@ -1,0 +1,342 @@
+{
+  "archive_sha256": "93423875520d17d54362646f8491d51501bdf37d935e663f6853d5e77b56840b",
+  "axioms": {
+    "LiebGap2.Audit.spec_gate_alternating_submodule_dichotomy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_binary_inner_wreaths_a16_a18": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_binary_parity_orthogonality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_clifford_coset_averaging": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_cubic_operator_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_dihedral_nine_spaces_and_a4_rigidity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_dominance_hierarchy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_exact_witnesses_and_tetrahedron": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_finite_catalogue_and_certificates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_fourier_matrix_positivity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_giant_kernel_structural_theorems": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_nonsplit_base_capacity_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_parity_class_power_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_removing_invariant_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.spec_gate_split_support_holder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.Audit.verified_bundle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.alternating_submodule_dichotomy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.binary_inner_wreaths_a16_a18": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.binary_parity_orthogonality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.clifford_coset_averaging": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.cubic_operator_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.dihedral_nine_spaces_and_a4_rigidity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.dominance_hierarchy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.exact_witnesses_and_tetrahedron": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.finite_catalogue_and_certificates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.fourier_matrix_positivity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.giant_kernel_structural_theorems": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.nonsplit_base_capacity_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.parity_class_power_mean": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.removing_invariant_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LiebGap2.split_support_holder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "build": {
+    "exit_code": 0,
+    "seconds": 16.69,
+    "warnings": 0
+  },
+  "elapsed_seconds": 699.22,
+  "explicit_audit_targets": [
+    "LiebGap2.Audit.spec_gate_alternating_submodule_dichotomy",
+    "LiebGap2.Audit.spec_gate_binary_inner_wreaths_a16_a18",
+    "LiebGap2.Audit.spec_gate_binary_parity_orthogonality",
+    "LiebGap2.Audit.spec_gate_clifford_coset_averaging",
+    "LiebGap2.Audit.spec_gate_cubic_operator_bounds",
+    "LiebGap2.Audit.spec_gate_dihedral_nine_spaces_and_a4_rigidity",
+    "LiebGap2.Audit.spec_gate_dominance_hierarchy",
+    "LiebGap2.Audit.spec_gate_exact_witnesses_and_tetrahedron",
+    "LiebGap2.Audit.spec_gate_finite_catalogue_and_certificates",
+    "LiebGap2.Audit.spec_gate_fourier_matrix_positivity",
+    "LiebGap2.Audit.spec_gate_giant_kernel_structural_theorems",
+    "LiebGap2.Audit.spec_gate_nonsplit_base_capacity_transfer",
+    "LiebGap2.Audit.spec_gate_parity_class_power_mean",
+    "LiebGap2.Audit.spec_gate_removing_invariant_set",
+    "LiebGap2.Audit.spec_gate_split_support_holder",
+    "LiebGap2.Audit.verified_bundle",
+    "LiebGap2.alternating_submodule_dichotomy",
+    "LiebGap2.binary_inner_wreaths_a16_a18",
+    "LiebGap2.binary_parity_orthogonality",
+    "LiebGap2.clifford_coset_averaging",
+    "LiebGap2.cubic_operator_bounds",
+    "LiebGap2.dihedral_nine_spaces_and_a4_rigidity",
+    "LiebGap2.dominance_hierarchy",
+    "LiebGap2.exact_witnesses_and_tetrahedron",
+    "LiebGap2.finite_catalogue_and_certificates",
+    "LiebGap2.fourier_matrix_positivity",
+    "LiebGap2.giant_kernel_structural_theorems",
+    "LiebGap2.nonsplit_base_capacity_transfer",
+    "LiebGap2.parity_class_power_mean",
+    "LiebGap2.removing_invariant_set",
+    "LiebGap2.split_support_holder"
+  ],
+  "export": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "bytes": 315064802,
+    "decl_counts": {
+      "axiom": 3,
+      "ctors": 992,
+      "def": 9761,
+      "opaque": 30,
+      "quot": 4,
+      "recs": 900,
+      "thm": 33814,
+      "types": 898
+    },
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean_githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "lean_version": "4.35.0",
+    "lines": 5885554,
+    "seconds": 97.67,
+    "sha256": "b938765153251e42d11f7e6e11d965091bdcf65bcc3d5003dd0061f71cd09454",
+    "targets": [
+      "LiebGap2.Audit.spec_gate_alternating_submodule_dichotomy",
+      "LiebGap2.Audit.spec_gate_binary_inner_wreaths_a16_a18",
+      "LiebGap2.Audit.spec_gate_binary_parity_orthogonality",
+      "LiebGap2.Audit.spec_gate_clifford_coset_averaging",
+      "LiebGap2.Audit.spec_gate_cubic_operator_bounds",
+      "LiebGap2.Audit.spec_gate_dihedral_nine_spaces_and_a4_rigidity",
+      "LiebGap2.Audit.spec_gate_dominance_hierarchy",
+      "LiebGap2.Audit.spec_gate_exact_witnesses_and_tetrahedron",
+      "LiebGap2.Audit.spec_gate_finite_catalogue_and_certificates",
+      "LiebGap2.Audit.spec_gate_fourier_matrix_positivity",
+      "LiebGap2.Audit.spec_gate_giant_kernel_structural_theorems",
+      "LiebGap2.Audit.spec_gate_nonsplit_base_capacity_transfer",
+      "LiebGap2.Audit.spec_gate_parity_class_power_mean",
+      "LiebGap2.Audit.spec_gate_removing_invariant_set",
+      "LiebGap2.Audit.spec_gate_split_support_holder",
+      "LiebGap2.Audit.verified_bundle",
+      "LiebGap2.alternating_submodule_dichotomy",
+      "LiebGap2.binary_inner_wreaths_a16_a18",
+      "LiebGap2.binary_parity_orthogonality",
+      "LiebGap2.clifford_coset_averaging",
+      "LiebGap2.cubic_operator_bounds",
+      "LiebGap2.dihedral_nine_spaces_and_a4_rigidity",
+      "LiebGap2.dominance_hierarchy",
+      "LiebGap2.exact_witnesses_and_tetrahedron",
+      "LiebGap2.finite_catalogue_and_certificates",
+      "LiebGap2.fourier_matrix_positivity",
+      "LiebGap2.giant_kernel_structural_theorems",
+      "LiebGap2.nonsplit_base_capacity_transfer",
+      "LiebGap2.parity_class_power_mean",
+      "LiebGap2.removing_invariant_set",
+      "LiebGap2.split_support_holder"
+    ],
+    "total_exported_decls": 46402
+  },
+  "file_count": 26,
+  "forbidden_constructs": 0,
+  "leanchecker-paranoid_from_export": {
+    "exit_code": 0,
+    "output": "Lean default kernel accepts the solution",
+    "seconds": 242.7
+  },
+  "leanchecker_from_export": {
+    "exit_code": 0,
+    "output": "Lean default kernel accepts the solution",
+    "seconds": 161.77
+  },
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "nanoda_bin": {
+    "declarations": 46402,
+    "errors": 0,
+    "exit_code": 0,
+    "output": "axiom propext {a b : Prop} : Iff a b \u2192 Eq a b\n\naxiom Quot.sound.{u} {\u03b1 : Sort u} {r : \u03b1 \u2192 \u03b1 \u2192 Prop} {a b : \u03b1} : r a b \u2192 Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {\u03b1 : Sort u} : Nonempty \u03b1 \u2192 \u03b1\n\nChecked 46402 declarations with no errors",
+    "seconds": 40.7,
+    "threads": 4
+  },
+  "per_file_lines": {
+    "LiebGap2.lean": 5,
+    "LiebGap2/Audit.lean": 444,
+    "LiebGap2/BinaryInnerWreaths.lean": 323,
+    "LiebGap2/Blocks.lean": 149,
+    "LiebGap2/Constituents.lean": 122,
+    "LiebGap2/CubicOperator.lean": 129,
+    "LiebGap2/Dominance.lean": 147,
+    "LiebGap2/DominanceHierarchy.lean": 258,
+    "LiebGap2/Exchange.lean": 146,
+    "LiebGap2/FiniteCertificates.lean": 23,
+    "LiebGap2/FiniteSums.lean": 97,
+    "LiebGap2/FourierPositivity.lean": 104,
+    "LiebGap2/FractionalCover.lean": 117,
+    "LiebGap2/GiantStrips.lean": 86,
+    "LiebGap2/Gram.lean": 202,
+    "LiebGap2/InvariantProjection.lean": 137,
+    "LiebGap2/LiebBlock.lean": 156,
+    "LiebGap2/Main.lean": 59,
+    "LiebGap2/ParityFilter.lean": 280,
+    "LiebGap2/Polarization.lean": 113,
+    "LiebGap2/PositiveType.lean": 194,
+    "LiebGap2/Positivity.lean": 193,
+    "LiebGap2/QuartetsAndWitnesses.lean": 674,
+    "LiebGap2/ReciprocalTransfer.lean": 317,
+    "LiebGap2/SpecGates.lean": 353,
+    "LiebGap2/TraceTests.lean": 234
+  },
+  "source_sha256": {
+    "LiebGap2.lean": "a0f0f9ed20fa023b5c732801b04d5aea2d4b1d4235eb90d682c9f740f0366c81",
+    "LiebGap2/Audit.lean": "c739501ef95945ae228b226c592691d4759e94b614706f267f93e6bbea5f4936",
+    "LiebGap2/BinaryInnerWreaths.lean": "2e0a2f0960a08f79e8ed78c356184b3b24fd53473836265c92280d34dafc635f",
+    "LiebGap2/Blocks.lean": "ac6b693ac9ec228c444b8276121b70c45024e7166916208074999e7b6281792e",
+    "LiebGap2/Constituents.lean": "ce9e82c57745d81406e713ce4175d6218076c2301f6145611c0614126cfa1d47",
+    "LiebGap2/CubicOperator.lean": "7fe2120ac3ec37968d23321bf8e3efce5faef856c899c08502d2ccdec9f43638",
+    "LiebGap2/Dominance.lean": "e4762ffefaa5d1606b19eaecbe7cad437e5b54c886ac27cf42b198591bc63d61",
+    "LiebGap2/DominanceHierarchy.lean": "99c95f531488f4e722fe5e0f58c26523522af3030c221d1875a76a87189220a5",
+    "LiebGap2/Exchange.lean": "f937a25c9375e3643db9a03cd29b2f5c337f7828076538a077853a97cccab849",
+    "LiebGap2/FiniteCertificates.lean": "954b195dc77d0887fa639e8170d70d6cc0496360efb2eae0e4497204dddfc447",
+    "LiebGap2/FiniteSums.lean": "7ba000db6c74db08bacda8c1d4e69917a9913dfc78654ccba61a63676d25a227",
+    "LiebGap2/FourierPositivity.lean": "9fc51f79afe78921c21ae3de49652bc382f58c2418fe601d8f012dd934005212",
+    "LiebGap2/FractionalCover.lean": "966d266d219ea462821ff550c366cacb8049c302913227dad0168944afd438d7",
+    "LiebGap2/GiantStrips.lean": "2eb4769cbd34683578be39de0793a82fdde1e116fcb151a3728d1c6454c359b3",
+    "LiebGap2/Gram.lean": "0f1e4b4fc3eea21234adf2161ff7f46ce40c3a969dcf88263979b8445c851634",
+    "LiebGap2/InvariantProjection.lean": "004cc941cbd3fefc9dc8b34e3ed173d954af5703a00f775fec6e33ce34317809",
+    "LiebGap2/LiebBlock.lean": "fa01fcc4810677f44a8b17282d7f010c58f80a159a8f4aed2a2c98367ce4e442",
+    "LiebGap2/Main.lean": "e1773270953906b4dfdddb016dfa9be357f81cb95eeb0c969ab43612ed810a52",
+    "LiebGap2/ParityFilter.lean": "00563f8802dc2fc3fd0e8f1c2e30022f1787723ea47083605c36d2d949a4f65f",
+    "LiebGap2/Polarization.lean": "8116d5d55497dfa8a55fa2a0bdef348bd3cd254c18cbbfe7b2d2a101f52ed6ea",
+    "LiebGap2/PositiveType.lean": "8b14b023779e33b2a97c2640b6b65e678717c92b7693176199d62ea854983c70",
+    "LiebGap2/Positivity.lean": "e9e24bfac0107e8fa8e9fb1677471bbd6b649a7d2a516aa3d0fb87de5ca5066d",
+    "LiebGap2/QuartetsAndWitnesses.lean": "a2de44f0cbed6e1fbcd0f3683f85aa5663cb56acde3b8e685846450063cb6df6",
+    "LiebGap2/ReciprocalTransfer.lean": "b5ab5c8448fe81d72e0ebc949a870a554602934f0ec3a2450652418385b02168",
+    "LiebGap2/SpecGates.lean": "110ade4fe480839e55cfb4be80936a34c9a879a663ea8d0b6992e1490600061e",
+    "LiebGap2/TraceTests.lean": "979b04b85374d3756552edbec5a1ee2a6df33ffaab423543a1a219a439f1a5e9"
+  },
+  "static_targets": 31,
+  "total_lines": 5062
+}

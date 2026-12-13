@@ -1,0 +1,6 @@
+LiebGap2 leanchecker-paranoid --from-export
+Lean v4.35.0
+Export SHA-256: b938765153251e42d11f7e6e11d965091bdcf65bcc3d5003dd0061f71cd09454
+Exit code: 0
+Seconds: 242.7
+Lean default kernel accepts the solution

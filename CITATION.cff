@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this preprint or its exact-rational verification suite, please cite it as below."
+message: "If you use this preprint, its Lean 4 formalization, or its exact-rational verification suite, please cite it as below."
 type: article
 title: "Imprimitive permanental dominance in small block degrees: giant kernels, nontrivial base characters, and nonsplit extensions"
 abstract: >-
   We prove Lieb's permanental dominance inequality for every character of a transitive imprimitive group with a minimal nonsingleton block of size at least five, for arbitrary block count and arbitrary complex Gram rank. For prescribed block systems, a direct reduction covers ten sizes between five and nineteen, and a separate five-triple argument resolves size fifteen unconditionally. A conditional parity average handles the alternating kernel in degree five via a 3/2 power mean. For triples we prove an operator-level Fourier bound for total translation, closing the entire ternary inner-wreath family at degree eighteen. For eight and nine pairs we prove dominance for all alternating characters and reduce the ten binary local images in degrees sixteen and eighteen to the signed nine-pair inequality under the quadratic square comparison for linked orbits. For quartets we separate the two remaining dihedral tests and upgrade the complex A_4 scalar-line criterion to slope 4/5 mixed with rank-two packets and perturbations of James's tetrahedral matrix. Analytic results include absolute exterior dominance across sizes three through five and fractional-power reciprocal dominance at exponents at least 99/50 for all sizes at least three.
-version: "2.0.0"
+version: "2.1.0"
 date-released: "2026-12-13"
 license: MIT
 authors:
@@ -24,3 +24,4 @@ keywords:
   - "wreath products"
   - "Clifford theory"
   - "Bargmann-Fock space"
+repository-code: "https://github.com/zxcipo753/lieb-imprimitive-giant-kernel-nontrivial-characters"

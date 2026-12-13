@@ -15,7 +15,7 @@ DISCLOSURE = (
     "Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical "
     "framework and proof strategy, and take responsibility for the content of the paper. "
     "An AI assistant (Antigravity) contributed to proof exploration, verification scripting, "
-    "and manuscript drafting."
+    "Lean 4 formalization, and manuscript drafting."
 )
 AUTHORS = (
     ("Peng", "Qian", "0009-0009-2486-2485"),
@@ -28,7 +28,7 @@ FORBIDDEN = re.compile(
     re.IGNORECASE,
 )
 NO_PDF_IDENTIFIERS = re.compile(
-    r"orcid|000[09]-\d{4}-|\bv\d+\.\d+\.\d+|\b(?:release|version)\s+\d+|\bfirst edition|Lean\s*4|nanoda",
+    r"orcid|000[09]-\d{4}-|\bv\d+\.\d+\.\d+|\b(?:release|version)\s+\d+|\b(?:first|second|third|expanded) edition",
     re.IGNORECASE,
 )
 NON_ASCII_CJK = re.compile(r"[\u4e00-\u9fff]")
