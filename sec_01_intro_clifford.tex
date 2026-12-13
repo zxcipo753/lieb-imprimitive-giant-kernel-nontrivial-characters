@@ -1,17 +1,18 @@
 \section{Permanental dominance on a system of blocks}\label{sec:intro-clifford}
 
 Let \(A\) be a positive semidefinite Hermitian matrix of order \(N\) over \(\C\).
+Throughout \(a,b,d\ge1\) denote packet size, packet count and ambient dimension when packets are used. A zero Gram root annihilates all the monomials and the permanent. We dispose of that case before any normalization.
 For \(H\le S_N\) and a nonzero character \(\chi\) of \(H\) write
-\begin{equation*}\label{eq:gmf-def}
+\begin{equation}\label{eq:gmf-def}
  f_A(g)=\prod_{r=1}^N A_{r,g(r)},\qquad
  I_\chi^H(A)=\frac1{\chi(1)}\sum_{g\in H}\chi(g)f_A(g),\qquad
- P(A)=\per A. \tag{I}
-\end{equation*}
+ P(A)=\per A.
+\end{equation}
 Schur's inequality gives \(\det A\le I_\chi^H(A)\)~\cite{Schur1918}.
 Lieb's conjecture~\cite{Lieb1966,Wanless2022} asks for the other bound
-\begin{equation*}\label{eq:pdc-def}
- \PDC_\chi(H)\qquad I_\chi^H(A)\le P(A). \tag{II}
-\end{equation*}
+\begin{equation}\label{eq:pdc-def}
+ \PDC_\chi(H)\qquad I_\chi^H(A)\le P(A).
+\end{equation}
 We write \(\PDC(H)\) for the assertion for all such matrices and all irreducible characters.
 Direct sums give dimension-weighted averages, so all characters are then allowed.
 
@@ -21,16 +22,20 @@ Summing the internal permutations first gives \(\per(\per A_{ij})\), where \(A_{
 
 Classical comparisons for ordinary immanants include the hook and descending-chain inequalities~\cite{JamesLiebeck1987,Heyfron1988,Pate1992LAA}. A uniform operator inequality would immediately give subgroup comparisons by compression, but the permanent-on-top conjecture fails~\cite{Shchesnovich2016}. Our starting point is instead the trace-norm estimate on a single coset~\cite{WuPeng2026TraceTransfer}. Reciprocal changes of metric bound the contribution of a moving packet. At large packet size the permanent of these bounds suffices~\cite{PengWu2026Packets}. The question here is how to keep enough of the character when that estimate alone is unavailable. In particular, for five-letter packets we use the freedom in the \emph{dual} of a sign code to average the two scalar representations.
 
-\subsection{The four results}\label{sec:mainresults}
+The ordinary problem has several distinct comparison orders. Hook inequalities and their extensions are treated in~\cite{Merris1983Hooks,Merris1983Extensions,JohnsonPierce1987}, and further immanant inequalities and surveys in~\cite{Pate1998,Pate1999,Li2026}. The subgroup problem also involves induced characters~\cite{MerrisWatkins1985}. Entrywise nonnegativity of the monomial weights alone gives an immediate estimate, in contrast to the problem of comparing immanants on totally nonnegative matrices~\cite{Stembridge1992,Skandera2021}. Rank one is another special regime~\cite{Rodtes2024}. The spectral question concerning the Schur power matrix goes back to~\cite{BapatSunder1986}.
+
+Results for subgroups at orders five, six and seven~\cite{YuFive,YuSix,McBeeSeven}, for specific affine and projective groups~\cite{YuAffine}, and for primitive groups~\cite{McBeePrimitive,WuPeng2026Primitive} concern actions on the letters. In a block action even a small stabilizer image can occur arbitrarily often. Our task is to control the kernel on \emph{all} these copies, and the character sum on a lift of each top permutation. This distinction is already visible when two packets share a single permutation group acting diagonally.
+
+\subsection{Main results and dependencies}\label{sec:mainresults}
 
 Write \(K\le S_a\wr S_b\), in the action \((i,r)\mapsto(ti,h_i r)\).
 Permutations compose on the left. In these source coordinates the composite of
 \((h,t)\) and \((h',t')\) has local maps \(h_{t'i}h'_i\) and top \(tt'\).
 Write
-\begin{equation*}\label{eq:exact-seq}
+\begin{equation}\label{eq:exact-seq}
  1\longrightarrow D=K\cap S_a^b\longrightarrow K
- \xrightarrow{\ \pi_{\Bcal}\ }T\longrightarrow1 .\tag{III}
-\end{equation*}
+ \xrightarrow{\ \pi_{\Bcal}\ }T\longrightarrow1 .
+\end{equation}
 The block system need not be minimal. For transitive \(K\) let \(L\) denote the image of the setwise stabilizer of a packet on it. It acts transitively there. Choosing frames by transport from one packet puts \(K\) in \(L\wr T\), with all projections \(D_i=\pr_iD\) conjugate and normal in the corresponding \(L\). A giant in degree \(a\ge5\) contains \(A_a\).
 
 \begin{mainthm}[Giant projections]\label{thm:giant}
@@ -48,56 +53,62 @@ Write \(P_X(M)=\per(X^*MX)\), using \(X\) also for an individual list when speci
 \end{gather*}
 Here and throughout, moduli and powers with a circle are entrywise.
 Let \(W_a(b)\) denote the assertion \(\per W\le P(A)\) at the indicated sizes.
-We distinguish two additional hypotheses in the block classification.
+We use the following three named hypotheses. Each is a statement in every ambient dimension.
 \begin{description}[leftmargin=5.4em,style=multiline]
-\item[\((\Wsmall)\)] \(W_3(4), W_3(5)\) and \(W_4(4)\).
-These are the indicated instances of Recorded Comparisons 4.1 and 4.3 of~\cite{PengWu2026Packets}, where the Bernstein computations are described. We keep them as premises. Orthogonal padding gives smaller counts.
-\item[\((\Qt)\)] \(\per(W^{\circ2})\le P(A)^2\) for quadratic packets of arbitrary count and rank.
+\item[\((\Qt)\)] \(\per(W^{\circ2})\le P(A)^2\) for quadratic packets of arbitrary count.
+\item[\((\Wthree)\)] \(W_3(5)\).
+\item[\((\Wfour)\)] \(W_4(5)\).
 \end{description}
+The last two comparisons are recorded in~\cite[Recorded Comparison 4.3]{PengWu2026Packets}. Orthogonal padding gives smaller counts. We keep \((\Qt)\) explicit throughout, without invoking Lemma 6.16 of~\cite{PengWu2026Reduction}. The quartic hypothesis is used for separate four-letter tests only.
 
 \begin{mainthm}[Local actions and block degrees]\label{thm:local}
-Let \(K\) be transitive with \(5\le a\le19\).
-If the local action is primitive, then \(\PDC(K)\). This includes the \(90\) non-giant primitive actions up to permutation equivalence. For arbitrary transitive local image, \(\PDC(K)\) holds in the ten degrees
+Every transitive imprimitive \(K\) with a minimal nonsingleton block of size \(a\ge5\) satisfies \(\PDC(K)\). For \(5\le a\le19\) this includes the \(90\) non-giant primitive local actions up to permutation equivalence. For a specified block system without minimality the direct reduction covers the sizes
 \[
  5,\ 6,\ 7,\ 8,\ 9,\ 10,\ 11,\ 13,\ 17,\ 19 .
 \]
-With \((\Wsmall)\) and \((\Qt)\) the list becomes
-\[
- 5,\ 6,\ 7,\ 8,\ 9,\ 10,\ 11,\ 12,\ 13,\ 14,\ 15,\ 17,\ 19 .
-\]
-In this latter assertion the only outstanding families have minimal inner cell size \(c\) and cell count \(t\) equal to \((2,8)\) at \(16\), or \((2,9),(3,6)\) at \(18\), with the local images specified in \refsec{sec:inner}.
+The hypothesis \((\Qt)\) suffices at \(12,14\). At \(15\) the direct exposure uses \((\Wthree)\) only for five triples. Theorem~\ref{thm:triples} treats these separately without this hypothesis. The ternary six-cell test at \(18\) is settled. Under \((\Qt)\) the remaining binary tests for these two degrees together are equivalent to
+\begin{equation}\label{eq:nine}
+  \per[\,\per A_{ij}\,]_{i,j=1}^9\le\per A
+  \qquad\text{for nine pairs.}
+\end{equation}
+For \(a\ge20\) the minimal-block assertion uses~\cite[Theorem 11.1 and Proposition 2.4]{PengWu2026Packets}.
 \end{mainthm}
 
 \begin{mainthm}[Reciprocal estimates]\label{thm:rec}
 In degrees \(2\le a\le19\), for every \(b\) and every rank,
 \begin{gather*}
  \per(W^{\circ p})\le P(A)^p\quad(p\ge p_a),\\
- (p_2,p_3,p_4,p_5)=(49/20,2,9/5,7/4),\qquad p_6=\cdots=p_{19}=17/10 .
+ (p_2,p_3,p_4,p_5)=(12/5,99/50,9/5,7/4),\qquad p_6=\cdots=p_{19}=17/10 .
 \end{gather*}
-The comparison at \(p=1\) holds in the joint ranks of Table~\ref{tab:rank}, and in every dimension for rank-one packets when \(a\ge3\). It also holds if the graph of positive off-diagonal entries has maximum degree at most two for \(a\ge5\), or three for \(a\ge19\). In the normalized kernel one can leave a matching unrestricted and cap the other entries as in Table~\ref{tab:cap}, with the comparison at \(p=1\) for the resulting kernel.
+In particular \(p\ge99/50\) suffices for all \(a\ge3\), using input H below at \(a\ge20\). Table~\ref{tab:frac} gives further exponents down to \(13/10\) at \(a=19\). A distribution on pointwise bases of the packet action with inclusion probabilities at most \(4/15\) also suffices to transfer dominance from kernel to group in sizes three through nineteen by Theorem~\ref{thm:capacity}. The comparison at \(p=1\) holds in the joint ranks of Table~\ref{tab:rank}, and in every dimension for rank-one packets when \(a\ge2\). It also holds if the graph of positive off-diagonal entries has maximum degree at most two for \(a\ge5\), or three for \(a\ge19\). In the normalized kernel one can leave a matching unrestricted and cap the other entries as in Table~\ref{tab:cap}, for every \(0\le z\le z_{\rm table}\) (a dash makes no assertion), with the comparison at \(p=1\) for the resulting kernel.
 \end{mainthm}
 
 \begin{mainthm}[Exterior and scalar comparisons]\label{thm:ext}
 For every \(a\ge2\), \(\per G^-\le\per E\le P(A)\).
 For \((a,p)=(3,2),(4,3/2),(5,3/2)\), one has \(\per L_p\le P(A)\), including the simultaneous enlargements in \refsec{sec:colors}.
 For \(a=2,3,4\) and \(D=S_a^b\), all types with no trivial local factor satisfy \eqref{eq:pdc-def}. For \(D=A_3^b\) every type satisfies it. The quartic line conditions and small-code formulas are given in \refsec{sec:small}. For arbitrary tops, adjoining one fixed packet embeds any trivial-sector instance into a mixed type and preserves both sides of \eqref{eq:pdc-def}.
+For the individual dihedral and complex alternating lines see \refsec{sec:quart}.
+
 \end{mainthm}
 
 \paragraph{Why five letters suffice.}
 A nontrivial normal projection for a giant \(L\) contains \(A_5\).
 On a scalar orbit of size \(m\ge5\) supporting its own alternating top, the sign code either contains the supported even space or projects to constants. In the first case an invariant weight is trivial on that space, so the Fourier words are constant on the orbit. In the second the dual contains the supported even space. Conditioning on its cosets costs the power mean of order \(m/(m-1)\le5/4<3/2\), covered by Theorem~\ref{thm:ext}. Linked orbits use two copies. Thus Theorem~\ref{thm:giant} needs neither the five-letter scalar maximum nor an assumption on the uniform-sign sum~\eqref{eq:g17}. If \(D=1\), one letter in each of \(b-1\) blocks determines a permutation, and \(99(b-1)\le25(5b)\) gives absolute dominance for \(b\ge2\). Finally a transitive group of prime degree is primitive. The other three local actions are exactly the three degree-five entries of Theorem~\ref{thm:local}. This accounts for every transitive system of five-letter blocks.
 
+\paragraph{What remains after the top reduction.}
+For triples the residual sum is a Fourier matrix on \(S_3\), even for many independent alternating top factors. Theorem~\ref{thm:cubicoperator} bounds it before taking a trace. For pairs a changed metric controls a positive combination of class functions. Theorem~\ref{thm:eightnine} treats both halves of every split alternating character, and Theorem~\ref{thm:ten} separates five settled local images from five symmetric-top tests. For quartets the corresponding obstructions are two signed dihedral permanents and one oriented alternating permanent. Theorems~\ref{thm:dih} and~\ref{thm:aline} give these reductions and allow a mixture of low ranks, a diagonal slope \(4/5\) and higher-rank perturbations of the James configuration.
+
 \begin{table}[htbp]
 \centering\small
-\caption{Classification by the size of a block. The primitive indices are those of the non-giant actions in \textsc{PrimGrp}~\cite{PrimGrp2023}. Every such entry and every giant local image in degrees \(5\)--\(19\) satisfies dominance. The third column lists all proper minimal inner cell sizes. The last column records sufficient inputs for the indicated refinements. At \(t=4\) one can also use solvability as in \refsec{sec:inner}.}
+\caption{Classification by the size of a block. The primitive indices are those of the non-giant actions in \textsc{PrimGrp}~\cite{PrimGrp500,GAP4161}. Every such entry and every giant local image in degrees \(5\)--\(19\) satisfies dominance. The third column lists all proper minimal inner cell sizes. The last column records sufficient inputs for the indicated refinements. Here \(h=a/c\) counts inner cells.}
 \label{tab:frontier}
 \begin{tabularx}{\linewidth}{@{}r c l Y@{}}
 \toprule
 \(a\)& Primitive indices & Inner sizes \(c\)& Conclusion or extra input\\
 \midrule
 2 & --- & --- & Binary code and signed tests\\
-3 & --- & --- & Cubic translation tests\\
-4 & --- & 2 & Quartic tests and the dihedral grouping\\
+3 & --- & --- & Total translation bounded as an operator\\
+4 & --- & 2 & Dihedral and alternating line tests\\
 \midrule
 5 & \(1\)--\(3\)& --- & All\\
 6 & \(1\)--\(2\)& \(2,3\)& All\\
@@ -106,13 +117,13 @@ On a scalar orbit of size \(m\ge5\) supporting its own alternating top, the sign
 9 & \(1\)--\(9\)& \(3\)& All\\
 10 & \(1\)--\(7\)& \(2,5\)& All\\
 11 & \(1\)--\(6\)& --- & All\\
-12 & \(1\)--\(4\)& \(2,3,4,6\)& \(\Qt\) for \(c=2\), \(\Wsmall\) for \(c=3,4\)\\
+12 & \(1\)--\(4\)& \(2,3,4,6\)& \((\Qt)\) for \(c=2\). For \(c=3,4\) use solvability\\
 13 & \(1\)--\(7\)& --- & All\\
-14 & \(1\)--\(2\)& \(2,7\)& \(\Qt\) for \(c=2\)\\
-15 & \(1\)--\(4\)& \(3,5\)& \(\Wsmall\) for \(c=3\)\\
-16 & \(1\)--\(20\)& \(2,4,8\)& Binary candidates with \(t=8\)\\
+14 & \(1\)--\(2\)& \(2,7\)& \((\Qt)\) for \(c=2\)\\
+15 & \(1\)--\(4\)& \(3,5\)& \((\Wthree)\) for \(c=3\) by direct exposure. Also unconditional by Theorem~\ref{thm:triples}\\
+16 & \(1\)--\(20\)& \(2,4,8\)& \((\Qt)\) and the eight-pair test for \(c=2\). Solvable for \(c=4\)\\
 17 & \(1\)--\(8\)& --- & All\\
-18 & \(1\)--\(2\)& \(2,3,6,9\)& Binary \(t=9\) or cubic \(t=6\) candidates\\
+18 & \(1\)--\(2\)& \(2,3,6,9\)& \((\Qt)\) and \eqref{eq:nine} for \(c=2\). All for \(c=3\)\\
 19 & \(1\)--\(6\)& --- & All\\
 \bottomrule
 \end{tabularx}
@@ -120,22 +131,26 @@ On a scalar orbit of size \(m\ge5\) supporting its own alternating top, the sign
 
 \subsection{Inputs and scope of the proofs}\label{sec:inputs}
 
-For clarity, a \emph{vector} bound means that \(\sum_{g\in H} f_A(g)\rho(g)\preceq P(A)I\) for every unitary representation. An \emph{absolute} bound means \(\sum_{g\in H}|f_A(g)|\le P(A)\). These imply ordinary trace dominance in succession. We use the following results in their indicated actions.
+For clarity, a \emph{vector} bound means that \(\sum_{g\in H} f_A(g)\rho(g)\preceq P(A)I\) for every unitary representation. An \emph{absolute} bound means \(\sum_{g\in H}|f_A(g)|\le P(A)\). Thus \(\text{absolute}\Rightarrow\text{vector}\Rightarrow\text{normalized trace}\), by the triangle inequality and then by taking traces. We use the following results in their indicated actions.
 
 \begin{description}[leftmargin=2.3em,style=multiline]
 \item[O] Theorems 1.1 and 1.2 of~\cite{PengWu2026SnAn} give trace dominance for \(S_d,A_d\), including both split constituents separately. Theorems A and B of~\cite{WuPeng2026Primitive} give it for non-giant primitive groups, and absolute dominance there except for \(\PGL_2(5),\ASL(3,2),\PGammaL_2(8)\) in degrees \(6,8,9\).
-We use the solvable vector theorem of~\cite[Theorems 1 and 2]{PengWu2026Solvable}, with the usual completeness input for the primitive solvable catalogue below degree \(512\). We use the primitive library~\cite{PrimGrp2023} up to permutation equivalence.
+We use the solvable vector theorem of~\cite[Theorems 1 and 2]{PengWu2026Solvable}, with the usual completeness input for the primitive solvable catalogue below degree \(512\). We use the primitive library~\cite{PrimGrp500,GAP4161} up to permutation equivalence.
 \item[C] For a nonnegative symmetric kernel, a squared frame constant \(F\) means
-\begin{equation*}\label{eq:frame}
- L(X,Y)^2\le F\prod_{y\in Y} y^*M_Xy,\qquad M_X=XX^*,\quad C_n=(n!)^2/n^n .\tag{1}
-\end{equation*}
+\begin{equation}\label{eq:frame}
+ L(X,Y)^2\le F\prod_{y\in Y} y^*M_Xy,\qquad M_X=XX^*,\quad C_n=(n!)^2/n^n .
+\end{equation}
 The physical diagonal means entries \(P_i=P_{X_i}(I)\).
 For size \(6\le n\le19\), with that diagonal and \(L\le W\) off diagonal, \(F=1\) suffices for \(\per L\le P(A)\), as does \(F=C_c^h\) for \(n=ch,\ c,h\ge2,\ (c,h)\ne(3,2)\)~\cite[Theorem 25.1]{PengWu2026Packets}. We also use its fixed-color comparison for the split \(A_5(311)\) and its moving maximum for the \(115\) distinct nonscalar transpose pairs in degrees \(5\)--\(12\), with O.
 \item[S] Theorems 8.1 and 12.1 of~\cite{PengWu2026Packets} give \(\per B\le P\) for \(a\ge5\). Theorems 26.1 and 28.5 with Appendix M give \(\per\max(B,E)\le P\) for \(a\ge6\). For the two quartic lines see \S25, Part 8 and \S26, Part 7 there. For \(b\le7\), Theorem 13.1 gives \(\per G^+\le P\) at \(a\ge3\), and Theorem 28.1 with Appendix A gives it at \(a=2\) by orthogonal padding.
 \item[H] From~\cite[Theorems 4.4, 11.1, 24.1 and 27.2]{PengWu2026Packets} we use \(W_2(b)\) through five, \(W_a(b)\) from size \(a=20\) at all counts, the pair constants in \eqref{eq:b1} and the local hybrid comparisons below. For a primitive non-giant \emph{top} of degree \(b\ge5\) use~\cite[Main Theorem A]{WuPeng2026NonGiantTop}, abbreviated NG, which bounds the sum of products of \(W\) over that top for \(a\ge2\). For \(b=2,3,4\) the matching bounds of~\cite{WuPeng2026TraceTransfer} use pair coefficients \(1,5,5\), respectively. We recover them in \refsec{sec:rank} and Lemma~\ref{lem:four}.
 \item[Q] For \(p\ge99/25\) use \(\inf_{z>0}\prod_i\sum_j|A_{ij}|^p z_j/z_i\le P(A)^p\) and the absolute bound for a transitive action of degree \(N\) with a pointwise base of size \(k\) satisfying \(99k\le25N\)~\cite[Theorem 2.6]{PengWu2026Packets}. In particular \(p=4\) is available. This input is distinct from \((\Qt)\).
 \end{description}
-The exterior comparison is proved in \refsec{sec:nontrivial-base-chars} and Appendix~\ref{app:area}, including the analytic inequalities used there. The reciprocal square follows in sizes \(3\)--\(19\) from Theorem~\ref{thm:rec}. Theorem~\ref{thm:square} gives a second proof for cubic packets, explains the doubled frames, and uses the degree-twenty comparison for doubled lists of size at least twenty. The single-letter square follows from the exterior result. Neither \((\Qt)\) nor \((\Wsmall)\) enters Theorem~\ref{thm:giant} or the primitive rows of Theorem~\ref{thm:local}. In the three additional degrees \((\Qt)\) is used only for synchronizing repeated alternating top factors of degrees six and seven on binary packets. We identify its use in more general binary orbit joins separately.
+The exterior comparison is proved in \refsec{sec:nontrivial-base-chars} and Appendix~\ref{app:area}, including the analytic inequalities used there. The reciprocal square follows in sizes \(3\)--\(19\) from Theorem~\ref{thm:rec}. Theorem~\ref{thm:square} gives a second proof for cubic packets, explains the doubled frames, and uses the degree-twenty comparison for doubled lists of size at least twenty. The single-letter square follows from the exterior result. None of the three hypotheses enters Theorem~\ref{thm:giant} or the primitive rows of Theorem~\ref{thm:local}. At twelve and fourteen \((\Qt)\) is used only for synchronizing repeated alternating top factors of degrees six and seven on binary packets. We identify its use in more general binary orbit joins separately.
+The exterior statement was recorded for all \(a\ge2\) in~\cite[\S3.1, Recorded Comparison 3.2, (18)]{PengWu2026Packets}. At two, Theorem 2 of~\cite{PengWu2026Pairs} gives the stronger bound
+\(\per E\le D_A^{1/200}P^{199/200}\le P\), where \(D_A=\prod_r A_{rr}\). It already settles the all-sign sector of \(S_2^b\) for every top. From six onwards the maximum estimate in S suffices. The new unrestricted exterior degrees are \(3,4,5\). We give a common proof for all \(a\ge2\).
+
+For the primitive catalogue we use the list in~\cite[Proposition 27.1]{PengWu2026Packets}. Its Lemma 2.3 and Proposition 2.4 give the kernel reduction, and Theorems 24.1, 25.1(iii)--(iv) and 27.2 supply the local estimates. Here we verify the simultaneous subkernel condition and combine it with Theorem~\ref{thm:giant}. The nonscalar count of \(885\) in degrees \(13\)--\(19\) is also covered by~\cite[Proposition 7.7]{PengWu2026Reduction}. Appendix~\ref{app:frames} gives a separate three-class proof with explicit damping and independent interval certificates.
 
 \subsection{Symmetric products and the block inequality}\label{sec:fock}
 Use inner products linear in the second variable. For any ordered list \(X\) put
@@ -152,10 +167,12 @@ For a list of length \(n\), \(P_X(I)/n!\) is the squared norm of the symmetric p
 \((N!)^{-1/2}\sum_\sigma e_{\sigma(1)}\otimes\cdots\otimes e_{\sigma(N)}\), and the difference of ordered tensor powers telescopes into positive tensor products.
 
 Write \(M_f\) for polynomial multiplication. Its adjoint replaces the monomials by the corresponding derivatives with conjugated coefficients. Leibniz's rule gives
-\begin{equation*}\label{eq:r1}
- M_f^*M_f=\sum_\alpha M_{\partial^\alpha f}M_{\partial^\alpha f}^*/\alpha! . \tag{R1}
-\end{equation*}
+
+\begin{equation}\label{eq:r1}
+ M_f^*M_f=\sum_\alpha M_{\partial^\alpha f}M_{\partial^\alpha f}^*/\alpha! .
+\end{equation}
 Indeed a derivative \(\partial^\beta\) differentiating the multiplier \(\alpha\) times has coefficient \(\binom\beta\alpha\) on each side. For homogeneous \(f\) the top derivatives contribute \(\|f\|^2I\). Thus \(P_{S\cup U}\ge P_S P_U\) and \(R_{S\cup U}\ge R_S R_U\) on disjoint sets. This \emph{cut} can be made on arbitrary root subsets. In particular \(1\le P_i\le a!\).
+For the block and product inequalities see~\cite{Marcus1964,Djokovic1969,MarcusMinc1965,Pate1981,Pate1982}. The multiplication identity belongs to the theory of symmetric tensor products and polynomial norms~\cite{Neuberger1974,Reznick1993,Pate2008Neuberger}. The analogous determinant comparisons originate in a different direction of the block inequality~\cite{Thompson1961}.
 
 Symmetric and exterior projection give positive Gram matrices \(G^\pm\). Apply Cauchy--Schwarz in reciprocal metrics, then Hadamard's determinant inequality and the cut in each metric. This gives
 \[
@@ -167,17 +184,17 @@ Inversion interchanges the two lists. Enlarging the ambient space leaves \(W\) u
 
 \subsection{Mixed Fourier matrices and inertia}\label{sec:fourier}
 For a unitary representation \(\pi\) of \(H\le S_n\) of degree \(f\) put
-\begin{equation*}\label{eq:fourier-block}
+\begin{equation}\label{eq:fourier-block}
  \FitDisplay{K_\pi(C)=\sum_{g\in H}\pi(g)f_C(g),\qquad
  m_\pi(X)=\tr K_\pi(X^*X)/f,\qquad
- L_\pi(X,Y)=\|K_\pi(X^*Y)\|_{\HS}/f.}\tag{F}
-\end{equation*}
+ L_\pi(X,Y)=\|K_\pi(X^*Y)\|_{\HS}/f.}
+\end{equation}
 
 \begin{lemma}[Fourier positivity]\label{lem:fourier-pos}
 The blocks \(K_\pi(X_i^*X_j)^{\mathsf T}\) form a positive semidefinite matrix. In particular \(K_\pi(X^*X)\succeq0\) and
-\begin{equation*}\label{eq:fourier-cs}
- L_\pi(X,Y)\le f^{-1}\|K_\pi(X^*Y)\|_1\le\sqrt{m_\pi(X)m_\pi(Y)}, \tag{2}
-\end{equation*}
+\begin{equation}\label{eq:fourier-cs}
+ L_\pi(X,Y)\le f^{-1}\|K_\pi(X^*Y)\|_1\le\sqrt{m_\pi(X)m_\pi(Y)},
+\end{equation}
 where \(\|\cdot\|_1\) is trace norm. If the character has ordinary dominance, then \(m_\pi(X)\le P_X(I)\) and \(L_\pi(X,Y)\le W(X,Y)\).
 \end{lemma}
 \begin{proof}
@@ -188,19 +205,20 @@ Expanding \(Z_X^*Z_Y\) and replacing \(g\) by \(g^{-1}\) gives \(K_\pi(X^*Y)^{\m
 Also \(\|Z_X\|_{\HS}^2=fm_\pi(X)\). The last assertion follows on replacing \(X,Y\) by \(M^{1/2}X,M^{-1/2}Y\), which leaves the mixed Gram fixed, and taking the infimum.
 \end{proof}
 
-The nonsplit coset estimate of~\cite[Theorem 1]{WuPeng2026TraceTransfer}, also~\cite[Theorem 2.8]{PengWu2026Packets}, will be used with an invariant complement. If \(J\) fixes the visible packets setwise, is the kernel of their permutation action, and has dominance, then for a lift \(u\) of \(t\) and a unitary representation \(\rho\) of degree \(f\),
-\begin{equation*}\label{eq:nonsplit-coset}
+The scalar coset estimate appears in~\cite[(2.4)]{WuPeng2026TraceTransfer} and~\cite[Theorem 2.8, (14)]{PengWu2026Packets}. We need the trace-norm form with an invariant complement. If \(J\) fixes the visible packets setwise, is the kernel of their permutation action, and has dominance, then for a lift \(u\) of \(t\) and a unitary representation \(\rho\) of degree \(f\),
+\begin{equation}\label{eq:nonsplit-coset}
  \frac1f\Big\|\sum_{k\in J}f_A(uk)\rho(uk)\Big\|_1
- \le P_{\rm complement}\prod_i W_{i,ti} .\tag{3}
-\end{equation*}
+ \le P_{\rm complement}\prod_i W_{i,ti} .
+\end{equation}
 We prove this in \refsec{sec:sync}, with the complementary case made explicit in \refsec{sec:hybrid}.
+The next averaging argument is the form of Clifford theory~\cite{Clifford1937} used throughout.
 
 \begin{proposition}[Clifford averaging]\label{prop:clifford-reduction}
 Let \(\chi\in\Irr(K)\), \(D\triangleleft K\), and let \(\theta\) be a constituent of \(\chi|_D\). For \(J=I_K(\theta)\) there is a unique \(\psi\in\Irr(J)\) above \(\theta\) inducing \(\chi\). For left coset representatives \(g_jJ\), \(r=[K:J]\), and \(P_ge_i=e_{gi}\),
-\begin{equation*}\label{eq:clifford-avg}
+\begin{equation}\label{eq:clifford-avg}
  I_\chi^K(A)=\frac1r\sum_{j=1}^r I_{{}^{g_j}\psi}^{{}^{g_j}J}(A)
- =\frac1r\sum_{j=1}^r I_\psi^J(P_{g_j}^* A P_{g_j}). \tag{4}
-\end{equation*}
+ =\frac1r\sum_{j=1}^r I_\psi^J(P_{g_j}^* A P_{g_j}).
+\end{equation}
 In particular \(\PDC_\psi(J)\) implies \(\PDC_\chi(K)\).
 \end{proposition}
 \begin{proof}

@@ -1,11 +1,11 @@
 \section{Reciprocal comparisons in small degrees}\label{sec:reciprocal-small-a}
 
 In this section \(n=a\), \(d\) is the joint dimension, and \(F_n=C_n=(n!)^2/n^n\).
-We prove Theorem~\ref{thm:rec}. Two estimates play different roles. The one-slot density controls isolated pairs, whereas the growth of moments on a star controls a row with many small entries. A matching argument joins these estimates when the entrywise exponent changes. For the capped comparison we retain the strongest disjoint pairs in a separate matrix.
+We prove Theorem~\ref{thm:rec}. Two estimates play different roles. The one-slot density controls isolated pairs, whereas the growth of moments on a star controls a row with many small entries. A matching argument joins these estimates when the entrywise exponent changes. For the capped comparison we retain the strongest disjoint pairs in a separate matrix. We first establish the exponent bounds \(49/20,2,9/5,7/4,17/10\) in successive degrees \(2,3,4,5,6\)--\(19\). The second argument in \refsec{sec:fractional} sharpens the first two and also gives a direct capacity comparison.
 
 \begin{table}[htbp]
 \centering
-\caption{Sufficient joint ranks \(d_{\max}\) for \(\per W\le P\). The angular estimate starts at \(b_0\).}\label{tab:rank}
+\caption{Joint rank thresholds \(d_{\max}\) for \(\per W\le P\). These are outputs of this method. The angular estimate starts at \(b_0\).}\label{tab:rank}
 \begin{tabular}{@{}lrrrrrrr@{}}\toprule
 \(n\)&\(2,3\)&4&\(5\)--\(6\)&\(7\)--\(10\)&\(11\)--\(14\)&\(15\)--\(17\)&\(18\)--\(19\)\\
 \midrule
@@ -16,31 +16,32 @@ We prove Theorem~\ref{thm:rec}. Two estimates play different roles. The one-slot
 
 \begin{table}[htbp]
 \centering
-\caption{Admissible caps \(z\) in millionths. A dash specifies no bound. For an arbitrary matching, the cap applies only to the other edges.}\label{tab:cap}
+\caption{Matching caps \(z_{\rm table}\) in millionths. Each entry works for every \(0\le z\le z_{\rm table}\). A dash makes no assertion. The first two columns for each size concern the empty matching, using \refsec{sec:cap} and Table~\ref{tab:frac}, respectively. For an arbitrary matching only the other edges are capped.}\label{tab:cap}
 \small
-\begin{tabular}{@{}rrr@{\qquad\qquad}rrr@{}}\toprule
-\(n\)& Empty & Arbitrary & \(n\)& Empty & Arbitrary\\\midrule
-3 & 20 & --- & 12 & 65000 & 34000\\
-4 & 2800 & --- & 13 & 58000 & 35000\\
-5 & 18000 & 100 & 14 & 58000 & 35000\\
-6 & 39000 & 3000 & 15 & 56000 & 35000\\
-7 & 57000 & 12000 & 16 & 56000 & 35000\\
-8 & 64000 & 20000 & 17 & 53000 & 35000\\
-9 & 68000 & 25000 & 18 & 51000 & 35000\\
-10 & 70000 & 30000 & 19 & 51000 & 35000\\
-11 & 70000 & 32000 &  &  & \\
+\begin{tabular}{@{}rrrr@{\qquad}rrrr@{}}\toprule
+\(n\)& First & Refined & Arbitrary & \(n\)& First & Refined & Arbitrary\\\midrule
+3 & 20 & 20 & --- & 12 & 65000 & 79000 & 34000\\
+4 & 2800 & 9500 & --- & 13 & 58000 & 75000 & 35000\\
+5 & 18000 & 36000 & 100 & 14 & 58000 & 74000 & 35000\\
+6 & 39000 & 57000 & 3000 & 15 & 56000 & 71000 & 35000\\
+7 & 57000 & 66000 & 12000 & 16 & 56000 & 69000 & 35000\\
+8 & 64000 & 75000 & 20000 & 17 & 53000 & 67000 & 35000\\
+9 & 68000 & 79000 & 25000 & 18 & 51000 & 63000 & 35000\\
+10 & 70000 & 78000 & 30000 & 19 & 51000 & 63000 & 35000\\
+11 & 70000 & 78000 & 32000 & & & & \\
 \bottomrule\end{tabular}
 \end{table}
 \begin{proposition}[Ranges for the unpowered kernel]\label{prop:range}
-The finite matching test \eqref{eq:r6} and the angular test \eqref{eq:r8} below are individually sufficient. In arbitrary dimension the unpowered comparison holds for \(b\le2\) in all degrees considered here, for \(b\le4\) from degree 5, \(b\le5\) from 10, \(b\le6\) from 12 and \(b\le7\) from 19. It holds for every \(n\ge3\) and every \(b,d\) when each packet separately has rank one. It also holds for every \(b\) when the support graph of \(t\) has maximum degree at most two and \(n\ge5\), or maximum degree at most three and \(n\ge19\).
+The finite matching test \eqref{eq:r6} and the angular test \eqref{eq:r8} below are individually sufficient. In arbitrary dimension the unpowered comparison holds for \(b\le2\) in all degrees considered here, for \(b\le4\) from degree 5, \(b\le5\) from 10, \(b\le6\) from 12 and \(b\le7\) from 19. It holds for every \(n\ge2\) and every \(b,d\) when each packet separately has rank one. It also holds for every \(b\) when the support graph of \(t\) has maximum degree at most two and \(n\ge5\), or maximum degree at most three and \(n\ge19\).
 \end{proposition}
 
 \begin{proposition}[A matching and a cap]\label{prop:cap}
-For every \(b,d\), fix a matching \(F_0\) of packet indices, possibly empty. Form a symmetric matrix \(V\) with diagonal one, keeping \(t_{ij}\) on \(F_0\) and replacing it elsewhere by \(\min(t_{ij},z)\). Then \(\per V\le R\) for the values of \(z\) in Table~\ref{tab:cap}, or smaller. The table entries are in millionths. A dash makes no claim.
+For every \(b,d\), fix a matching \(F_0\) of packet indices, possibly empty. Form a symmetric matrix \(V\) with diagonal one, keeping \(t_{ij}\) on \(F_0\) and replacing it elsewhere by \(\min(t_{ij},z)\). Then \(\per V\le R\) for every \(0\le z\le z_{\rm table}\) in Table~\ref{tab:cap}. The table entries are in millionths. A dash makes no assertion.
 \end{proposition}
-Thus the original comparison holds if all entries are within the first cap or if the edges above the second cap form a matching. No bound on the number of such exceptional pairs is required. The capped kernel is a comparison device. No assertion that it bounds a general coset is used.
+For every \(0\le z\le z_{\rm table}\) the original comparison holds when all edges larger than \(z\) lie in the permitted matching. A dash makes no assertion. The clipped kernel need not majorize individual cosets.
 
 The comparisons are hereditary under restriction of the packet set. Distinct connected components can use different sufficient conditions, by factorization of the nonnegative permanent and the cut. We give no unrestricted unpowered comparison in any of the degrees \(2\)--\(19\). We develop the metric and angular methods of~\cite[\S\S9--11]{PengWu2026Packets}, giving the arguments needed here.
+For binary packets, Corollary 9.1 of~\cite{PengWu2026Packets} and Theorem 4 of~\cite{WuPeng2026NonGiantTop} give the exact two-root formula. Corollary 17.2 of the former gives joint rank at most three even with orthogonal private summands. The square comparison for \(a\ge10\) and its orthogonal doubling proof are in~\cite[Theorem 1.1(iii)]{PengWu2026Packets}. Its Theorem 25.1(i) also permits the doubling argument for \(4\le a\le9\). We isolate the duplicated cubic in \refsec{sec:cover}.
 \FloatBarrier
 
 \subsection{One-slot densities and the two-packet inequality}\label{sec:marginal}
@@ -50,11 +51,11 @@ We use the normalized polynomials of \refsec{sec:fock}. The unpowered comparison
 Let \(q_i=f_{X_i}/\sqrt{P_i}\). Identify \(q_i\) with a unit symmetric tensor \(u_i\) by \(q_i(z)=\langle u_i,z^{\otimes n}\rangle/\sqrt{n!}\), and let \(\rho_i\) be its partial trace over all but one slot. Equivalently its entries are \(\sum_J (u_i)_{kJ}\overline{(u_i)_{lJ}}\). Its trace is one and its support equals the column span. Indeed \(\|\partial_v q_i\|^2=n v^*\rho_i v\) by differentiating the tensor and using the degree \(n-1\) norm. A vanishing derivative implies \(q_i(z+sv)\) is constant in \(s\). If any root has nonzero inner product with \(v\), its highest power of \(s\) has nonzero coefficient as a polynomial in \(z\), a contradiction.
 
 In \eqref{eq:r1} for \(q_i\), derivatives of order \(n-1\) yield the form \(n\sum_l\lambda_l\|\partial_{e_l}f\|^2\) on \(f\), where \(\rho_i=\sum_l\lambda_l e_le_l^*\). Indeed each ordered string of \(n-1\) derivatives gives linear coefficients \(\sqrt{n!}\,\overline{(u_i)_{kJ}}\), and summing ordered strings divided by \((n-1)!\) is the multi-index sum. In particular for \(n\ge2\),
-\begin{equation*}\label{eq:r2}
+\begin{equation}\label{eq:r2}
 \FitDisplay{R_{ij}\ge1+n^2\tr \rho_i\rho_j,\qquad
  t_{ij}\le\tr (\sqrt{\rho_i}\sqrt{\rho_j}),\qquad
- R_{ij}\ge1+\frac{n^2}{\min(n,d)}t_{ij}^2.}\tag{6}
-\end{equation*}
+ R_{ij}\ge1+\frac{n^2}{\min(n,d)}t_{ij}^2.}
+\end{equation}
 Here and below \(R_{ij}=R_{\{i,j\}}\).
 
 We prove the middle inequality. For a source metric \(T\) put \(K=T^{n/2}\). In a tensor of metric eigenvectors the product of the \(n\) eigenvalues of \(T\) is the geometric mean, over distinct slot pairs, of the corresponding products of two \(K\)-eigenvalues. AM--GM and symmetry bound \(P_i(T)/P_i\) by the two-slot expectation of \(K\otimes K\). On a pure two-slot state write a singular value expansion \(\sum_l\sqrt{p_l}\,v_l\otimes w_l\). Cauchy--Schwarz on the terms \(\sqrt{p_l p_j}\langle v_l,Kv_j\rangle\langle w_l,K w_j\rangle\) bounds that expectation by \(\sqrt{B(E)B(F)}\), with \(E,F\) the slot densities and \(B(E)=\tr (\sqrt E K\sqrt E K)\).
@@ -72,31 +73,32 @@ We include the row inequality of Carlen, Lieb and Loss~\cite{CarlenLiebLoss2006}
 Take moduli and normalize the nonzero rows, the zero case being immediate. Among maximizers on the compact product of nonnegative unit spheres maximize the norm of the row sum. With two rows free the bilinear matrix is symmetric nonnegative and has operator norm at most the global maximum \(m>0\), by taking moduli of trial vectors. Equality gives \(Lx=my,\ Ly=mx\). Replacing both rows by \((x+y)/\|x+y\|\) preserves the value and increases the row sum norm unless \(x=y\), since its nonnegative contribution increases by a scalar factor. All rows coincide and AM--GM on their squared entries proves the bound.
 
 Write \(Z=X^*Y,\ M=XX^*,\ F_n=(n!)^2/n^n\). For \(B>0\) the trial \(T=(XB^{-1}X^*+\epsilon I)^{-1}\) gives \(X^*TX\le B\) by singular values of \(XB^{-1/2}\). The other Gram tends to \(Z^*B^{-1}Z\). Therefore
-\begin{equation*}\label{eq:r3}
+\begin{equation}\label{eq:r3}
 \FitDisplay{W(X,Y)^2\le\per B\,\per (Z^*B^{-1}Z)
  \quad\text{and}\quad
- W(X,Y)^2\le F_n\prod_{y\in Y}y^*My .}\tag{R3}
-\end{equation*}
+ W(X,Y)^2\le F_n\prod_{y\in Y}y^*My .}
+\end{equation}
 For the second bound a zero column already settles it. Otherwise divide the columns of \(Z\) by their lengths to form \(U_0\). Choose \(B=(U_0U_0^*)^{1/2}+\epsilon I\). In the limit the normalized second matrix is \((U_0^*U_0)^{1/2}\) by singular values. The limiting row norms squared are the diagonals of \(U_0U_0^*,U_0^*U_0\), respectively. Each list sums to \(n\). Apply the row inequality twice and AM--GM, then restore the column lengths squared.
+In fact the infimum in the first bound of \eqref{eq:r3} equals \(W^2\). For the converse take \(E_0=D^{1/2}X,\ F_0=D^{-1/2}Y,\ B=E_0^*E_0+\epsilon I\). Then \(Z=E_0^*F_0\) and \(E_0 B^{-1}E_0^*\preceq I\). Apply monotonicity, let \(\epsilon\) tend to zero and infimize over \(D\). This proves the identity also for singular lists.
 
 For an \(r\)-dimensional space, \(h\) linear factors with vectors \(v_l\) and \(S>0\),
-\begin{equation*}\label{eq:r4}
+\begin{equation}\label{eq:r4}
 \FitDisplay{P\ge \det S\,(r)_h e^{-hH_{r-1}}\,
- \frac{\prod_l v_l^*Sv_l}{(\tr S/r)^{r+h}} .}\tag{R4}
-\end{equation*}
+ \frac{\prod_l v_l^*Sv_l}{(\tr S/r)^{r+h}} .}
+\end{equation}
 Here \(P\) is their joint permanent, \((r)_h=(r+h-1)!/(r-1)!\), \(H_k=\sum_{l=1}^k1/l\). Substitute \(z=S^{1/2}\sqrt{s}\xi\) with uniform complex sphere direction \(\xi\). Integrating \(s^{r+h-1}e^{-s\xi^*S\xi}/(r-1)!\) gives \((r)_h/(\xi^*S\xi)^{r+h}\). A unit angular coordinate has log-square mean \(-H_{r-1}\) by writing it as a Gaussian coordinate divided by the radius. For a gamma square of integer shape \(j\) its log mean increases by \(1/j\) when the shape increases by one, by integration by parts. Apply log Jensen to the angular product and \(\mathbb E\log \xi^*S\xi\le\log(\tr S/r)\). All nonzero linear log terms are integrable by the same gamma calculation. A zero projected factor gives a trivial bound.
 
 \subsection{Matching tests, sparse graphs and bounded dimension}\label{sec:rank}
 
 Let \(C=n^2/\min(n,d)\). For a matching \(M\) of packet indices, \eqref{eq:r1} and \eqref{eq:r2} imply
-\begin{equation*}\label{eq:r5}
-\FitDisplay{R\ge\prod_{ij\in M}(1+C t_{ij}^2).}\tag{R5}
-\end{equation*}
+\begin{equation}\label{eq:r5}
+\FitDisplay{R\ge\prod_{ij\in M}(1+C t_{ij}^2).}
+\end{equation}
 Let \(N_{b,k}\) count permutations with \(\sum_{\text{cycles}}\lfloor\ell/2\rfloor=k\), counting fixed points as cycles of length one. The cycle through the first point gives \(N_{0,0}=1\) and
 \(N_{b,k}=\sum_{\ell=1}^b (b-1)!/(b-\ell)!\, N_{b-\ell,k-\lfloor\ell/2\rfloor}\), with missing entries zero. A sufficient test is
-\begin{equation*}\label{eq:r6}
-\FitDisplay{N_{b,k}\le \binom{\lfloor b/2\rfloor}{k} C^k\qquad(1\le k\le\lfloor b/2\rfloor).}\tag{R6}
-\end{equation*}
+\begin{equation}\label{eq:r6}
+\FitDisplay{N_{b,k}\le \binom{\lfloor b/2\rfloor}{k} C^k\qquad(1\le k\le\lfloor b/2\rfloor).}
+\end{equation}
 For each permutation choose on each cycle a uniform maximum alternating matching. A transposition contributes its edge squared. On a cycle of length \(\ell\ge3\) each edge occurs with probability \(\lfloor\ell/2\rfloor/\ell\). Thus the geometric mean of the squared matching products dominates the cycle product since every weight is at most one. The arithmetic mean is larger still. Conditional on \(k\), under a uniform permutation the chosen matching is uniform by symmetry. In the expansion of \eqref{eq:r5} averaged over uniform maximum matchings the average product on \(k\) edges has coefficient exactly the right side of \eqref{eq:r6}, by the same symmetry. This proves the test.
 
 There is a more efficient version of \eqref{eq:r6}. We give the details because they reduce the rank needed in \eqref{eq:r8}. Let \(M_k\) be the average squared edge product of a uniform \(k\)-matching, with \(M_0=1\). For each cycle type with multiplicities \(m_\ell\), start with mass \(b!/\prod_\ell(\ell^{m_\ell}m_\ell!)\). This counts the ways to list the labels and cut them into cycles, dividing by rotations and permutations of equal length cycles. Let \(k=\sum m_\ell\lfloor\ell/2\rfloor,\ f=m_1,\ r=m_3\). In the following procedure \(k\) also counts each already extracted squared edge once.
@@ -143,18 +145,18 @@ Give the graph edges independent uniform priorities and keep each strict local m
 
 Pad to dimension \(d\) if needed. Set \(T_i=X_iX_i^*/n,\ D=b^{-1}\sum_iT_i,\ p=\tr D^2\). These matrices have trace one. By \eqref{eq:r3} and AM--GM,
 \(W_{ij}\le n!(\tr T_iT_j)^{n/2}\), also on the diagonal. Indeed the mean of the \(n\) target loads is \(n\tr T_iT_j\). Each trace lies in \([0,1]\). The row inequality at size \(b\), followed by AM--GM on the squared row lengths and \(\sum_{ij}\tr T_iT_j=b^2p\), yields
-\begin{equation*}\label{eq:r7}
-\FitDisplay{\per W\le b!(n!)^b p^{b/2}.}\tag{R7}
-\end{equation*}
+\begin{equation}\label{eq:r7}
+\FitDisplay{\per W\le b!(n!)^b p^{b/2}.}
+\end{equation}
 In \eqref{eq:r4} before Jensen with \(S=I\), change the sphere probability density to \(h=d\,\xi^*D\xi\). It has mean one. Jensen on the product divided by \(h\) costs \(\mathbb E h\log h\le\mathbb E h^2-1=(dp-1)/(d+1)\), using \(\log h\le h-1\). Indeed the sphere squared coordinates are independent exponential variables divided by their sum. The change to proportions and sum has Jacobian \(s^{d-1}\), so the proportions have moments \(\prod k_i!/(d)_{\sum k_i}\) by comparing exponential moments. This gives the second moment above in an eigenbasis of \(D\).
 
 The gain in expected log for a unit vector \(x\) is \(x^*Dx-1/d\). Rotate \(x\) to the first coordinate. Phase averaging kills the cross terms. Weighting by \(d|\xi_i|^2\) increases the gamma shape at \(i\) by one and the total shape by one, by the same change of variables. The log mean of \(|\xi_1|^2\) therefore gains \(\mathbf1_{i=1}-1/d\). Sum with diagonal weights of \(D\), then over all \(nb\) roots. The total gain is \(nb(p-1/d)\). The density is bounded and positive almost everywhere, justifying Jensen also for singular \(D\).
 
 Since \(p\ge1/d\) and \(\log(dp)\le dp-1\), a sufficient angular test is
-\begin{equation*}\label{eq:r8}
+\begin{equation}\label{eq:r8}
 \FitDisplay{(2n-d)b(d+1)\ge2d,\qquad
- A_b:=\frac{(d)_{nb}e^{-nbH_{d-1}}d^{b/2}}{(n!)^b b!}\ge1.}\tag{R8}
-\end{equation*}
+ A_b:=\frac{(d)_{nb}e^{-nbH_{d-1}}d^{b/2}}{(n!)^b b!}\ge1.}
+\end{equation}
 Indeed the first condition says \(nb-d/(d+1)\ge bd/2\), sufficient to absorb \(b\log(dp)/2\) from the net gain. For the table, the certificate verifies \(\log A_{b_0}>0\) and
 \[
 \FitDisplay{\log(A_{b_0+1}/A_{b_0})
@@ -192,15 +194,15 @@ The sphere direction of a random complex line gives a uniform real sphere vector
 We call \(\Pi=\max_{\varnothing\ne S}R_S^{1/|S|}\) the pressure. Its role is to bound the growth per packet on every subset of a row. The following bounds apply also to any sublist of a row sorted as \(y_1\ge y_2\ge\cdots\ge0\), with each \(y_i\) possibly decreased from its actual reciprocal entry. Pad by zeros. Use \(X\) for the center, \(P_X=P_X(I)\), \(E\) for the projection onto a padded \(n\)-plane containing \(X\), and \(F=F_n\).
 
 First,
-\begin{equation*}\label{eq:r9}
-\FitDisplay{y_j^2\le \Pi F(5/j)^n .}\tag{R9}
-\end{equation*}
+\begin{equation}\label{eq:r9}
+\FitDisplay{y_j^2\le \Pi F(5/j)^n .}
+\end{equation}
 Tilt the full Gaussian for the first \(j\) leaves to covariance \(I+jM,\ M=XX^*\). Its log density cost is \(j\tr M-\log\det(I+jM)\le jn\), by the Gaussian density and trace. Each root \(v\) gains a log expectation \(\log(1+jv^*Mv)-\gamma\), where \(-\gamma\) is the log mean of an exponential. Use \(1+jv^*Mv\ge jv^*Mv\), \eqref{eq:r3}, and \(P_X\ge1\). Log Jensen yields \(\Pi^j\ge[j^ne^{-n(1+\gamma)}/F]^j\prod_{i\le j}y_i^2\). For the constant, a gamma square \(Y\) of shape 101 has \(\mathbb E(1/Y)=1/100\) by integration. Thus \(H_{100}-\gamma=\mathbb E\log Y\ge\log100\) by Jensen on \(1/Y\). The certificate verifies \(1+H_{100}<\log500\). This proves \eqref{eq:r9}.
 
 We need a determinant bound. For \(0\le L<I\),
-\begin{equation*}\label{eq:r10}
-\FitDisplay{\per L\det(I-L)^{1/2}\le(2/(3\sqrt3))^n .}\tag{R10}
-\end{equation*}
+\begin{equation}\label{eq:r10}
+\FitDisplay{\per L\det(I-L)^{1/2}\le(2/(3\sqrt3))^n .}
+\end{equation}
 Factor \(L(I-L)^{-1}=U_0^*U_0\) with columns \(u\). For successive columns put \(Q=I+\sum uu^*\). The quantity
 \(\det(Q)^{1/2}\int\prod_u |u^*g|^2 e^{-|u^*g|^2}dG(g)\)
 equals \(\per (U_0^*Q^{-1}U_0)/\det(Q)^{1/2}\) on that prefix by whitening. At the end this is the left side by singular values. The next column has squared whitened norm \(v=u^*Q^{-1}u\), so the determinant multiplies by \(1+v\) by a rank-one update. In the direction of the whitened column, phase integration of the squared old polynomial gives a mixture of gamma laws of shapes \(k\ge1\) for the squared radius. For each shape insertion multiplies the quantity by
@@ -219,9 +221,9 @@ Set \(\tau=2/\delta\) to obtain \((\delta+2c)/3\) on the right. This is the mean
 \FitDisplay{P_Y w(X,Y)^{2n}\le\prod_{v\in Y}v^*Sv .}
 \]
 Take the first \(j\) leaves with or without the center, indicated by \(c=1\) or \(0\) respectively. Put \(s=j+c\ge2,\ L_s=(n)_{ns}e^{-nsH_{n-1}}\). Project the numerator of \(R_S\) onto the plane, use \eqref{eq:r4} and the last estimate also for the center with \(w=1\). On the plane \(\tr S=n\) and \(\det S\ge(1+2n)/3^n\) by expanding the eigenvalue product. This gives
-\begin{equation*}\label{eq:r11}
-\FitDisplay{\Pi^s\ge L_s(1+2n)3^{-n}\prod_{i\le j} y_i^{2n}.}\tag{R11}
-\end{equation*}
+\begin{equation}\label{eq:r11}
+\FitDisplay{\Pi^s\ge L_s(1+2n)3^{-n}\prod_{i\le j} y_i^{2n}.}
+\end{equation}
 
 For a second bound put \(P_X\in[p,p']\) and \(v=\tr M^2/n\). A uniform maximum matching of the center roots uses each pair with probability at least \(1/n\). The two-root permanent is \(1+u\) with \(u\) the squared inner product. Averaging the log of the product bound \eqref{eq:r1} and using \(\log(1+u)\ge u\log2\) on \([0,1]\) gives \(\log P_X\ge(v-1)(\log2)/2\), since the sum of the unordered \(u\)'s is \(n(v-1)/2\). Thus take
 \[
@@ -234,10 +236,10 @@ The norm of \(M\) is at most \(\Lambda\). Indeed the deviations of its padded ei
 The second estimate is Jensen on the decreasing convex function \(\log(1+\tau x)/x=\int_0^\tau du/(1+ux)\) with eigenvalue weights \(x/n\).
 
 By \eqref{eq:r3} the product of \(M\)-loads on a leaf is at least \(G=P_X P_Y y_i^2/F\). Its product of squared projected lengths is at least \(G/\Lambda^n\) by \(M\le\Lambda E\), and at least \(P_Y y_i^2/n!\) since the complementary metric limit at identity gives \(P_{EY}\ge P_Y y_i^2\) and tensor projection gives the reverse upper bound by \(n!\) times that length product. Thus the product of \(S\)-loads is at least \(G(\tau+B_0)^n\). Here the geometric mean is superadditive, by dividing each vector by its own geometric mean and applying log concavity with weights proportional to those means. Zero entries follow by continuity. Each center load is at least \(1+\tau\), since a root contributes its own projection to \(M\). Use \eqref{eq:r4} with trace \(n(1+\tau)\), dividing by the packet norms, to get
-\begin{equation*}\label{eq:r12}
+\begin{equation}\label{eq:r12}
 \FitDisplay{\Pi^s\ge L_s\Delta(1+\tau)^{-n(1+j)}p^{j-c}
- \left(\frac{(\tau+B_0)^n}{F}\right)^j\prod_{i\le j}y_i^2 .}\tag{R12}
-\end{equation*}
+ \left(\frac{(\tau+B_0)^n}{F}\right)^j\prod_{i\le j}y_i^2 .}
+\end{equation}
 The exponent \(j-c\) is nonnegative. Either \(\tau=s-1\) or \(\tau=s\) can be used independently on each bin.
 
 \subsubsection{Converting the bounds to row sums}
@@ -251,13 +253,13 @@ For exponent \(p\) and \(0\le\alpha\le1\) put \(Q(x)=1+nx^2\) and \(u(x)=x^p/Q(x
 Here \(p_{\rm low}\) is the lower bin endpoint, distinct from the exponent \(p\). For the second bound minimize over the two trials in each bin, then maximize over bins. Use every \(c\in\{0,1\}\) with \(s=j+c\ge2\). The function \(f(x)=p[x-(\alpha/2)\log Q(e^x)]\) has derivative \(p(1-\alpha n e^{2x}/Q(e^x))\ge0\) and second derivative \(-2p\alpha n e^{2x}/Q(e^x)^2\le0\). Thus \(A_j=j f(x_j/j)\) bounds the transformed log prefix by Jensen. If the prefix contains a zero its log product is \(-\infty\).
 
 Set \(A_0=0\). Start with slopes \(A_j-A_{j-1}\) through \(N\). Merge adjacent increasing slopes into their length-weighted average until they are nonincreasing. Each merge replaces a convex corner by a chord above it, so the resulting slopes \(l_i\) have prefix sums at least the true ones. For any \(v\), the sum of the positive parts of the log entries minus \(v\) is the maximum of the corresponding prefixes minus \(jv\), including \(j=0\), hence at most the same quantity for the slopes. Integrating against \(k^2e^{kv}dv\) from \(-\infty\) to \(+\infty\) gives \(\sum_{i\le N}u(y_i)^k\le\sum_{i\le N} e^{kl_i}\) for \(k=1,2\), because \(\int_{-\infty}^x k^2e^{kv}(x-v)\,dv=e^{kx}\). This also handles zero entries. For the remaining indices \eqref{eq:r9} and the decreasing integral bound give an addition at most
-\begin{equation*}\label{eq:r13}
-\FitDisplay{\frac{2N}{knp-2}\left(e^l F(5/N)^n\right)^{kp/2}.}\tag{R13}
-\end{equation*}
+\begin{equation}\label{eq:r13}
+\FitDisplay{\frac{2N}{knp-2}\left(e^l F(5/N)^n\right)^{kp/2}.}
+\end{equation}
 Write \(h,e\) for the resulting upper bounds for the sum and square sum. One may decrease \(e\) to \(z^ph\) when smaller. A second bound is
-\begin{equation*}\label{eq:r14}
-\FitDisplay{h\le \mathcal C_{n,p} \Pi^{1/n} z^{p-2/n},\qquad \mathcal C_{n,p}=5 F^{1/n}\frac{np}{np-2}.}\tag{R14}
-\end{equation*}
+\begin{equation}\label{eq:r14}
+\FitDisplay{h\le \mathcal C_{n,p} \Pi^{1/n} z^{p-2/n},\qquad \mathcal C_{n,p}=5 F^{1/n}\frac{np}{np-2}.}
+\end{equation}
 Indeed integrate the minimum of \(z^p\) and the \(p/2\) power of \eqref{eq:r9} from zero to infinity. At \(x_0=5(\Pi F/z^2)^{1/n}\) the terms coincide, giving integral \(x_0z^p(1+2/(np-2))\). All applications have \(np>2\).
 
 \subsection{Cofactor bounds and a change of exponent}\label{sec:cofactors}
@@ -270,16 +272,16 @@ Other even polygons still have two colorings. These sums are Gram entries. Use z
 \(\delta=\max(0,1/2-1/D_0)\), as it is \(K/2\) plus a nonnegative diagonal.
 
 Expanding the arrows at \(i\) with exterior row \(x\) and exterior normalized cofactor \(H'\) gives
-\begin{equation*}\label{eq:r15}
+\begin{equation}\label{eq:r15}
 \FitDisplay{Z/Z_{-i}=1+x^T H'x\le 1+(r^2+q)/2,\qquad
- r=\sum x_i,\quad q=\sum x_i^2.}\tag{R15}
-\end{equation*}
+ r=\sum x_i,\quad q=\sum x_i^2.}
+\end{equation}
 Indeed the diagonal is at most one and the other entries at most \(1/2\). For a uniform row-sum bound \(h<1\), a second upper bound is \(1+e/(1-h)\). Each nontrivial cycle through \(i\) leaves an exterior permanent at most \(Z_{-i}\) by restoring loops. Extending its interior to walks gives at most \(\sum_{k\ge0}x^T T^k x\) where \(T\) is the zero-diagonal exterior. Its norm is at most \(h\), by \(2|v_jv_k|\le |v_j|^2+|v_k|^2\).
 
 We detail the shift improvement used by the certificate. Given uniform \(h,e,D_0,\delta\), put \(a_0=1-\delta e>0,\ c_0=3+4a_0\delta\). On each induced set for every \(x\ge0\) one has
-\begin{equation*}\label{eq:r16}
-\FitDisplay{4a_0 x^T H x\le r^2+c_0 q.}\tag{R16}
-\end{equation*}
+\begin{equation}\label{eq:r16}
+\FitDisplay{4a_0 x^T H x\le r^2+c_0 q.}
+\end{equation}
 Induct on the set size from the empty case. With \(t\) the exterior row at \(j\), \(s_j=t^TH't,\ Q_j=x_{-j}^TH'x_{-j}\), expansion gives
 \[
 \FitDisplay{(Hx)_j=(x_j+t^TH'x_{-j})/(1+s_j).}
@@ -304,9 +306,9 @@ The last coefficient in the middle line is at most two, \(2r\sum x_j^3\le2rq^{3/
 \subsubsection{Matching marginals and the change of exponent}
 
 Let \(p_{ij}\) denote directed permutation marginals. Symmetry follows by inversion. If \(m_i=1-p_{ii}\le m\), and the entries of \(V\) are at most one, the off-diagonal \(p_{ij}\) divided by
-\begin{equation*}\label{eq:r17}
-\FitDisplay{g=\min\{3m/2,\ \max(1,7m/6)\}}\tag{R17}
-\end{equation*}
+\begin{equation}\label{eq:r17}
+\FitDisplay{g=\min\{3m/2,\ \max(1,7m/6)\}}
+\end{equation}
 are marginals of an undirected matching, with the zero case interpreted directly.
 
 To show this, degree sums are at most \(m\). For an odd set of size \(j\), the expected number of internal moving arrows is at most \(jm\), so dividing by \(j-1\) costs at most \(3m/2\), or \(7m/6\) when \(j\ge7\). For \(j=3,5\) the cost is also at most one. Indeed if the set is not preserved it has at most \(j-1\) internal arrows. Conditional on preservation the law is the induced permanent law when that event has positive probability. Within that law take two vertices \(i,l\), entry \(t\), exterior rows \(x,y\), exterior cofactor \(H'\) and joint deletion probability \(\delta_{il}\). Expansion gives
@@ -322,16 +324,16 @@ after dropping \(t-1\le0\). Multiply by \(t\) and sum over ordered pairs. The fi
 \((j-1)\sum_i f_i-\sum_i f_i\sum_{k\ne i}(1-V_{ik})\).
 In the second use \((x_k-y_k)^2\le (1-x_k)+(1-y_k)\), \(t\le1\) and \(\delta_{il}\le\min(f_i,f_l)\). Each ordered \(i,k\) allows \(j-2\) choices of \(l\), so the correction is at most \((j-2)/4\) times the subtracted sum. Thus \(j-\sum_i f_i\le(j-1)\sum_i f_i\), proving \(\sum_i f_i\ge1\).
 
-For completeness the matching criterion used here is the following. Nonnegative edge numbers \(x_e\) with vertex sums at most one and \(2x(E(S))\le |S|-1\) on every odd set are matching marginals. Duplicate the graph and connect each vertex to its copy with its deficit from degree one. Now degrees equal one. In a cut with parts \(A,B\) in the two copies, the horizontal contribution dominates the original cut on \(A\triangle B\) edge by edge, and the vertical contribution is the sum of deficits there. An odd cut has weight at least \(|A\triangle B|-2x(E(A\triangle B))\ge1\).
+We use the matching polytope theorem of Edmonds~\cite{Edmonds1965} in the following form. Nonnegative edge numbers \(x_e\) with vertex sums at most one and \(2x(E(S))\le |S|-1\) on every odd set are matching marginals. Duplicate the graph and connect each vertex to its copy with its deficit from degree one. Now degrees equal one. In a cut with parts \(A,B\) in the two copies, the horizontal contribution dominates the original cut on \(A\triangle B\) edge by edge, and the vertical contribution is the sum of deficits there. An odd cut has weight at least \(|A\triangle B|-2x(E(A\triangle B))\ge1\).
 
 On an even loopless multigraph the polytope of nonnegative degree-one weights with all odd cuts at least one is the convex hull of perfect matchings. Here is the induction. It suffices to treat extreme points since each other point can be split along a segment to lower-dimensional faces of this bounded polytope. A unit edge can be removed with its endpoints and restored after induction, as their other weights vanish. If an odd cut of weight one has at least three vertices on each side, contract each side in turn, deleting loops and distinguishing parallel edges. Degrees are preserved and odd cuts lift because the contracted side is odd. Decompose each smaller graph by induction and couple on the unique chosen crossing edge, whose probabilities agree. Joining the two interiors gives the required decomposition. In the remaining case each support vertex has degree at least two in the support. Its incidence columns must be independent, since a dependence could be perturbed slightly in both directions preserving positive edges, degrees and all nontight inequalities. The only tight cuts left are degrees or their complements. Thus the edge count is at most the vertex count and every component is a cycle. Even cycles permit alternating perturbations, and odd components violate the odd cut bound. The empty and two-vertex cases are immediate. Restriction to one copy proves the criterion and hence \eqref{eq:r17}.
 
 \subsubsection{Pressure and the largest edge}
 
-For Theorem~\ref{thm:rec} fix \(p=p_n\) and write \(Z_\alpha\) for the permanent with unit diagonal and off-diagonal entries \(u(t_{ij})\) from \refsec{sec:moments}. Call \(R>1,\ Z_\alpha\ge R^\eta\), \(\eta>0\), a failure. At \(R=1\), \eqref{eq:r1},\eqref{eq:r2} force all off-diagonal entries zero. Begin at \((\alpha,\eta)=(0,p)\). For a least-cardinality failure among subsets of a given family, every nonempty set \(S\) satisfies
-\begin{equation*}\label{eq:r18}
-\FitDisplay{\delta_S=Z_{\alpha,-S}/Z_\alpha\le R_S^{-\eta},\qquad \Pi^\eta\le D_0 .}\tag{R18}
-\end{equation*}
+Let \(\widehat p_n\) denote the first threshold given at the start of this section. Fix \(p=\widehat p_n\) and write \(Z_\alpha\) for the permanent with unit diagonal and off-diagonal entries \(u(t_{ij})\) from \refsec{sec:moments}. Call \(R>1,\ Z_\alpha\ge R^\eta\), \(\eta>0\), a failure. At \(R=1\), \eqref{eq:r1},\eqref{eq:r2} force all off-diagonal entries zero. Begin at \((\alpha,\eta)=(0,p)\). For a least-cardinality failure among subsets of a given family, every nonempty set \(S\) satisfies
+\begin{equation}\label{eq:r18}
+\FitDisplay{\delta_S=Z_{\alpha,-S}/Z_\alpha\le R_S^{-\eta},\qquad \Pi^\eta\le D_0 .}
+\end{equation}
 The complement satisfies the weak inequality by minimality. Use supermultiplicativity and then delete successively the vertices of a set attaining \(\Pi\), using the bound \(D_0\) at each deletion. The same reasoning applies to Proposition~\ref{prop:cap} at \(\eta=1\) for a fixed inherited choice of exceptional matching.
 
 In a least failure at a given stage the derivative of the log permanent satisfies
@@ -341,10 +343,10 @@ In a least failure at a given stage the derivative of the log permanent satisfie
 Differentiate the finite sum and pair the two orientations, then use \eqref{eq:r17} and \eqref{eq:r5}, taking \(m=1-1/D_0\). The log is convex because its second derivative is the variance of the exponents. Thus a step \(\Delta\alpha\ge0\) produces a failure at \(\eta'\le\eta-pg\Delta\alpha\) if positive. Take a least failing subset anew. Only upper bounds on \(\Pi\) and the largest raw edge are carried over. They hold on every subset. The marginal bound is recomputed.
 
 For a lower trial \(x>0\) on the largest edge, let \(v=u(x)\), \(r=(h-v)_+\), \(q=(e-v^2)_+\). Bound the first deletion ratio by \(D_0\) and the second by the smaller bound \(D_1\) from \eqref{eq:r15},\eqref{eq:r16} at \(r,q\), also intersected with \(D_0\). Using \eqref{eq:r18} on this pair gives the necessary test
-\begin{equation*}\label{eq:r19}
+\begin{equation}\label{eq:r19}
 \FitDisplay{Q(x)^\eta\le D_0 D_1,\qquad
- Q(x)^\eta\le \frac{D_0(1-v^2)}{2-D_0}\quad(D_0<2).}\tag{R19}
-\end{equation*}
+ Q(x)^\eta\le \frac{D_0(1-v^2)}{2-D_0}\quad(D_0<2).}
+\end{equation}
 For the second inequality the probability that neither moves is at least \(1-2m+v^2\delta_{ij}\) since the transposition moves both. Rearrange and use \eqref{eq:r18}. The right sides decrease in \(x\) since \(u\) increases. Every strictly excluded trial is an upper bound on all edges. Also \(Q(x)\le\Pi^2\) for actual entries by \eqref{eq:r2}.
 
 Initially \(\Pi^p\le1+\mathcal C_{n,p}^2\Pi^{2/n}\) by \eqref{eq:r14},\eqref{eq:r15} since the actual square sum is at most the squared sum. Here \(\mathcal C_{n,p}\ge1\) in our applications. For instance \(\log n!\ge n\log n-n+1\) by integrating, giving \(5F^{1/n}\ge5ne^{-2+2/n}>1\) for \(n\ge2\). The certificate verifies \(65536^{p-2/n}>2\mathcal C_{n,p}^2\), forcing \(\Pi<65536\). For the raw capped tests it checks the same inequality at \(p=1\) with \(2^{40}\) in place of 65536.
@@ -354,14 +356,19 @@ For termination let \(0<x\le z\) be the actual largest edge, nonzero in a failur
 \FitDisplay{H=\mathcal C_{n,p} e^{l/n} z^{p-2/n},\qquad E=\mathcal C_{n,p} e^{l/n} z^{2p-2-2/n}}
 \]
 bound the row sum and the square sum divided by \(x^2\), respectively. Indeed use \(x\) first in \eqref{eq:r14} and multiply by \(x^p\) for the square sum. Both exponents are positive in the power assertion of Theorem~\ref{thm:rec}. If \(H<1\), returning walks after \eqref{eq:r15} give \(\eta\log(1+nx^2)\le 2 E x^2/(1-H)\) by \eqref{eq:r18}. But \(\log(1+nx^2)\ge nx^2/(1+nz^2)\) by integrating the reciprocal. Thus
-\begin{equation*}\label{eq:r20}
-\FitDisplay{H<1,\qquad 2E(1+nz^2)<n\eta(1-H)}\tag{R20}
-\end{equation*}
-exclude the failure. The exact procedure in \refsec{sec:arith} reaches \eqref{eq:r20} in every claimed degree. This proves the claim at \(p_n\). For larger powers apply monotonicity of the finite sequence norm to the nonnegative permutation products. Explicitly if the \(p_n\)-power sum after dividing products by \(R\) is at most one then each quotient is at most one and the sum only decreases. Since \(\per (W^{\circ p})=(\prod_iP_i)^p\per (w^{\circ p})\), this proves the fractional-power assertion of Theorem~\ref{thm:rec}.
+\begin{equation}\label{eq:r20}
+\FitDisplay{H<1,\qquad 2E(1+nz^2)<n\eta(1-H)}
+\end{equation}
+exclude the failure. The exact procedure in \refsec{sec:arith} reaches \eqref{eq:r20} in every claimed degree. This proves the claim at \(\widehat p_n\). For larger powers apply monotonicity of the finite sequence norm to the nonnegative permutation products. Explicitly if the \(\widehat p_n\)-power sum after dividing products by \(R\) is at most one then each quotient is at most one and the sum only decreases. Since \(\per (W^{\circ p})=(\prod_iP_i)^p\per (w^{\circ p})\), this proves the first set of fractional-power estimates.
 
 \subsubsection{Rank-one packets in unbounded joint rank}
 
-Suppose every packet lies on its own line, represented by a unit vector \(v_i\). Equation \eqref{eq:r3} by projection, or directly a metric equal to identity on the first line and tending to infinity off it, gives \(w_{ij}=|\langle v_i,v_j\rangle|^n\), with the reverse inequality from the mixed permanent. For every \(n\ge3\) we prove the unpowered comparison with no rank or count restriction on these lines.
+Suppose every packet lies on its own line, represented by a unit vector \(v_i\). Equation \eqref{eq:r3} by projection, or directly a metric equal to identity on the first line and tending to infinity off it, gives \(w_{ij}=|\langle v_i,v_j\rangle|^n\), with the reverse inequality from the mixed permanent.
+Let \(C=(v_i^*v_j)\), \(J_r\) be the all-ones matrix and \(Q_r=\per(C\otimes J_r)/(r!)^b\). Increasing one multiplicity from \(r\) to \(r+1\), rotate the corresponding linear form to \(z_1\). Every monomial already has exponent at least \(r\) there. Multiplication increases its squared norm by at least \(r+1\), so \(Q_{r+1}\ge Q_r\) by increasing all multiplicities successively. Hence for \(n\ge2\)
+\begin{equation}\label{eq:rankone}
+ \per(|C|^{\circ n})\le\per(|C|^{\circ2})\le(\per C)^2\le Q_2\le Q_n=R .
+\end{equation}
+The middle steps are the solution of Chollet's inequality~\cite{Chollet1982,Zhang2026,Liu2026Chollet} and Pate's direct-product inequality~\cite{Pate1984}, also noted after Lemma 7A.1 of~\cite{Tubbenhauer2026}. The Gram interpretation goes back to~\cite{MarcusNewman1961}. For \(n\ge3\) we give an independent self-contained argument using the row bounds and a 24-step estimate.
 
 In a least failure write \(x=\max t_{ij}>0\). Since the slot densities are line projections, \eqref{eq:r2} gives
 \(1+9x^{2/3}\le1+n^2x^{2/n}\le\Pi^2\).
@@ -378,7 +385,7 @@ Including the center in the same projection gives the sharper prefix
 \]
 Here \(\binom{n(i+1)}n\) increases with \(n\) by the product formula above. Take \(N=64\) and intersect with \(j\log z\) for \(j<N\), where \(z\) bounds \(x\). Use \(B_N\) alone at the last index and pool as in \refsec{sec:moments}. To justify the tail, use the exact prefixes with the upper bound for the pressure first. The last pooled slope is at least \(B_N-B_{N-1}\), since the penultimate prefix was only decreased and pooling increases the last slope. Subsequent slopes \(B_j-B_{j-1}\) are decreasing. Thus appending them maintains the prefix comparison for every finite length. The exponential sums through \(N\) are bounded also by using upper bounds for the prefixes on the integer grid, by the same positive-part argument. More explicitly the pooled polygon is the least concave majorant, since each chord introduced in pooling is below every concave majorant of its endpoints, and iteration preserves that property. Raising any prefix raises this polygon weakly. Tail exponentials are at most \(\sqrt{2\Pi/9}\,j^{-3/2}\) since \(\binom{3(j+1)}3\ge9j^3/2\). By integration the tail sum and square sum are bounded by \(2\sqrt{2\Pi/(9N)}\) and \(\Pi/(9N^2)\).
 
-From \((\Pi_{\rm up},z)=(2^{24},1)\) use these two row bounds in \eqref{eq:r15},\eqref{eq:r16} including the walk bound when available. Replace the pressure cap by its minimum with that bound, then decrease \(z\) if possible using \(((\Pi_{\rm up}^2-1)/9)^{3/2}\). The certificate reaches \(\Pi\le2,\ x\le1/64000\) within 40 steps. Now \(h\le12 x^{1/3}\le3/10\) and \(e\le hx\). By \eqref{eq:r18} and the walk bound,
+From \((\Pi_{\rm up},z)=(2^{24},1)\) use these two row bounds in \eqref{eq:r15},\eqref{eq:r16} including the walk bound when available. Replace the pressure cap by its minimum with that bound, then decrease \(z\) if possible using \(((\Pi_{\rm up}^2-1)/9)^{3/2}\). The certificate reaches \(\Pi\le2,\ x\le1/64000\) after 24 updates, within the iteration limit of 40. Now \(h\le12 x^{1/3}\le3/10\) and \(e\le hx\). By \eqref{eq:r18} and the walk bound,
 \[
 \FitDisplay{8x^{2/3}<\frac{9x^{2/3}}{1+9x^{2/3}}\le \log(1+9x^{2/3})
  \le 2e/(1-h)\le(240/7)x^{4/3}<8x^{2/3}}
@@ -387,15 +394,15 @@ since \(x^{2/3}\le1/1600\). This contradiction proves the assertion.
 
 \subsection{Retaining the edges of a matching}\label{sec:cap}
 
-For a symmetric zero-diagonal array \(L\) with \(0\le L_{ij}\le\min(t_{ij},z)\) put \(c=\min(z,1/n)\) and
+Here \(0\le z\le z_{\rm table}\), with no assertion for a dash. The case \(z=0\) follows from \eqref{eq:r5}. For a symmetric zero-diagonal array \(L\) with \(0\le L_{ij}\le\min(t_{ij},z)\) put \(c=\min(z,1/n)\) and
 \[
 \FitDisplay{K=(1-c)^2\frac n2
  \begin{cases}1&z\le1/n,\\ (2nz-1)/(nz)^2&z>1/n.\end{cases}}
 \]
 Let \({\cal M}(a)=\sum_M\prod_{ij\in M}a_{ij}\) over matchings, including the empty matching. We show
-\begin{equation*}\label{eq:r21}
-\FitDisplay{R^2\ge{\cal M}(2K L_{ij}^2).}\tag{R21}
-\end{equation*}
+\begin{equation}\label{eq:r21}
+\FitDisplay{R^2\ge{\cal M}(2K L_{ij}^2).}
+\end{equation}
 
 Take \(0\le D_i\le n\rho_i\) with trace less than one and norm at most \(c\). The affine factors \(h_i=1-\tr D_i+g^*D_i g\) integrate against any squared polynomial norm to the unweighted integral plus the derivative form with matrix \(D_i\), by \eqref{eq:r1} on linear forms in its eigenbasis. The difference between insertion of \(|q_i|^2\) and of \(h_i\) dominates the derivative form of \(n\rho_i-D_i\) by \eqref{eq:r1}. Both statements extend to polynomial vectors by summing components. First interpolate the factors simultaneously with \(sD_i,\ 0\le s\le1\), then in any fixed order interpolate them individually from \(h_i\) to \(|q_i|^2\) by convex combination. Every current factor is a squared norm of a polynomial vector, using direct sums with square-root coefficients. Denote the integral of the product by \(Z\), with omitted factors marked by minus subscripts. Insertion gives \(Z\ge Z_{-i}\).
 
@@ -425,9 +432,9 @@ Use \(D_i=\min(n\rho_i,cI)\) spectrally on the occupied space, initially multipl
 If either minimum takes its first argument that term suffices, and if both are clipped use AM--GM. A convex increasing minorant is \(n^2s^2/2\) up to \(s=c/n\), then its tangent \(ncs-c^2/2\). Indeed the tangent is below both branches and the quadratic lies below the linear term before tangency. The squared overlaps have mass at most \(n\), so pad at zero to mass \(n\). Their weighted sum of \(s\) is at least \(t_{ij}\) by \eqref{eq:r2}, hence at least \(L_{ij}\). Jensen gives \(n L_{ij}^2/2\) through \(L_{ij}=c\), followed by \(n(2c L_{ij}-c^2)/2\). The ratio of the latter to \(n L_{ij}^2/2\) decreases for \(L_{ij}\ge c\) since its derivative is \(2c(c-L_{ij})/L_{ij}^3\). This proves \eqref{eq:r21} by monotonicity.
 
 Write \({\cal E}=\sum_{i<j}L_{ij}^2\) and bound sums of squares in each row by \(e>0\). Then
-\begin{equation*}\label{eq:r22}
-\FitDisplay{\log R\ge {\cal E}\frac{\log(1+4K e)}{4e}.}\tag{R22}
-\end{equation*}
+\begin{equation}\label{eq:r22}
+\FitDisplay{\log R\ge {\cal E}\frac{\log(1+4K e)}{4e}.}
+\end{equation}
 In detail, for matching activities \(a\) scale them by \(s\) and let \(F(s)=\log{\cal M}(sa)\). With \(m_i\) the probability vertex \(i\) is used, the probability both ends of an edge are free is at least \(1-m_i-m_j\). Thus \(F'\ge\sum_{i<j}a_{ij}-W\sum m_i=\sum_{i<j}a_{ij}-2sWF'\), where \(W\) bounds row sums of \(a\), using the mean size \(sF'\). Integrate from zero to one with \(a_{ij}=2K L_{ij}^2,\ W=2Ke\), then halve the result by \eqref{eq:r21}.
 
 Now write the matrix of Proposition~\ref{prop:cap} as \(V=B+L\), where \(B\) has ones on the diagonal and contains just the exceptional edges, and \(L\) vanishes within all the resulting singleton and two-vertex blocks. Construct a block diagonal matrix \(C\) by dividing each block of \(B\) by its permanent. For equal-cardinality row and column sets \(I,J\),
@@ -436,47 +443,48 @@ Now write the matrix of Proposition~\ref{prop:cap} as \(V=B+L\), where \(B\) has
  =\per C[J,I] .}
 \]
 Both sides vanish on a block count mismatch. For a two-vertex block with entry \(x\), deletion of one row and one column gives \(1/(1+x^2)\) or \(x/(1+x^2)\) according as their indices agree or differ. Deleting both gives \(1/(1+x^2)\), which is also the permanent of the divided block. Singleton blocks give one. Expansion by the rows and columns using \(L\) now gives
-\begin{equation*}\label{eq:r23}
+\begin{equation}\label{eq:r23}
 \FitDisplay{\frac{\per V}{\per B}
  =\sum_{|I|=|J|}\per L[I,J]\per C[J,I]
- \le\per (I_{\rm id}+LC).}\tag{R23}
-\end{equation*}
+ \le\per (I_{\rm id}+LC).}
+\end{equation}
 Indeed in each principal permanent of \(LC\) the terms with distinct intermediate indices give precisely the displayed sum for that \(I\), and the others are nonnegative.
 
 Let \(\sigma=0\) for no exceptional edges and \(\sigma=1\) otherwise, allowing a designated matching to become empty on restriction while retaining \(\sigma=1\). Put \(g=1\) or \(120711/100000\) respectively. The norm of \(C\) is at most \(g\) since \((1+x)/(1+x^2)\) is maximized at \(x=\sqrt2-1\) with value \((1+\sqrt2)/2<120711/100000\) by squaring. Let \(h\) bound row sums of \(L\). The nonnegative matrix \(U=LC\) has zero diagonal, norm at most \(r=gh\), and squared Frobenius norm at most \(2g^2{\cal E}\), by applying the norm bound to each row of \(L\). For \(r<1\),
-\begin{equation*}\label{eq:r24}
+\begin{equation}\label{eq:r24}
 \FitDisplay{\log\per (I_{\rm id}+U)
  \le\sum_{k\ge2}\tr (U^k)/k
- \le2g^2{\cal E}\frac{-\log(1-r)-r}{r^2}.}\tag{R24}
-\end{equation*}
+ \le2g^2{\cal E}\frac{-\log(1-r)-r}{r^2}.}
+\end{equation}
 The first inequality follows by allowing arbitrary collections of directed cycles. In the exponential series each set of distinct vertex-disjoint cycles is counted with coefficient one, because the \(k\) starting points cancel \(1/k\) and the orderings cancel the exponential factorial. Other walks only add. The second follows from Frobenius Cauchy--Schwarz on \(U\) and \(U^{k-1}\), giving \(\tr U^k\le\|U\|_F^2r^{k-2}\). The expression at zero is by continuity.
 
 Finally \(\log\per B\le\alpha\log R\) with \(\alpha=\sigma\log2/\log(1+n)\). This follows from \eqref{eq:r5} since \(\log(1+y)/\log(1+ny)\) is increasing on \((0,1]\). Indeed the derivative sign is that of \((1+ny)\log(1+ny)-n(1+y)\log(1+y)\), zero at zero with nonnegative derivative \(n\log((1+ny)/(1+y))\). By \eqref{eq:r22}--\eqref{eq:r24} a least failure is impossible if
-\begin{equation*}\label{eq:r25}
+\begin{equation}\label{eq:r25}
 \FitDisplay{gh<1,\qquad
  (1-\alpha)\frac{\log(1+4Ke)}{4e}>
- 2g^2\frac{-\log(1-gh)-gh}{(gh)^2}.}\tag{R25}
-\end{equation*}
+ 2g^2\frac{-\log(1-gh)-gh}{(gh)^2}.}
+\end{equation}
 For zero light energy use \(\alpha<1\) directly since a failure requires \(R>1\). The left side decreases with \(e\) by the integral formula for the log quotient, and the right side increases with \(gh\) by its positive series. \refsec{sec:arith} verifies this with the inherited pressure and light-row bounds, completing Proposition~\ref{prop:cap}.
 
 \subsection{Coset norms and synchronized packet actions}\label{sec:sync}
 
 For a group \(H\) preserving the packet partition let \(D\) be the kernel of the action on packets. For this application assume that ordinary permanent dominance holds for \(D\) on every positive semidefinite Gram of its slots. This means that the trace sum divided by representation dimension is bounded by the full permanent. It suffices for irreducibles since direct sums average their normalized traces. Write \(f_A(g)=\prod_r A_{r,g r}\) and let \(\pi\) be a unitary representation of \(H\) of dimension \(f\), obtainable by averaging an inner product. Then for each representative \(u\) there is the trace norm bound
-\begin{equation*}\label{eq:r26}
+\begin{equation}\label{eq:r26}
 \FitDisplay{\frac1f\left\|\sum_{k\in D}f_A(uk)\pi(uk)\right\|_1
- \le\prod_i W_{i,ui}.}\tag{R26}
-\end{equation*}
+ \le\prod_i W_{i,ui}.}
+\end{equation}
 The norm on the left is the sum of singular values. For arbitrary metrics \(T_i\), take ordered slot tensors \(x,y\) of \(T_i^{1/2}x_r,T_i^{-1/2}x_{ur}\) respectively, with \(i\) the packet of \(r\). Embed the packets in orthogonal summands. Write \(S_k\) for permuting slots with output \(r\) from input \(k^{-1}r\). The average \(E=|D|^{-1}\sum_{k\in D}\overline{\pi(k)}\otimes S_k\) is an orthogonal projection by inversion and multiplication in the group. With \(Z_x v=\sqrt{|D|}E(v\otimes x)\) and similarly for \(y\), the identity \(\langle x,S_k y\rangle=f_A(uk^{-1})\) gives \(Z_x^*Z_y=\sum_{k\in D} f_A(uk)\pi(k)^{\mathsf T}\). Transposition and multiplication by a unitary preserve the trace norm. The trace norm for \(Z_x^*Z_y\) is at most \(\|Z_x\|_{\rm HS}\|Z_y\|_{\rm HS}\), by taking the maximum absolute trace against a unitary (singular value decomposition) and applying Cauchy--Schwarz. The squared norms are the \(D\)-trace sums on the respective lists by the same calculation. The kernel assumption bounds them by \(f\prod_i P_i(T_i)\) and \(f\prod_i P_{ui}(T_i^{-1})\), since the embedded Grams are block diagonal. Infimize independently. This proves \eqref{eq:r26} without any splitting assumption.
+The argument permits unequal cell sizes, since each lift respects sizes. Adjoin any invariant complement as one fixed cell and take the identity metric on it. Each of the two block diagonal permanents acquires exactly \(P_{\rm complement}\), since the second complement list is merely reordered. The geometric mean gives \eqref{eq:nonsplit-coset}.
 
 The modulus of the normalized character sum is bounded by \eqref{eq:r26} because trace modulus is bounded by trace norm. Distinct cosets act by distinct packet permutations, so the unpowered comparison suffices for the entire group in the ranges of Propositions~\ref{prop:range} and~\ref{prop:cap} where no entries are reduced. For a common quotient acting faithfully on two separate packet orbits with packet sizes 3 through 19, Cauchy--Schwarz bounds the sum of the products of their normalized weights by \(\prod_{i=1}^2\per (w_i^{\circ2})^{1/2}\le R_1R_2\). Injectivity on each orbit permits replacing the squared sum by the full permanent. Other normalized orbit factors are at most one. Supermultiplicativity joins the physical bounds. Three separately faithful orbits with packet sizes 2 through 19 also suffice by H\"older with exponent three on each, since all the stated power thresholds are at most three. More generally use any H\"older exponents above the respective thresholds with reciprocal sum one. No assumption on the unresolved trivial-character problem in small degrees occurs in the analytic comparisons. No proof of the kernel hypothesis is inferred from them.
 
-\subsection{Finite inequalities for the reciprocal comparison}\label{sec:arith}
+\subsection{Finite inequalities for the first reciprocal estimates}\label{sec:arith}
 
 The reciprocal part of \texttt{verify.py} checks the finite inequalities as follows. All real endpoints below are enclosed by integers or rational numbers. In particular no decision on a transcendental inequality is made by a floating-point comparison.
 
 \subsubsection{Enclosures}
 
-Let \(U=2^{54}\). Log and exponential outputs are scaled by \(U\). For a mantissa \(1\le a/b\le2\), \(x=(a-b)/(a+b)\le1/3\). Integrating the geometric series for \(2/(1-x^2)\) gives \(\log(a/b)=2\sum_{j\ge0}x^{2j+1}/(2j+1)\). The program retains 19 terms and takes the floor at each step for \(x\), successive powers and divisions. The scaled loss of a power is at most two by induction. Indeed replacing \(x^2\) by the lower grid approximation to the square of the lower grid argument in the recurrence costs at most \(2/3\) units before the final floor, the propagated error is at most \(2/9\), and the floor costs at most one. The omitted scaled tail is at most \(2U3^{-39}/(39(1-1/9))<1\). Hence the total loss is less than \(2\cdot19(2+1)+1<256\). Extract an integral power \(2^k\) by bit lengths and one comparison. For \(k<0\) subtract another \(256|k|\) units for the lower bound. Negating the lower bound on the reciprocal gives the upper bound.
+Let \(U=2^{54}\). Log and exponential outputs are scaled by \(U\). For a mantissa \(1\le a/b\le2\), \(x=(a-b)/(a+b)\le1/3\). Integrating the geometric series for \(2/(1-x^2)\) gives \(\log(a/b)=2\sum_{j\ge0}x^{2j+1}/(2j+1)\). The program retains 19 terms and takes the floor at each step for \(x\), successive powers and divisions. The scaled loss of a power is at most two by induction. Precisely, with \(a_1=\lfloor Ux\rfloor\), use \(a_{j+2}=\lfloor a_j a_1^2/U^2\rfloor\), a single floor on the product. Indeed replacing \(x^2\) by \((a_1/U)^2\) costs at most \(2/3\) units before the final floor, the propagated error is at most \(2/9\), and the floor costs at most one. The omitted scaled tail is at most \(2U3^{-39}/(39(1-1/9))<1\). Hence the total loss is less than \(2\cdot19(2+1)+1<256\). Extract an integral power \(2^k\) by bit lengths and one comparison. For \(k<0\) subtract another \(256|k|\) units for the lower bound. Negating the lower bound on the reciprocal gives the upper bound.
 
 For \(0\le v\le10000U\), put \(u=v/(2^{25}U)\). The elementary estimates \(1-u\le e^{-u}\le1/(1+u)\) follow from \(e^x\ge1+x\). Approximate the former down and the latter up (using a lower bound for the denominator). Squaring 25 times with the same outward directions encloses \(e^{-v/U}\). Inverting the opposite bound treats positive arguments. Integer square roots with a remainder check give upward square roots. All positive logarithm arguments and exponential domains are checked, and a zero reciprocal denominator would terminate the computation. Exact fractions are used when an exponent or division is nonintegral.
 
@@ -485,7 +493,7 @@ For \(0\le v\le10000U\), put \(u=v/(2^{25}U)\). The elementary estimates \(1-u\l
 \item \texttt{distributed}, \texttt{rank\_theorems} and \texttt{qubit\_cells} implement \eqref{eq:r6} with the redistribution, \eqref{eq:r8} with its successive ratio, and the three-packet square cells of \refsec{sec:rank}. The check of the linear inequality in the derivative of the ratio uses \(b_0\). \texttt{boundary} checks the auxiliary rational constants including \(1+H_{100}<\log500\). \texttt{line\_packets} uses the iteration after \eqref{eq:r20} for repeated lines.
 \item \texttt{Row} takes \(N=96\) for \(n\le3\), otherwise 48. For \(j\le20\) the bins of \eqref{eq:r12} have endpoints \(1,n!\) and all \((m+i)2^k/m<n!\), \(0\le k\le4,\ 0\le i<m\), with \(m=32\) for \(n\le4\), otherwise 12. Sort and remove duplicates. Approximate \(\hat v,\Lambda\) up and \(B_0\) down. For larger \(j\) use \(p_{\rm low}=1,\ \hat v=n,\ B_0=1/n\), safe on the whole range. The two trial values are the integers \(s-1,s\). In \texttt{upper}, use a log prefix bounded from above, then evaluate the increasing transformation at that upper argument. The subtracted log uses the lower exponential and lower log there. The hull exponentiates upward and \eqref{eq:r13} adds the integrated tail.
 \item \texttt{price} starts at \eqref{eq:r15} and makes at most 16 improvements from \eqref{eq:r16}. Bound the shift from above and \(a_0\) from below. Nonpositive denominators are skipped. Only smaller valid upper bounds replace an existing bound. \texttt{next\_edge} uses \eqref{eq:r19} with \(v\) approximated from below, hence residual loads approximated from above. Bound the logarithm of the right side from above and that of \(Q(x)\) from below. If the current upper endpoint is strictly excluded, bisect 18 times or until one scaled unit remains, always retaining an upper endpoint known to be excluded. Failure to exclude a midpoint cannot invalidate that upper bound.
-\item \texttt{solve} begins at \(l=\log65536,\ z=1,\ \eta=p_n\). At \(\alpha=3k/20,\ 0\le k\le6\), test \eqref{eq:r20} first. If needed use the new row bounds, update \(l\) by the minimum with \(\log D_0/\eta\) and apply \eqref{eq:r19}. When \(2l<\log(n+1)\) is certified, intersect \(z\) with \(\sqrt{(e^{2l}-1)/n}\) approximated from above. Stop this stage after 60 iterations or when both proposed decreases are at most \(10^{-6}\). In the latter case the old bounds can be retained. Use \eqref{eq:r17}, reducing \(\eta\) by \(3p_ng/20\) increased to the next millionth if necessary. This direction makes the next failure implication valid. Stopping an iteration early gives only a weaker bound. Success requires the strict terminal test \eqref{eq:r20} with positive \(\eta\).
+\item \texttt{solve} uses the thresholds \(\widehat p_2=49/20,\ \widehat p_3=2\) and \(\widehat p_n=p_n\) for \(4\le n\le19\), using the notation of Theorem~\ref{thm:rec}. It begins at \(l=\log65536,\ z=1,\ \eta=\widehat p_n\). At \(\alpha=3k/20,\ 0\le k\le6\), test \eqref{eq:r20} first. If needed use the new row bounds, update \(l\) by the minimum with \(\log D_0/\eta\) and apply \eqref{eq:r19}. When \(2l<\log(n+1)\) is certified, intersect \(z\) with \(\sqrt{(e^{2l}-1)/n}\) approximated from above. Stop this stage after 60 iterations or when both proposed decreases are at most \(10^{-6}\). In the latter case the old bounds can be retained. Use \eqref{eq:r17}, reducing \(\eta\) by \(3\widehat p_ng/20\) increased to the next millionth if necessary. This direction makes the next failure implication valid. Stopping an iteration early gives only a weaker bound. Success requires the strict terminal test \eqref{eq:r20} with positive \(\eta\).
 \item \texttt{capped} uses the raw initial bound \(2^{40}\) and at most 40 pressure updates. For the light part alone use \eqref{eq:r11}--\eqref{eq:r14} at \(p=1,\alpha=0\), including \(e\le zh\). An exceptional matching adds at most one to each of \(h,e\) for the deletion bound. Equation \eqref{eq:r18} then permits replacement by the smaller pressure. Stop if the proposed decrease in its log is at most \(10^{-7}\). The last valid light bounds go into \eqref{eq:r25}, even if the last pressure improvement is unused. Use lower bounds for the factor \(1-\alpha\) and the logarithm on the left. In the upper bound use a lower log at \(1-r\). Success requires both strict inequalities.
 \end{enumerate}
 JSON fields ending in \texttt{ppm} report integer millionths, using ceilings for caps and floors for lower margins. A returned record from the power iteration certifies \eqref{eq:r20} at a reached stage. A returned light or matching record certifies \eqref{eq:r25}. Each named negative control requires a specific false condition to be rejected or exercises a guard on invalid input. These checks test the verifier and the explicit finite inequalities. They do not formally verify the analytic proofs.
@@ -506,7 +514,7 @@ If two normalized packet tensors have equal one-slot density, \(w=1\). In a metr
 For clarity we justify the evaluations used in the finite search. The permanent code chooses the set of columns used by the first \(k\) rows. Removing its last chosen column gives the recurrence in \texttt{per} with initial empty value one. Polynomial multiplication in \texttt{binary\_norm} uses real and imaginary integer pairs, and \texttt{real\_norm} uses exponent tuples. Squaring coefficients in modulus and weighting by the multi-index factorial is exactly the Gaussian norm in \refsec{sec:fock}.
 For repeated lines the unnormalized entry is \(n!|\langle u,v\rangle|^n\) by the rank-one proof, without requiring normalization of the lines. The dyadic ceiling here has denominator \(2^{80}\). The two poles and equatorial trine use \(X,Y,X+\omega^jY\) for \(j=0,1,2,\ \omega^3=1,\omega\ne1\). Equator-equator cross moduli are one and their squared lengths two. The product before repetition is \(XY(X^3+Y^3)\). Expanding its \(n\)th power gives the factorial sum in \texttt{complex\_trine}. The equiangular tetrahedron uses \(X\) and \(X+\sqrt2\,\omega^jY\). Cross moduli with the pole are one, the other cross moduli are \(\sqrt3\) since \(|1+2\omega|^2=3\), and the other squared lengths are three. The product is \(X(X^3+2\sqrt2\,Y^3)\), giving the weights \(8^k\binom nk^2\) in the squared norm. The other line tests use explicit integer or Gaussian-integer coordinates.
 
-The two coordinate searches maximize the ratio of the excess over the diagonal permanent to the physical excess over the same baseline, using cross multiplication of rational scores. Only trials with positive denominator can be retained. A zero physical excess requires zero tested excess. The searches use 20 moves per tested pair of sizes on layered configurations and 40 additional moves per packet count on real four-dimensional quadratic packets. A dyadic upper estimate is sufficient for a successful test. A positive difference in the wrong direction would require separate lower certification of the reciprocal infimum. These experiments give no proof of universality.
+The two coordinate searches maximize the ratio of the excess over the diagonal permanent to the physical excess over the same baseline, using cross multiplication of rational scores. Only trials with positive denominator can be retained. A zero physical excess requires zero tested excess. The searches use 20 moves per tested pair of sizes on layered configurations and 40 additional moves per packet count on real four-dimensional quadratic packets. A dyadic upper estimate is sufficient for a successful test. A positive difference in the wrong direction would require separate lower certification of the reciprocal infimum. These experiments give no proof of universality. The \(2{,}666\) tests count repeated trials. There were \(2{,}000\) coordinate proposals (\(1{,}858\) distinct trials and \(587\) accepted steps).
 
 \subsection{Limits of pair estimates and clipping}\label{sec:obstructions}
 
@@ -522,6 +530,318 @@ For \(n\ge3\) the two packets of the forms \(X^n+Y^n\) and \(X^n-Y^n\) have mixe
 
 \subsubsection{Limits of two possible inferences}
 
-There is also a direct obstruction to a cap as a \emph{universal coset majorant}. Take two identical ordered orthonormal packets. Let the order-two group interchange the packets slot by slot and use the trivial character. Its packet kernel is trivial. The nonidentity coset consists of one element with monomial one. Each packet has permanent one and their reciprocal entry is one. Replacing both directed entries by a fixed \(z<1\) would give \(z^2<1\), contradicting the proposed coset estimate. This does not violate the physical permanent bound.
+There is also a direct obstruction to a cap as a \emph{universal coset majorant}. Take two identical ordered orthonormal packets. Let the order-two group interchange the packets slot by slot and use the trivial character. Its packet kernel is trivial. The nonidentity coset consists of one element with monomial one. Each packet has permanent one and their reciprocal entry is one. Replacing both directed entries by a fixed \(0\le z<1\) would give \(z^2<1\), contradicting the proposed coset estimate. This does not violate the physical permanent bound.
 
 Finally a lower bound using only disjoint pair products cannot cover all counts, even with the degree-19 coefficient 152. For forty labels set every \(t_{ij}=1\) off diagonal and assign abstract values \(R_S=152^{\lfloor|S|/2\rfloor}\). These values are supermultiplicative by the floor inequality, and every pair meets both \(1+19t^2\) and \(152t^2\). Yet \(40!>152^{20}\), checked as integers. These assigned values are a countermodel to that inference only. No Gram realization of the assigned physical values is claimed.
+\subsection{Fractional powers from movement probabilities}\label{sec:fractional}
+In the preceding proof the exponent is changed along an interpolation. A direct estimate on the movement of a single vertex gives a different range. We give both sets of estimates because the comparison of their exponents depends on the degree.
+
+\begin{theorem}\label{thm:frac}
+For \(1\le n\le19\), every \(b,d\ge1\) and every real \(q\ge q_0(n)\) in Table~\ref{tab:frac},
+\begin{equation}\label{eq:frac1}
+\FitDisplay{\operatorname{per}(W^{\circ q})\le (\operatorname{per}A)^q,\qquad
+ \text{equivalently}\qquad \operatorname{per}(w^{\circ q})\le R^q.}
+\end{equation}
+
+The same holds with \(q_J\) in place of \(q_0\) when the indicated \(J_n\) is used. The unpowered comparison holds for every \(0\le z\le z_{\rm table}=z_n\) when all \(t_{ij}\le z\), and also for the matrix clipped at \(z\) without this restriction. A dash makes no assertion. For nonzero roots equality in these statements occurs precisely for mutually orthogonal packet spans.
+\end{theorem}
+\begin{table}[htbp]
+\caption{Fractional exponents and empty-matching caps. The columns \(q_0,z_n\) use no external pair certificate. Only \(q_J\) uses the indicated \(J_n\) from Theorem 10.1 of~\cite{PengWu2026Packets}. All decimals are exact. For caps take \(0\le z\le z_{\rm table}=z_n\). A dash makes no assertion.}\label{tab:frac}
+
+\begin{center}\small\begin{lrbox}{\tabledata}\begin{tabular}{@{}lcccc@{}}\toprule
+\(n\) & \(q_0\) & \(J_n\) & \(q_J\) & \(z_n\)\\\midrule
+\(1\) & \(3.75\) & --- & --- & ---\\
+\(2\) & \(2.40\) & --- & --- & ---\\
+\(3\) & \(1.98\) & --- & --- & \(0.000020\)\\
+\(4\) & \(1.90\) & --- & --- & \(0.0095\)\\
+\(5\) & \(1.95\) & --- & --- & \(0.036\)\\
+\(6\) & \(1.90\) & --- & --- & \(0.057\)\\
+\(7\) & \(1.90\) & --- & --- & \(0.066\)\\
+\(8\) & \(1.90\) & \(11\) & \(1.90\) & \(0.075\)\\
+\(9\) & \(1.90\) & \(14\) & \(1.85\) & \(0.079\)\\
+\(10\) & \(1.90\) & \(18\) & \(1.80\) & \(0.078\)\\
+\(11\) & \(1.90\) & \(23\) & \(1.75\) & \(0.078\)\\
+\(12\) & \(1.95\) & \(29\) & \(1.65\) & \(0.079\)\\
+\(13\) & \(1.95\) & \(37\) & \(1.60\) & \(0.075\)\\
+\(14\) & \(1.95\) & \(47\) & \(1.55\) & \(0.074\)\\
+\(15\) & \(1.95\) & \(60\) & \(1.50\) & \(0.071\)\\
+\(16\) & \(1.98\) & \(76\) & \(1.45\) & \(0.069\)\\
+\(17\) & \(1.98\) & \(96\) & \(1.40\) & \(0.067\)\\
+\(18\) & \(1.98\) & \(120\) & \(1.35\) & \(0.063\)\\
+\(19\) & \(1.98\) & \(151\) & \(1.30\) & \(0.063\)\\
+\bottomrule\end{tabular}\end{lrbox}\showtabledata\end{center}
+\end{table}
+In particular \(99/50\) works from three onwards, by input H for \(n\ge20\). We use the integer lower bounds for \(P_{\{i,j\}}\ge J_nW_{ij}^2\), retaining \(151\) at \(19\) here. The sharper \(152\) in Appendix~\ref{app:frames} is unnecessary. We can set \(J=0\) without outside input, by \eqref{eq:r2}.
+For \(n=1\), \(R_{ij}=1+t_{ij}^2\) directly. Throughout the self-contained arguments we may thus take
+\begin{equation}\label{eq:frac5}
+\FitDisplay{R_{ij}\ge Q(t_{ij}),\qquad Q(t)=\max(1+nt^2,Jt^2),\qquad J=0.}
+\end{equation}
+Only for the column with the external pair estimate substitute the cited integer \(J=J_n\). The function \(x\mapsto\log Q(e^x)\) is convex with slopes in \([0,2]\), by its two branches.
+
+Finally the support of \(\rho_i\) is precisely the packet span. A direction in its kernel annihilates the polynomial by directional differentiation. Along a line parallel to that direction through a point where no factor vanishes, the degree is exactly the number of factors varying along the line. Thus every factor is constant there. Equation \eqref{eq:r2} now gives \(R>1\) for nonorthogonal packet spans. In the orthogonal case the cross entries vanish by the label bound \eqref{eq:r3}, and \(R=1\).
+
+For the clipped assertion use the reduced entries throughout. Every lower bound on a physical moment used below is preserved under these reductions, including the projected-star and matching bounds. Strictness for mutually nonorthogonal spans when every off-diagonal entry vanishes follows directly from \(R>1\).
+\subsubsection{One projected star}
+Use \(M=XX^*\) and the frame in \eqref{eq:r3}. Write \(p\) for the actual pressure and \(P_*\) for its upper bound.
+Let
+\[
+\FitDisplay{p=\max_{S\ne\varnothing}R_S^{1/|S|}\le P_* .}
+\]
+In one row list \(t_1\ge t_2\ge\cdots\) with the diagonal omitted, padding by zeros. Denote the center packet by \(X\). Bounds involving logs need only be checked on positive prefixes.
+
+By \eqref{eq:r9} the tail is \(t_j^2\le P_*F_n(5/j)^n\). Equivalently, \eqref{eq:r14} bounds the row sum of \(t^r\) by \(C_r(P_*)z^{r-2/n}\) with \(C_r(P_*)=5nr(P_*F_n)^{1/n}/(nr-2)\) for \(nr>2\). Apply \eqref{eq:r4} on the padded \(n\)-plane containing \(X\) after projecting the leaves to it. This preserves the frame loads and contracts the joint norm.
+Set \(k=n(j+1),\ \tau=j+2,\ S=\max(I+M,\tau M)\) in spectral coordinates. By \eqref{eq:r3} each leaf contributes at least \(\tau^n P_X P_\nu t_\nu^2/F_n\) in the product. On unit center vectors, scalar Jensen in their spectral measures gives a log contribution at least \(\operatorname{tr}M\log S\). Bound the log of \(\operatorname{tr} S/n\) by its tangent at \(\tau\). For \(h_\lambda=\max(1+\lambda,\tau\lambda)\) put
+\[
+\FitDisplay{H_\tau^*=\inf_{0<\lambda\le n}
+ \left[\tau+\frac{(1+\lambda)\log h_\lambda-h_\lambda+1}{\lambda}\right].}
+\]
+Combining determinant, center, and trace terms with weights \(\lambda/n\) for the eigenvalues of \(M\) gives
+\begin{equation}\label{eq:frac11}
+\FitDisplay{\begin{aligned}
+ A_j&=\log (n)_{n(j+1)}-n(j+1)H_{n-1}-j\log F_n
+       +n(H_\tau^*-2\log\tau-1),\\
+ \log R_{\rm star}&\ge A_j+(j-1)\log P_X+2\sum_{\nu\le j}\log t_\nu .
+\end{aligned}}
+\end{equation}
+Indeed the tangent contributes \(-n\tau\log\tau+n\tau-\operatorname{tr}S\), and the leaf factors add \(nj\log\tau\). Eigenvalues zero contribute zero to \((1+\lambda)\log h_\lambda-h_\lambda+1\).
+
+The first branch of the scalar expression is at least \(\tau\) by \((1+\lambda)\log(1+\lambda)\ge\lambda\). The second is
+\((1+1/\lambda)\log(\tau\lambda)+1/\lambda\), with derivative of sign \(\lambda-\log(\tau\lambda)\). This sign function decreases for \(\lambda\le1\) and increases for \(\lambda\ge1\), with negative value at 1 since \(\tau\ge3>e\). Thus on the second branch up to 1 one need only consider the junction and 1. On \([1,n]\) the minimum occurs at the larger root clipped above by \(n\), or simply 1 for \(n=1\). Bracket that minimizer by bisection and take the lesser of \(\tau\) and a lower evaluation on the bracket. These are the lower endpoints used in \texttt{star\_constant}.
+
+\subsubsection{From products to two moments}
+
+Let \(N\) be a truncation index. For \(1\le j\le N\) set
+\[
+\FitDisplay{b_j=\min\{j\log z,((j+1)\log P_*-A_j)/2\}.}
+\]
+By \eqref{eq:frac11} this bounds \(\sum_{\nu\le j}\log t_\nu\). We use both raw entries \(t^q\) and discounted entries \(U(t)=(t/\sqrt{Q(t)})^q\). The corresponding log prefix bounds are
+\begin{equation}\label{eq:frac12}
+\FitDisplay{q b_j,\qquad q b_j-\tfrac12 qj\log Q(\exp(b_j/j)).}
+\end{equation}
+The second follows by Jensen since \(x\mapsto qx-(q/2)\log Q(e^x)\) is nondecreasing and concave. Each list remains sorted.
+
+For either set of upper bounds include \((0,0)\) and form the upper concave hull by removing intermediate corners where consecutive slopes increase. Each removal only raises the polygon. Its successive unit slopes \(d_\nu\) are nonincreasing and dominate the actual sorted logs in partial sums. For any real \(r\), the sum of positive parts of the first \(N\) logs minus \(r\) equals the maximum of the prefix sums minus \(jr\), including \(j=0\). Hence this sum is at most \(\sum_\nu(d_\nu-r)_+\). Integrate against \(p^2e^{pr}dr\) for \(p=1,2\) to bound the first and second moments by \(\sum e^{pd_\nu}\). A zero contributes zero, with log \(-\infty\). All slopes used are nonpositive since the prefixes are nonpositive.
+
+Add tails, valid for either list by \eqref{eq:r9},
+\begin{equation}\label{eq:frac13}
+\FitDisplay{T=(P_*F_n(5/N)^n)^{q/2},\qquad
+ \frac{2NT}{nq-2},\quad \frac{NT^2}{nq-1},}
+\end{equation}
+by integration from \(N\). Denote the resulting upper bounds on row sums and squared row sums by \(h,e\) for \(t^q\) and \(s,v\) for \(U\). They persist under every principal deletion. The spectral norm of the symmetric zero-diagonal matrix of entries \(U\) is at most \(s\), by applying the row bound to a largest absolute coordinate of an eigenvector.
+
+\subsubsection{Least failures and movement}
+
+A failure at \(q\) means \(R>1,\ Z=\operatorname{per}(w^{\circ q})\ge R^q\). Choose one of least packet count, within the given hereditary entry restriction if present. Write \(Z_{-S}\) for deletion of \(S\), and \(\delta_S=Z_{-S}/Z\). Minimality, the equality case \(R_{-S}=1\), and \eqref{eq:r1} give
+\begin{equation}\label{eq:frac14}
+\FitDisplay{\delta_S\le R_S^{-q}\quad(S\ne\varnothing).}
+\end{equation}
+If every one-vertex deletion in every induced set costs at most \(D\) in permanent ratio, telescoping at a pressure-maximizing set gives \(p^q\le D\).
+
+Use the off-diagonal cofactor bound of \refsec{sec:cofactors} in \eqref{eq:r15} with \(r\le h\) and squared row sum at most \(e\). Thus \(D=1+(h^2+e)/2\) suffices, as does \(1+e/(1-h)\) for \(h<1\). These bounds hold on each induced set.
+
+\paragraph{A cost on the least failure itself.} Sample a permutation with probability its weight divided by \(Z\). Write \(m_i\) for the probability that \(i\) moves. Certainly \(m_i\le1-1/D\). For a specific directed simple cycle \(C\) containing \(i\), its probability is \(\delta_C\prod_C t^q\). For every matching on its vertices \(R_C\) is at least the product of the corresponding \(Q\)'s by \eqref{eq:r1} and \eqref{eq:frac5}. On an even cycle use the geometric mean of its two alternating matching products. For a transposition one edge pays for both arrows. On an odd cycle remove any one edge, then use the two matchings of the even-length path. Thus its probability is bounded by \(\prod_C U(t)\) with a factor \(L=Q(z)^{q/2}\) on odd cycles only.
+
+Suppose \(s<1\). Let \(b_i\) be the off-diagonal row of \(U\) as a column, \(v_i=\|b_i\|^2\), and \(T_i=U_{-i}\) where the full matrix has zero diagonal. Summing all walks as above gives
+\begin{equation}\label{eq:frac16}
+\FitDisplay{m_i\le b_i^*(I+L T_i)(I-T_i^2)^{-1}b_i
+ \le v_i\frac{1+L x_i}{1-x_i^2},\qquad x_i=s-v_i/s.}
+\end{equation}
+For the second step take \(s\) slightly larger first. The Schur complement of \(sI-U\) gives \(\mathbb E[(s-\lambda)^{-1}]\le s/v_i\) in the spectral measure of \(T_i\) at \(b_i/\sqrt{v_i}\). As a function of \(y=(s-\lambda)^{-1}\),
+\[
+\FitDisplay{\frac{1+L\lambda}{1-\lambda^2}
+ =\frac{1+L}{2}\frac{y}{1+(1-s)y}
+ -\frac{L-1}{2}\frac{y}{(1+s)y-1}}
+\]
+is increasing and concave on the range in question by differentiation. Jensen and passage to the limit prove \eqref{eq:frac16}. A zero row gives \(m_i=0\).
+
+For a uniform bound set \(v'=\min(v,s^2),\ x=s-v'/s\). If \(2x\ge s(1+x^2)\), substitute \(v'\) on the right of \eqref{eq:frac16}. The derivative in the load, multiplied by the squared denominator, is \(1-2sx_i+x_i^2+L(2x_i-s(1+x_i^2))\ge0\) for \(x\le x_i\le s\). Otherwise divide \([0,v']\) into 32 equal intervals. On each use the upper endpoint for the prefactor and the lower endpoint to compute \(x_i\), since the fraction increases for \(x_i\ge0\). Use the largest bound, capped by \(1-1/D\). If \(s\ge1\) use \(1-1/D\) alone. Call the result \(m\).
+
+\paragraph{Edge test.} If some entry \(t_{ij}\ge u\), put \(a=u^q\). First deleting \(i\) costs at most \(1/(1-m)\). The remaining row at \(j\) has lost at least \(a,a^2\) in its two moments. By \eqref{eq:frac14} and \eqref{eq:r15},
+\begin{equation}\label{eq:frac17}
+\FitDisplay{Q(u)^q(1-m)\le 1+\tfrac12[(h-a)_+^2+(e-a^2)_+].}
+\end{equation}
+The transposition probability is at least \(a^2\delta_{\{i,j\}}\). Inclusion-exclusion for the probability both vertices are fixed gives \(\delta_{\{i,j\}}\ge1-2m+a^2\delta_{\{i,j\}}\). Thus when \(2m<1\),
+\begin{equation}\label{eq:frac18}
+\FitDisplay{Q(u)^q(1-2m)\le1-a^2.}
+\end{equation}
+Violation of either excludes every entry at least \(u\). The use of \eqref{eq:frac16} for a first deletion only is essential.
+
+\subsubsection{The fractional-power certificate}
+
+For the exponents of Theorem~\ref{thm:frac}, \(q>1+1/n\). If the largest entry on our failure is \(t_*>0\), \eqref{eq:r14} bounds every raw squared row sum by \(C_{2q}(P_*)t_*^{2q-2/n}\). Using the walk price twice in \eqref{eq:frac14} at the largest pair yields, when \(h<1\),
+\[
+\FitDisplay{(1+nt_*^2)^{q/2}\le 1+\frac{C_{2q}(P_*)t_*^{2q-2/n}}{1-h}.}
+\]
+On \([0,n]\) the derivative of \((1+x)^{q/2}\) is at least \(q/(2(1+n))\). Therefore a sufficient strict contradiction is
+\begin{equation}\label{eq:frac19}
+\FitDisplay{h<1,\qquad (1/z)^{\,2q-2-2/n}>
+ \frac{C_{2q}(P_*)}{(1-h)qn/(2(1+n))}.}
+\end{equation}
+This is the step which avoids a division by a possibly tiny unknown entry. If all entries vanish then \(Z=1<R^q\) already.
+
+Here are the finite checks in \texttt{run\_case}, with the rational enclosure rules in \refsec{sec:fracarith}.
+
+\par\smallskip\noindent\(\bullet\)\enspace Start at \(z=1\). The pressure cap \(P_*\) is 128 for \(n=1\), 1024 for \(2\le n\le7\), and 16384 otherwise. Equation \eqref{eq:r14} at \(z=1\) gives \(p^q\le1+C_q(1)^2p^{2/n}\) by \eqref{eq:r15} with \(e\le h^2\). The verifier checks \(P_*^{q-2/n}>2C_q(1)^2\). A pressure \(p\ge P_*\) would have \(p^q\ge2\) and violate this inequality.
+\par\smallskip\noindent\(\bullet\)\enspace Compute \eqref{eq:frac11} for \(N=768,256,96,60\) respectively for \(n=1,\ 2\le n\le3,\ n=4,\ n\ge5\). Compute \eqref{eq:frac12}--\eqref{eq:frac16} and test \eqref{eq:frac19}. If necessary update \(P_*\) by the smaller of the current cap and an upper bound on \(D^{1/q}\). For the same old bounds test \eqref{eq:frac17}--\eqref{eq:frac18} at \(u=z\). Only on strict exclusion bisect on the \(10^{-8}\) grid between 0 and \(z\) for up to 18 steps, keeping the high endpoint certified excluded. Replace \(z\) by it. Both updates hold on the same least failure. A stopped search with no contradiction is rejected.
+\par\smallskip\noindent\(\bullet\)\enspace Recompute until \eqref{eq:frac19} holds. The respective numbers of evaluations for \(n=1,\ldots,19\) with \(J=0\) are
+\[
+\FitDisplay{19,25,21,14,9,9,8,8,8,8,10,6,6,7,7,5,6,6,5.}
+\]
+For \(n=8,\ldots,19\) in the column with the external pair estimate they are
+\[
+\FitDisplay{7,7,7,7,8,8,7,8,8,9,11,14.}
+\]
+Each iteration proves strict exclusion by rational comparisons. These are finite certificates for the entire unbounded count and rank ranges because only \eqref{eq:r9}--\eqref{eq:frac18} enter the iteration. Increasing \(q\) decreases the normalized left side termwise and increases \(R^q\) weakly. This proves Theorem~\ref{thm:frac}.
+
+\subsubsection{The small-entry comparison at exponent one}
+
+Equation \eqref{eq:frac19} loses its positive exponent at \(q=1\). We replace it by a matching inequality. We give the argument so the constants, including the change in clipping for the lowest degrees, can be checked independently. Write \(\mathcal M_S(a)\) for the sum over matchings of the products of edge activities \(a_{ij}\), including the empty matching. Assume \(n\ge3,\ 0<z\le1,\ t_{ij}\le z\). Define
+\[
+\FitDisplay{K_0=(1-5/(4n))
+ \begin{cases}
+ n/2& nz\le1,\\
+ 1/z-1/(2nz^2)&nz>1,
+ \end{cases}
+ \qquad
+ K=\begin{cases}
+ \max(K_0,n(1-z)^2/2)&nz\le1,\\
+ K_0&nz>1.
+ \end{cases}}
+\]
+Then
+\begin{equation}\label{eq:frac20}
+\FitDisplay{R^2\ge\mathcal M_{[b]}(2K t_{ij}^2).}
+\end{equation}
+
+Repeat the interpolation of \eqref{eq:r21} with clipping at \(\delta\le1/n\) in place of \(c\). The first choice \(\delta=z\le1/n\) gives the second term in the maximum above. It remains to improve the vacuum estimate at \(\delta=1/n\) for the residual \(B\) in that proof.
+
+For \(\delta=1/n\) we also have \((\mathbb E\sqrt B)^2\ge1-5/(4n)\). Reduce the mean to \((n-1)/n\) by proportional scaling. Replace the constant by a sum of independent exponential terms of the same mean with weights at most \(1/n\), which can only decrease the expectation by conditional Jensen. The expectation is concave in the weights. Moving any two interior weights on their fixed-sum segment to an endpoint with no larger value leaves eventually \(n-1\) weights \(1/n\). Hence the squared expectation is at least \(\Gamma(j+1/2)^2/(n\Gamma(j)^2)\), \(j=n-1\). The ratio \(\Gamma(j+1/2)^2/[\Gamma(j)^2(j-1/4)]\) decreases to 1. Monotonicity follows from \((j+1/2)^2(j-1/4)\le j^2(j+3/4)\) and the gamma recurrence. For the limit use \(\mathbb E|\sqrt{X/j}-1|\le\mathbb E|X/j-1|\le1/\sqrt j\) for a gamma of shape \(j\) and rate one. This proves the stated bound.
+
+Consequently the coefficient \((1-c)^2\) in \eqref{eq:r21} can be replaced at \(c=1/n\) by \(1-5/(4n)\). In detail the increasing convex minorant of \(\min(n\delta u,n^2u^2/2)\) is obtained by continuing the quadratic at \(\delta/n\) along its tangent. The overlap weights have mass at most \(n\), and their first moment of \(u=\sqrt{\lambda\mu}\) dominates \(t_{ij}\) by \eqref{eq:r2}. Pad the mass at zero and apply Jensen. The half-activity divided by the vacuum coefficient is at least \(nt^2/2\) up to \(t=\delta\) and \(n\delta t-n\delta^2/2\) thereafter. Its ratio to \(t^2\) decreases. This proves \eqref{eq:frac20}. Now \eqref{eq:r22} and \eqref{eq:r24} with no exceptional matching imply, for \(E_0=\sum_{i<j}t_{ij}^2>0\) and \(h<1\),
+\begin{equation}\label{eq:frac22}
+\FitDisplay{\frac{\log R}{E_0}\ge\frac{\log(1+4Ke)}{4e},\qquad
+ \frac{\log\operatorname{per} w}{E_0}\le
+ 2\,\frac{-\log(1-h)-h}{h^2}.}
+\end{equation}
+
+\subsubsection{The entry-cap certificate}
+
+In \texttt{cap\_case} set \(q=1,\ z=z_n,\ P_*=64\). Check \(64^{1-2/n}>2[C_1(1)z^{1-2/n}]^2\). As in the fractional argument this bounds the pressure of a least failure. At each iteration start with \(h=C_1(P_*)z^{1-2/n}\), \(e=hz\) from \eqref{eq:r14}. For \(n\ge4\) take the smaller moment bounds with \eqref{eq:frac12}--\eqref{eq:frac13}, using \(N=256\) through degree 6 and 84 thereafter. Also use \(e\le hz\) with the improved \(h\) as a choice of upper bound. At degree 3 use \eqref{eq:r14} alone. Test strict separation of \eqref{eq:frac22} when \(h<1\). Otherwise, or if the test has not passed, reduce \(P_*\) by \eqref{eq:r15} and also the walk cost when \(h<1\), rounding upwards to millionths. Repeat. The counts through strict separation in order from degree 3 to 19 are
+\[
+\FitDisplay{3,4,4,5,4,4,5,4,3,5,3,3,3,3,3,2,3 .}
+\]
+Thus \eqref{eq:frac14} cannot hold on a failure. This completes the entry-cap proof.
+
+\subsubsection{Splitting along the support}
+\begin{theorem}\label{thm:splitsupport}
+In each packet choose a partition into a first part of size \(r\) and a second of size \(s\), with \(r+s=n\). Assume the two parts within each packet are orthogonal. For each pair of distinct packets assume that the cross Gram in this partition is block upper or lower triangular. The choice between upper and lower can depend on the pair. Then \(q=1\) holds whenever \(1/q_r+1/q_s\ge1\) for available exponents in \eqref{eq:frac1}. The same conclusion holds if every perfect matching of each cross Gram support respects the parts. This covers every split \(r,s\ge3\), including \(3+3\). Using the external pair estimate also covers \(2+s\) for \(12\le s\le19\) and \(1+s\) for \(s=18,19\).
+
+\end{theorem}
+\begin{proof}
+Write \(X_i=(B_i,C_i)\) in the designated partition, and \(W_B,W_C\) for the corresponding reciprocal matrices. In label space a positive diagonal scaling \(Z\mapsto LZR\) multiplies \(W\) in \eqref{eq:r3} by \(\det L\det R\). Indeed substitute \(LTL\) and use the permanent scaling rule in both factors. For an upper triangular cross block use \(L=\operatorname{diag}(\epsilon I_r,I_s)\), \(R=L^{-1}\). This retains the diagonal blocks and drives the upper block to zero, preserving \(W\). In \eqref{eq:r3} test a fixed block diagonal metric and let \(\epsilon\) tend to zero. Infimizing separately gives \(W_{ij}\le (W_B)_{ij}(W_C)_{ij}\). The lower triangular case reverses the scaling. The diagonal entries satisfy this by the stipulated within-packet orthogonality.
+
+For the stronger formulation it helps to have equality of the two-block product for any triangular label matrix. In the upper triangular case use any \(T>0\) in \eqref{eq:r3} and its Schur complement \(T_{11.2}=T_{11}-T_{12}T_{22}^{-1}T_{21}\). By \eqref{eq:r1} and PSD monotonicity, \(\operatorname{per}T\ge\operatorname{per}T_{11.2}\operatorname{per}T_{22}\). In \(Z^*T^{-1}Z\) the leading block is \(Z_{11}^*T_{11.2}^{-1}Z_{11}\). The trailing block dominates \(Z_{22}^*T_{22}^{-1}Z_{22}\) by minimizing the inverse quadratic form over its first argument, or by the block inverse formula. Apply \eqref{eq:r1} and PSD monotonicity to the second factor as well, and infimize. This proves the reverse inequality. The same proof applies after permuting block order.
+
+Now assume every perfect matching of a cross-block support respects the two parts. If there is no perfect matching, a set of rows \(I\) has fewer neighbors than its size. Indeed take the rows reachable from a free row of a maximum matching by alternating paths. Every reachable column is matched, since otherwise there is an augmenting path. The reachable rows include the matched partners and the free starting row. Use row factors \(\epsilon^{-1}\) on \(I\) and column factors \(\epsilon\) on its neighbors. All entries stay bounded and the determinant multiplier tends to infinity, so \eqref{eq:r3} tested at identity forces the original price to be zero.
+
+If there is a perfect matching, permute columns within parts to put it on the diagonal. Regard each nonzero entry as a directed arc from row to column on the common label set. Any arc within a strongly connected component lies on a directed simple cycle or is a loop, hence belongs to a perfect matching by using diagonal entries elsewhere. Such arcs cannot cross parts. Every component therefore lies in a single part. Order the components so arcs between them point forward, possible by successively removing a source of the acyclic contracted graph. The full label matrix and each of the two restrictions are block triangular in this order. Iterating the two-block equality gives the same product over components for the full price and for the product of the two restricted prices. Row or column permutations preserve \eqref{eq:r3} by relabeling. This proves the claimed entrywise bound in all cases.
+
+Choose conjugate exponents \(p,p'\ge1\) at least as large as the available exponents \(q_r,q_s\) respectively, possible by the reciprocal-sum condition. H\"older on the permutation products gives
+\[
+\FitDisplay{\operatorname{per} W\le
+ (\operatorname{per} W_B^{\circ p})^{1/p}
+ (\operatorname{per} W_C^{\circ p'})^{1/p'}
+ \le \operatorname{per}\operatorname{Gram}(B)\,
+       \operatorname{per}\operatorname{Gram}(C)\le\operatorname{per} A .}
+\]
+Here \(B,C\) collect the two lists across all packets, and the last inequality is \eqref{eq:r1}. No orthogonality across different packets is required except the stated zeros.
+
+\end{proof}
+\subsubsection{Rational enclosures for the second estimates}\label{sec:fracarith}
+\par\smallskip\noindent\(\bullet\)\enspace A log or exponential in the elementary routines has unit \(1/B,\ B=10^{14}\). On \(1\le a/b\le2\) put \(r=(a-b)/(a+b)\). Integrating a geometric series yields \(\log(a/b)=2\sum_{j\ge1,\ j\ {\rm odd}}r^j/j\). Use \(j\le35\), flooring \(Br\), the update by the exact factor \(r^2\), and each quotient. The scaled error in a power is below \(9/8\) by the recurrence \(E_{\rm new}<E/9+1\). Each summand loses less than \(17/8\) units before doubling. The scaled tail is at most \(2B\,3^{-37}/[37(1-1/9)]<1\), so 100 units suffice. For \(a\ge b\), shift by binary powers to this interval and use the low log of two. The number of unit error allowances is at most one plus the bit-length difference. For smaller arguments negate the opposite endpoint for the reciprocal.
+\par\smallskip\noindent\(\bullet\)\enspace To evaluate \(\exp(x/B)\) for \(x\le0\), divide the argument by \(2^k\) until in \([-1/2,0]\). Horner evaluation of the Taylor polynomial through order 20 propagates both endpoints with the order reversed at a negative multiplication, using floor and ceiling. The polynomial is high by at most \(2^{-21}/21!<1/B\) by the alternating series estimate. Lower the low endpoint by one unit, intersect with \([0,1]\), and square back \(k\) times rounding outwards. The tail bases in \eqref{eq:frac13} are checked below one before this operation.
+\par\smallskip\noindent\(\bullet\)\enspace In \eqref{eq:frac11} the factorial log is accumulated by adding lower logs of consecutive integers. The harmonic number is rounded upwards termwise. For \(H_\tau^*\) start on \([1,n]\), updating the bracket at most 32 times by the certified sign of \(\lambda-\log(\tau\lambda)\), leaving the current bracket on an uncertain sign. Use the left endpoint in the positive logarithm and the right endpoint in reciprocal factors. Subtract upper logs for \(F_n\) and \(\tau\). Then \eqref{eq:frac12} uses an upper prefix mean and a downward exponential and lower log inside its subtracted discount. Monotonicity applies to the exact transform before rounding. Log slopes on the hull are rounded upwards, and squared moments use squares of upper exponentials.
+\par\smallskip\noindent\(\bullet\)\enspace For a positive rational \(a\), \texttt{root\_up} uses integer bisection to find the smallest multiple of \(1/m\) with \(k\)-th power at least \(a\). Use \(m=10^6\) in \eqref{eq:r14}, \(10^9\) for fractional powers in the updates and movement test. For a lower trial entry in \eqref{eq:frac17}--\eqref{eq:frac18} subtract \(10^{-9}\) from its upper value and clip at zero. The actual trials are grid rationals. \texttt{greater\_power} checks \(x^{r/s}>y\) by \(x^r>y^s\) for positive inputs. For \eqref{eq:frac22} the log lower endpoints give a lower bound on the physical coefficient and an upper bound on the cycle coefficient.
+The fractional-power result cannot be reversed by Cauchy--Schwarz on one list of permutation products. For nonnegative \(M\), \(\operatorname{per}(M^{\circ2})\) is the sum of their squares, whereas \((\operatorname{per} M)^2\) adds all cross products. In the splitting theorem the structural hypothesis supplies two separate lists whose norms can both be paid for by the physical cut.
+
+\subsection{Nonsplit transfer from a distribution on bases}\label{sec:capacity}
+Here is an application that permits arbitrary Grams. For a nonnegative square matrix \(B\) let
+\[
+\FitDisplay{\operatorname{cap}(B)=\inf_{x>0}\prod_i (Bx)_i/x_i .}
+\]
+For \(3\le n\le19\) one has
+\begin{equation}\label{eq:frac23}
+\FitDisplay{\operatorname{cap}(w^{\circ q})\le R^q,\qquad q=15/4.}
+\end{equation}
+As elsewhere, the normalized form concerns nonzero roots. Using the optional \(J\)'s of Table~\ref{tab:frac} we also obtain \eqref{eq:frac23} for the smaller \(q\)'s below. The other parameter \(\alpha\) is for the proof.
+
+\begin{center}\small\begin{lrbox}{\tabledata}\begin{tabular}{@{}lccc@{}}\toprule
+Degrees & \(q\) & \(\alpha\) & Maximum base fraction \(1/q\)\\\midrule
+3--19, \(J=0\) & \(15/4\) & \(1/4\) & \(4/15\)\\
+\(8\) & \(13/4\) & \(2/5\) & \(4/13\)\\
+9--11 & \(3\) & \(2/5\) & \(1/3\)\\
+12--14 & \(11/4\) & \(3/10\) & \(4/11\)\\
+15--16 & \(5/2\) & \(3/10\) & \(2/5\)\\
+\(17\) & \(12/5\) & \(1/5\) & \(5/12\)\\
+18--19 & \(23/10\) & \(3/20\) & \(10/23\)\\
+\bottomrule\end{tabular}\end{lrbox}\showtabledata\end{center}
+
+\paragraph{Capacity and deletion price.} For any symmetric nonnegative \(V\) with diagonal one,
+\begin{equation}\label{eq:frac24}
+\FitDisplay{\log\operatorname{cap}(V)=
+ \min_{u>0}\left(u^T V u-\#\{\text{rows}\}-2\sum_i\log u_i\right).}
+\end{equation}
+The expression on the right is bounded below by the sum of \(u_i^2-1-2\log u_i\), so a minimum is attained in the positive interior. Stationarity gives \(u_i(Vu)_i=1\) and \(u_i\le1\). The matrix \(C_{ij}=u_iV_{ij}u_j\) is doubly stochastic. For any doubly stochastic \(C\) supported on the positive entries of \(V\), rowwise log Jensen with probabilities \(C_{ij}\) gives
+\[
+\FitDisplay{\log\operatorname{cap}(V)\ge \sum_{C_{ij}>0} C_{ij}\log(V_{ij}/C_{ij}).}
+\]
+The \(\log x\) terms cancel by both marginal constraints. At the stationary \(C\) the right side is \(-2\sum\log u_i\), attained by \(x=u\), proving \eqref{eq:frac24}.
+
+If a row with off-diagonal sum at most \(h\) is adjoined to a principal set, keep the old minimizing vector and insert any positive \(r\) for the new coordinate. Since its old coordinates are at most one, \eqref{eq:frac24} gives log cost at most
+\begin{equation}\label{eq:frac25}
+\FitDisplay{d(r,h)=r^2-1+2rh-2\log r.}
+\end{equation}
+In particular \(r=1/(1+h)\) gives \(\exp d\le3(1+h)^2\), since \(r^2-1+2rh=(1-r)^2\le1\) and \(e<3\) by its series.
+
+\paragraph{Discounting the entries.} For the indicated \(q,\alpha\) put \(\eta=q-3\alpha\) and let \(Y\) have diagonal one and entries \(t^q/Q(t)^\alpha\) elsewhere. Then
+\[
+\FitDisplay{\log\operatorname{cap}(w^{\circ q})\le3\alpha\log R+\log\operatorname{cap}(Y).}
+\]
+Use the stationary doubly stochastic \(C\) for \(w^{\circ q}\) in the Jensen lower bound for \(Y\). It suffices that \(\sum C_{ij}\log Q(t_{ij})\le3\log R\), where \(Q(0)=1\) on the diagonal. To see this, every such \(C\) is a convex combination of permutation matrices. Its support has a perfect matching, since any set of rows of size \(k\) has total mass \(k\) and needs at least \(k\) columns, and the alternating path argument of the splitting theorem excludes a deficient matching. Subtract the minimum matched entry times the permutation matrix, renormalize if any mass remains, and repeat, reducing the support. On each permutation take a matching on each nontrivial cycle. Include a transposition as one pair. Rotate a maximum matching uniformly on each longer cycle. Each edge on a cycle of length \(k\ge3\) is used with probability \(\lfloor k/2\rfloor/k\ge1/3\). The product of the chosen pair prices is at most \(R\). Taking log expectations gives the claim, including both arrows of each transposition.
+
+\paragraph{Numerical proof for the discounted capacity.} We prove \(\operatorname{cap}(Y)\le R^\eta\) by contradiction. In a smallest strict violation, for any subset \(S\) we have \(R_S^\eta<\operatorname{cap}(Y)/\operatorname{cap}(Y_{-S})\) by the cut inequality and minimality when \(S\ne\varnothing\). Give the empty set capacity one. Equation \eqref{eq:frac25} implies \(\eta\log p\le d(r,h)\) for a uniform hereditary row bound \(h\) on \(Y-I\), with \(p\) the actual pressure. As \(Y_{ij}\le t_{ij}^q\) off the diagonal, \eqref{eq:r14} gives \(h=C_q(1)p^{1/n}\). The verifier checks \(\eta>2/n\) and \(1024^{\eta-2/n}>3(1+C_q(1))^2\), so \(p\le P_*=1024\) initially.
+
+Given the current pressure cap, set \(z\) to an upper bound on
+\(\min(1,\sqrt{(P_*^2-1)/n}, P_*/\sqrt J)\), ignoring the last term if \(J=0\). This is valid by \(Q(t)\le p^2\). If \(P_*=1\) all entries vanish off diagonal, which excludes a strict violation. When \(nz\le1\) put \(e=C_2(P_*)z^{2-2/n}\) and \(K=n(1-z)^2/2\). The all-ones capacity trial and \(\log(1+x)\le x\) give
+\[
+\FitDisplay{\log\operatorname{cap}(Y)\le 2z^{q-2} E_0 .}
+\]
+Hence by \eqref{eq:frac22} it suffices that
+\begin{equation}\label{eq:frac26}
+\FitDisplay{\eta\log(1+4Ke)>8e z^{q-2}.}
+\end{equation}
+Only the matching half of \eqref{eq:frac22} is used here and it requires no raw row-sum restriction.
+
+For a further iteration bound \(h\) by \eqref{eq:frac12} and \eqref{eq:frac13}. Replace the discounted prefix by \(q b_j-\alpha j\log Q(\exp(b_j/j))\). The transform remains concave and nondecreasing since \(q\ge2\alpha\). Use the same \(N\) as the fractional argument. Take \(r=(\widehat{\sqrt{h^2+4}}-h)/2\), with the square root rounded up to \(10^{-8}\), also the grid for \(z\). The verifier checks \(0<r\le1\). Update \(P_*\) by \(\exp(d(r,h)/\eta)\) rounded upwards to \(10^{-7}\) via the reciprocal of a positive lower exponential. This uses a lower log of \(r\) and an upper argument before negation. All other rounding follows \refsec{sec:fracarith}. The checks in \texttt{base\_case} require strict progress until termination. In degree order the iteration counts at \(q=15/4\) are
+\[
+\FitDisplay{11,8,8,7,8,7,7,7,7,8,8,7,8,8,8,9,8 ,}
+\]
+and for the optional prices from 8 through 19 they are
+\[
+\FitDisplay{11,20,11,8,12,9,8,13,10,13,19,13 .}
+\]
+This establishes \eqref{eq:frac23}.
+
+\begin{theorem}[Nonsplit transfer]\label{thm:capacity}
+Let \(3\le n\le19\). For \(K\le S_n\wr S_b\) put \(D=K\cap S_n^b\) and let \(T\le S_b\) be the image on packets. A base of \(T\) is a subset whose pointwise stabilizer is trivial. Suppose a probability distribution on bases includes each packet with probability at most \(1/q\) for an exponent in \eqref{eq:frac23}. Then
+\begin{equation}\label{eq:frac27}
+\FitDisplay{\mathrm{PDC}(D)\ \Longrightarrow\ \mathrm{PDC}(K)}
+\end{equation}
+for all PSD inputs, all ranks and all irreducible characters. In particular a transitive \(T\) with base size at most \(b/q\) qualifies by uniformly translating a base. In particular \(4/15\) always suffices as the inclusion bound. No choice of a complement to \(D\) is required.
+\end{theorem}
+\begin{proof}
+A trivial image is immediate. By \eqref{eq:r26} the absolute normalized trace on a lift of \(g\in T\) costs at most \(\prod_i W_{i,g(i)}\).
+It remains to bound \(\sum_{g\in T}\prod_i w_{i,g(i)}\). Enlarge random bases if needed so every inclusion probability is \(1/q\), by adding absent letters independently with the appropriate conditional probabilities. For \(x_i>0\), on each base \(B'\) take the product over \(i\in B'\) of \(w_{i,g(i)}^q x_{g(i)}/x_i\). The weighted geometric mean over bases is precisely \(\prod_i w_{i,g(i)}\), since the scale factors cancel. H\"older over bases bounds the sum by the corresponding geometric mean of sums. On a base the restrictions of distinct \(g\)'s are distinct. Permitting all assignments of its images bounds each sum by the product of its scaled row sums. Thus the bound is \((\prod_i (w^{\circ q}x)_i/x_i)^{1/q}\). Infimize and apply \eqref{eq:frac23}, then restore the factor \(\prod P_i\). This proves \eqref{eq:frac27}.
+\end{proof}
+
+There is an alternative for a collection of \(m\) pairwise disjoint bases invariant as sets under \(T\), possibly leaving unused packets. It suffices that \(m\) be at least the power threshold from Theorem~\ref{thm:frac}. Take the uniform law on those bases, with exponent \(m\) and no scale factors. The geometric mean dominates the desired product since unused entries are at most one. Each base sum is bounded by the permanent on the base, as its images stay inside and its restrictions are distinct. The resulting bound is \(\prod_{B'} R_{B'}\le R\) by disjoint cuts. In particular two disjoint invariant bases suffice from degree three, using the degree-twenty result in H for the higher degrees. This covers a diagonal action on two packet orbits. Neither this requirement nor the small-base requirement holds for the full symmetric group in general.

@@ -26,22 +26,22 @@ The following argument uses two parts of the proof in Appendix~\ref{app:area}. T
  L(t)=1-\frac{\log(1+t)}t,\quad g(s(x))=2[\Phi(x)-u(x)L(x)].}
 \]
 Use values by continuity at zero. The scalar argument after \eqref{eq:a7} proves for any \(a\) positive numbers of geometric mean at least \(x\) that
-\begin{equation*}\label{eq:s3.1}
-\FitDisplay{\sum_\ell (\Phi(y_\ell)-u(x)L(y_\ell))\ge a g(s(x))/2 .}\tag{3.1}
-\end{equation*}
+\begin{equation}\label{eq:s3.1}
+\FitDisplay{\sum_\ell (\Phi(y_\ell)-u(x)L(y_\ell))\ge a g(s(x))/2 .}
+\end{equation}
 Indeed it proves a tangent minorant whose nonconstant part is increasing and convex in \(\log y\). No two-dimensional restriction is used for this scalar conclusion.
 
 \begin{lemma}[Entropy with restricted transpositions]\label{lem:entropy}
 Let \(V\) be symmetric nonnegative with diagonal one. The permutation law has mass proportional to \(\prod_i V_{i,\sigma i}\). Let \(p_{ij}\) be its marginals, \(y_i=1-p_{ii}\), and \(\theta_{ij}=p_{ij}/y_i\) for \(j\ne i\). Remove isolates, so \(0<y_i<1\). Inversion gives \(p_{ij}=p_{ji}\). Let \(h\) be binary entropy with natural logs and write \(H\) for Shannon entropy. If the probability of each specified transposition is at most \(\eta\), then, for every \(U_i>0\) and \(k\ge1\), writing \(r_i=\sum_{j\ne i}V_{ij}^{1/k}U_j/U_i\), we have
-\begin{equation*}\label{eq:s3.2}
+\begin{equation}\label{eq:s3.2}
 \FitDisplay{\log\per V\le\sum_i
  \left[k y_i\log r_i+h(y_i)/2-(k-2/3)\,D_\eta(y_i)\right],
  \quad
  D_\eta(y)=
  \begin{cases}0&y\le\eta,\\
  y h((y+\eta)/(2y))&y>\eta .
- \end{cases}}\tag{3.2}
-\end{equation*}
+ \end{cases}}
+\end{equation}
 \end{lemma}
 \begin{proof}
 To verify this, \(2p_{ij}\le y_i+\eta\) by the union of the two directions of the edge. Concentrating the off-diagonal mass subject to this bound gives two entries \((y_i\pm\min(y_i,\eta))/2\). Thus \(y_iH(\theta_i)\ge D_\eta(y_i)\). The random-order reveal of Anari and Rezaei~\cite{AnariRezaei2025}, proved in \refsec{sec:reveal}, gives an entropy upper bound per row \(h(y_i)+y_iH(\theta_i)+T(p_{i\cdot})\). Formula \eqref{eq:a12} there shows \(h(y_i)+T\le h(y_i)/2-D_\eta(y_i)/3\). Expected log weight contributes at most \(k y_i(\log r_i-H(\theta_i))\) after summation, by nonnegativity of divergence against the normalized scaled row. The scale logarithms cancel by double stochasticity. This proves \eqref{eq:s3.2}. Without any deletion hypothesis, taking \(\eta=1,k=1\) gives \(\log\per V\le\sum_i\log(1+r_i^2)/2\) by maximizing over \(y_i\).
@@ -59,9 +59,9 @@ Gaussian replacement and \eqref{eq:s3.1} imply \(\log P\ge (a/2)\sum_i g(s_i)\).
 \end{proof}
 \begin{corollary}[Exterior comparison]\label{cor:ext}
 For every \(a\ge2\),
-\begin{equation*}\label{eq:s3.3}
- 0\le\per(\det A_{ij})\le\per E\le P .\tag{3.3}
-\end{equation*}
+\begin{equation}\label{eq:s3.3}
+ 0\le\per(\det A_{ij})\le\per E\le P .
+\end{equation}
 \end{corollary}
 \begin{proof}
 Apply Lemma~\ref{lem:unit} with \(V_{ij}=E_{ij}\), enlarging diagonals to 1. Hadamard applied to the mixed block gives the frame, and the exterior Gram gives the unit cap. Appendix~\ref{app:area} covers \(a=2\). The remaining inequalities follow from positivity of \(G^-\) and the triangle inequality.
@@ -72,14 +72,14 @@ This last specialization is the diagonal instance of the Hadamard product inequa
 
 \subsection{Power means with a variable diagonal}\label{sec:power}
 
-An irreducible scalar can take the full diagonal value \(P_i\), even on a packet of linearly independent roots. We keep the actual available bound on that diagonal, since it also bounds the probability of fixing the packet in a minimal counterexample. In this subsection \(p_n(v)\) denotes a polynomial, distinct from the threshold exponent of Theorem~\ref{thm:rec}.
+An irreducible scalar can take the full diagonal value \(P_i\), even on a packet of linearly independent roots. We keep the actual available bound on that diagonal, since it also bounds the probability of fixing the packet in a minimal counterexample. In this subsection \(\phi_n(v)\) denotes a polynomial, distinct from the threshold exponent of Theorem~\ref{thm:rec}.
 
 The following details give the simultaneous enlargements precisely. Work with unit roots. Write
 \[
-\FitDisplay{p_3(v)=1+3v^2+2v^3,\quad p_4(v)=1+6v^2+8v^3+9v^4,\quad
- p_5(v)=1+10v^2+20v^3+45v^4+44v^5 .}
+\FitDisplay{\phi_3(v)=1+3v^2+2v^3,\quad \phi_4(v)=1+6v^2+8v^3+9v^4,\quad
+ \phi_5(v)=1+10v^2+20v^3+45v^4+44v^5 .}
 \]
-For \(n=a\in\{3,4,5\}\) set \(N=\binom n2\) and solve \(p_n(v_i)=P_i\) on \([0,1]\). The polynomials increase from 1 to \(n!\). Put \(d(v)=1-v^2\), \(p=2\) for \(n=3\) and \(p=3/2\) otherwise. With \(P_0=p_n(v)\), let \(m(v)\) be the maximum of the two quantities below.
+For \(n=a\in\{3,4,5\}\) set \(N=\binom n2\) and solve \(\phi_n(v_i)=P_i\) on \([0,1]\). The polynomials increase from 1 to \(n!\). Put \(d(v)=1-v^2\), \(p=2\) for \(n=3\) and \(p=3/2\) otherwise. With \(P_0=\phi_n(v)\), let \(m(v)\) be the maximum of the two quantities below.
 \[
 \FitDisplay{((P_0^p+d(v)^p)/2)^{1/p},\qquad 1+\lambda_n(P_0-1),\qquad
  (\lambda_3,\lambda_4,\lambda_5)=(1/2,29/50,0).}
@@ -91,42 +91,43 @@ Define
 \]
 \begin{theorem}[Simultaneous comparison]\label{thm:power}
 A symmetric nonnegative matrix with diagonal at most \(m_i=m(v_i)\) and off-diagonal entries \(L_{ij}\) satisfying
-\begin{equation*}\label{eq:s4.1}
+\begin{equation}\label{eq:s4.1}
 \FitDisplay{L_{ij}\le\min\{W_{ij},\sqrt{m_i m_j}\},\qquad
- L_{ij}^2\le c_n^{-n}\prod_{\ell}x_{i\ell}^*M_jx_{i\ell}}\tag{4.1}
-\end{equation*}
-has permanent at most \(P\). The hypotheses are hereditary on selecting packets.
+ L_{ij}^2\le c_n^{-n}\prod_{\ell}x_{i\ell}^*M_jx_{i\ell}}
+\end{equation}
+has permanent at most \(P\). The hypotheses are hereditary on selecting packets. At \(n=3\) one may omit the off-diagonal condition \(L_{ij}\le\sqrt{m_i m_j}\).
 \end{theorem}
 \begin{proof}
 \emph{Bounds on a single packet.} We use the row inequality of \refsec{sec:row} with squared constant \(C_n\).
-Let \(S_0\) sum the squared moduli of internal edges of a packet. Then \(P_i\le p_n(\sqrt{S_0/N})\). To prove this, among real symmetric nonnegative matrices with diagonal 1, entries at most 1 and this edge budget, maximize the permanent and then minimize the sum of fourth powers on edges. Pick two vertices. Leave their common edge fixed and replace each pair of incident entries \(u_j,v_j\) at an outside vertex by their common root mean square. Terms using one external destination and one external source group into nonnegative multiples of \(u_j u_k+v_j v_k\) or \(u_j v_k+v_j u_k\), with the mutual edge in the coefficient of the second. Terms using two external destinations and sources have products of two such cross sums. The coefficients are unchanged outside permanental minors. Cauchy--Schwarz increases each sum weakly. The fourth-power minimum forces equality of the incident entries. Thus the extremizer has constant edges. Counting by moved sets gives the polynomials above. The absolute internal Gram belongs to the comparison set.
+Let \(S_0\) sum the squared moduli of internal edges of a packet. Then \(P_i\le \phi_n(\sqrt{S_0/N})\). To prove this, among real symmetric nonnegative matrices with diagonal 1, entries at most 1 and this edge budget, maximize the permanent and then minimize the sum of fourth powers on edges. Pick two vertices. Leave their common edge fixed and replace each pair of incident entries \(u_j,v_j\) at an outside vertex by their common root mean square. Terms using one external destination and one external source group into nonnegative multiples of \(u_j u_k+v_j v_k\) or \(u_j v_k+v_j u_k\), with the mutual edge in the coefficient of the second. Terms using two external destinations and sources have products of two such cross sums. The coefficients are unchanged outside permanental minors. Cauchy--Schwarz increases each sum weakly. The fourth-power minimum forces equality of the incident entries. Thus the extremizer has constant edges. Counting by moved sets gives the polynomials above. The absolute internal Gram belongs to the comparison set.
 
 In particular \(S_0\ge Nv_i^2\) and \(\det A_{ii}\le1-v_i^2\) by taking the largest edge first in Gram--Schmidt. The internal incident sums lie in \([0,S_0]\) and total \(2S_0\). The chord of \(\log(1+t)\) on this interval and the preceding row-norm bound on the internal permanent give
 \[
 \FitDisplay{\operatorname{GM}_{\ell} x_{i\ell}^*M_ix_{i\ell}\ge B_0(v_i).}
 \]
-The degenerate chord is interpreted by continuity. Also \(1\le m_i\le P_i\). The function \(m\) is nondecreasing, since \(p_n'\ge 2Nv\), \(P_0\ge d\), and \(d'=-2v\). The ratio \(m/P_0\) is nonincreasing by its formula.
+The degenerate chord is interpreted by continuity. Also \(1\le m_i\le P_i\). The function \(m\) is nondecreasing, since \(\phi_n'\ge 2Nv\), \(P_0\ge d\), and \(d'=-2v\). The ratio \(m/P_0\) is nonincreasing by its formula.
 
 \emph{Deletion.} Increase the diagonal to \(m_i\). On a least counterexample discard isolates. Normalize the off-diagonal entries to \(V_{ij}=L_{ij}/\sqrt{m_i m_j}\), with \(V_{ii}=1\). For a subset of vertices deleted, minimality bounds the complementary unnormalized permanent by the complementary physical permanent. Thus
 \[
 \FitDisplay{1-y_i< m_i/P_i,\qquad
  \Pr(\text{transposition }ij)<L_{ij}^2/P_{\{i,j\}}\le 1/(n+1)}
 \]
-on positive edges by the cut and \eqref{eq:r2}. In particular the following two deductions use the same permutation law.
+on positive edges by the cut and \eqref{eq:r2}. In particular the following two deductions use the same permutation law. The additional cubic assertion uses exactly the same argument. The transposition probability is bounded by
+\(W_{ij}^2/(P_iP_j+3W_{ij}^2)\le1/4\), and \(1-y_i<m_i/P_i\) uses only the diagonal. The entropy estimate uses the scaled row sums and these probabilities. It imposes no entry cap on \(V\). The lower estimate below uses only the frame. This distinction matters for the two-dimensional block in \refsec{sec:deep}.
 
 Put \(k=n/2\). Choose positive \(x_i\), with \(s_i=s(x_i)\), \(u_i=u(x_i)\), satisfying
-\begin{equation*}\label{eq:s4.2}
+\begin{equation}\label{eq:s4.2}
 \FitDisplay{U_i=m_i^{1/n}u_i,\quad r_i=\sum_{j\ne i}V_{ij}^{1/k}U_j/U_i,\qquad
- 1+s_i=B_0(v_i)+c_n m_i^{1/k} r_i .}\tag{4.2}
-\end{equation*}
+ 1+s_i=B_0(v_i)+c_n m_i^{1/k} r_i .}
+\end{equation}
 For existence, invert \((1+s(x)-B_0(v_i))u(x)\) on the branch \(1+s(x)\ge B_0(v_i)\), with right side \(c_n m_i^{1/n}\sum_{j\ne i} V_{ij}^{1/k}m_j^{1/n}u_j\). The branch increases continuously from zero to infinity. Start all \(x_i\) at a common sufficiently small positive number. Below the branch threshold the update increases automatically. At threshold zero the positive neighbor sum divided by the common \(u\) stays strictly positive whereas \(s\to0\). Monotone updates are bounded since \(u\le1\). The limit is a solution.
 
 With \(T=\sum_i u_iM_i\), the geometric mean of variance increments in packet \(i\) is at least \(u_iB_0(v_i)+c_n\sum_{j\ne i}u_j L_{ij}^{1/k}=x_i\). Apply \eqref{eq:s3.1} and the trace integral in \refsec{sec:entropy} to get \(\log P\ge\sum_i k g(s_i)\). On the other hand, \eqref{eq:s3.2}, including the diagonal factors, charges at most the following quantity per row, with \(x=x_i,\ v=v_i,\ y=y_i,\ \eta=1/(n+1)\).
-\begin{equation*}\label{eq:s4.3}
+\begin{equation}\label{eq:s4.3}
 \FitDisplay{(1-y)\log m(v)+k y\log\frac{1+s(x)-B_0(v)}{c_n}
-       +\tfrac12 h(y)-(k-2/3)D_\eta(y).}\tag{4.3}
-\end{equation*}
-Here the factor \(m_i^{1/k}\) in \eqref{eq:s4.2} is essential. We verify that \eqref{eq:s4.3} is at most \(k g(s(x))\) for all \(0\le v\le1,\ 1-m(v)/p_n(v)\le y\le1,\ 1+s(x)>B_0(v)\). This contradicts the strict failure.
+       +\tfrac12 h(y)-(k-2/3)D_\eta(y).}
+\end{equation}
+Here the factor \(m_i^{1/k}\) in \eqref{eq:s4.2} is essential. We verify that \eqref{eq:s4.3} is at most \(k g(s(x))\) for all \(0\le v\le1,\ 1-m(v)/\phi_n(v)\le y\le1,\ 1+s(x)>B_0(v)\). This contradicts the strict failure.
 
 \paragraph{Tail calculations.} For \(x\le1/4\) we have \(s\le1/20\). From \(1+Nv^2\le(21/20)^{n/2}\) one gets \(v\le 4/25, 2/15, 3/25\) in the three cases by squaring. Substitution gives \(P_0\le11/10\) for three and \(P_0\le5/4\) otherwise. If the power term attains \(m\), then \(m^2\le(P_0^2+1)/2\), so \(\log m\le(P_0^2-1)/4\le P_0^2 y\). For a linear branch \(\log m\le \lambda_n P_0 y/(1-\lambda_n)\). Hence \(\log m\le C y\) with \(C=5/4\) at three and \(C=2\) otherwise. Discarding the penalty, \eqref{eq:s4.3} is at most
 \(\frac12\log(1+e^{2C}(s/c_n)^n)\le n s^2/4\le k g(s)\).
@@ -147,13 +148,15 @@ Monotonicity of power means gives every smaller positive order as well.
 \subsection{Cubic and quartic colors}\label{sec:colors}
 
 For the notation of \eqref{eq:fourier-block}, expansion of the Hilbert--Schmidt square gives
-\begin{equation*}\label{eq:s5.1}
+\begin{equation}\label{eq:s5.1}
 \FitDisplay{L_\pi(X,Y)^2=f^{-2}\sum_{g,h\in H}
- \overline{z_g}z_h\,\chi_\pi(g^{-1}h),\qquad z_g=\prod_r(X^*Y)_{r,g(r)}.}\tag{5.1}
-\end{equation*}
+ \overline{z_g}z_h\,\chi_\pi(g^{-1}h),\qquad z_g=\prod_r(X^*Y)_{r,g(r)}.}
+\end{equation}
 Lemma~\ref{lem:fourier-pos} also yields a useful improvement. If
 \(\|K_\pi(X^*X)\|_{\HS}^2\le f^2 qP_X^2\) holds in every metric, then \(L_\pi^2\le qW^2\). Apply Hilbert--Schmidt Cauchy--Schwarz to \(Z_XZ_X^*,Z_YZ_Y^*\) in reciprocal metrics.
 On an orthonormal packet \(K_\pi(I)=I_f\). The normalized trace and trace norm equal one, while the normalized Hilbert--Schmidt norm is \(1/\sqrt f\). In particular an independent \(1/f\) gain at every packet would be false. At an identical orthonormal pair the two-cycle trace divided by \(f^2\) is \(1/f\), exactly the product of the two Hilbert--Schmidt prices. Formula \eqref{eq:s5.1} is data-dependent. The bounds below on moving prices are sufficient constants and are not claimed optimal.
+
+\paragraph{Row normalization.} For each frame calculation below first form \(C=X^*Y\). If a row vanishes then every permutation monomial is zero. Otherwise divide each row by its Euclidean norm. All squared norm estimates on this normalized matrix acquire the factor \(\prod_{x\in X}x^*M_Yx\) on restoring the lengths, by multihomogeneity. Applying the same calculation to the transpose gives \(\prod_{y\in Y}y^*M_Xy\). Inversion of permutations interchanges the conjugate models when necessary, so both orientations are covered.
 
 \paragraph{Cubic colors.} The nontrivial \(S_3\) colors are sign and the degree-two standard representation. Its restriction to \(C_3=A_3\) is the two nontrivial lines \(\omega,\bar\omega\), where \(\omega^2+\omega+1=0\). In an eigenbasis of the cycle the transposition swaps the lines, so each of the four standard matrix entries is a cyclic sum with one of these phases, on the even or odd coset. Take the maximum of their moduli. Each has frame constant 1 by H\"older over the three cyclic matchings, since every row visits each column exactly once and \(\ell_3\le\ell_2\). Relabel the target by the odd permutation for an odd coset. For unit roots set \(t=G_{12}G_{23}G_{31},\ d=|t|^{1/3},\ s=\sum_{i<j}|G_{ij}|^2\). Both cyclic diagonals are at most \(1+2d^3\). We have
 \[
@@ -182,9 +185,14 @@ Set \(\lambda=29/50\). We claim \(m_{211}\le1\) and \(m_{31},m_{22}\le1+\lambda(
 \]
 For the last use \(2\lambda-1\ge0\) on \(D\). These are affine in the elementary symmetric coefficients. At fixed trace a minimum is attained when all positive eigenvalues agree. In fact choose a minimizer with fewest positive entries. With the sum of two unequal positive entries fixed, the function is affine in their product, so an interior minimum permits merging them, a contradiction. The four ranks with nonzero eigenvalues \(4/r\) are checked exactly in \texttt{quartic}.
 
-The three-dimensional norms have frame at most \(C_4/3=3/4\) by the triangle inequality and the absolute row-norm bound. For the alternating three-dimensional representation the same argument on the smaller group suffices. For \(22\) use the signed three-matching representation (the sign twist leaves \(22\) equivalent). Each matrix entry is, up to sign, a sum of two products of two-by-two determinants on complementary column pairs, with row pairs fixed by the input matching. The sum of the squares of these entries in a row is at most one. Indeed the two vectors of absolute minors have Euclidean norms at most one by Cauchy--Binet and Hadamard. For the three unordered complementary pairs of column sets, a sum \(a_I b_{I^c}+a_{I^c}b_I\) has square at most \((a_I^2+a_{I^c}^2)(b_I^2+b_{I^c}^2)\). Sum and drop distinctness. Compression to \(22\) gives \(F\le3/4\). Altogether \eqref{eq:s4.1} holds simultaneously for the listed symmetric nontrivial colors, the alternating three-dimensional color and \(L_{3/2}\) at four. In particular \(31,211\) can alternate freely on moving arrows.
+The three-dimensional norms have frame at most \(C_4/3=3/4\) by the triangle inequality and the absolute row-norm bound. For the alternating three-dimensional representation the same argument on the smaller group suffices. For \(22\) use the signed three-matching representation (the sign twist leaves \(22\) equivalent). Fix a matching of the two row pairs of the row-normalized \(C\). Each entry in the corresponding column of the push-forward matrix is, up to sign, a sum of two products of complementary two-row minors. Write \(a_I,b_I\) for the minor moduli on column pair \(I\) for the respective row pairs. Cauchy--Binet and Hadamard give \(\sum_I a_I^2,\sum_I b_I^2\le1\), since each is the Gram determinant of two unit rows. For each unordered pair \(\{I,I^c\}\),
+\[
+ (a_I b_{I^c}+a_{I^c}b_I)^2
+ \le(a_I^2+a_{I^c}^2)(b_I^2+b_{I^c}^2).
+\]
+Summing and discarding the restriction to equal complementary partitions bounds this column's squared norm by one. The three columns thus have total squared Hilbert--Schmidt norm at most three. Compression to \(22\) cannot increase that norm. Dividing by \(2^2\) gives \(3/4\). Restore the product of squared row lengths and transpose as above. Altogether \eqref{eq:s4.1} holds simultaneously for the listed symmetric nontrivial colors, the alternating three-dimensional color and \(L_{3/2}\) at four. In particular \(31,211\) can alternate freely on moving arrows.
 
-For the two quartic scalar lines the trace average for \(22\) cannot be used for either individual line. Appendix~\ref{app:witness} gives an equality input. The unconditional unit-diagonal lemma in \refsec{sec:entropy} does apply whenever each selected line has diagonal at most one on unit roots. The required frame constant one follows by Cauchy--Schwarz on the first two and last two rows, since any two specified images determine an even permutation.
+For the two quartic scalar lines the trace average for \(22\) cannot be used for either individual line. Appendix~\ref{app:witness} gives an equality input. The unconditional unit-diagonal lemma in \refsec{sec:entropy} does apply whenever each selected line has diagonal at most one on unit roots. The required frame constant one follows by Cauchy--Schwarz on the first two and last two rows, since any two specified images determine an even permutation. Indeed on the row-normalized matrix each of the two resulting sums of squares is at most the product of the two squared row norms, by dropping the requirement of distinct images. Restore the lengths and transpose as for the cyclic frame.
 
 \paragraph{Further uniform ranges for the quartic lines.} Take the selected diagonal of the oriented line in each packet. If it is at most \(1+(29/50)(P_i-1)\) in each packet, the comparison follows from \refsec{sec:power}. The mixed frame is one, Gram Cauchy--Schwarz gives the diagonal cap, and the ordinary alternating-line inequality from O (also~\cite[\S25, Part 8]{PengWu2026Packets}) in reciprocal metrics gives the remaining bound. The condition can be checked on each internal Gram separately. It holds if the imaginary part of each triangle product is zero, since in that case the two lines agree with their mean \(m_{22}\). In particular this covers every real joint Gram. For a real joint Gram this last conclusion can also dispense with the ordinary alternating-line input. Restrict the infimum in the proof of \eqref{eq:r2} to real positive metrics on a real realization. All the densities, roots of matrices and optimizing trials there are real, and on every such transform both line diagonals still equal \(m_{22}\). Indeed, for that restricted infimum the proof of \eqref{eq:r2} gives the same pair bound, which is all that is needed for the transposition estimate in \refsec{sec:power}.
 
@@ -208,19 +216,19 @@ With a direct-product base \(H^b\) and an invariant tensor label, extend the rep
 For \(A_a^b\le D\le S_a^b\), \(a\ge3\), use first \(N=A_a^b\). A tensor description for a general irreducible of \(D\) is unnecessary. The \(N\)-labels determine classes up to odd conjugation. The inertia group preserves these classes. On a split class, conjugate coordinates independently by odd permutations if needed to choose one common half. An odd local map would take it to the other half, so all lifts in the inertia group are even there. On a nonsplit class use one fixed symmetric extension \(\lambda\), with the other extension its sign twist \(\lambda'\). The trivial \(N\)-type uses the trivial extension. These choices extend the \(N\)-tensor to its entire inertia group by the local maps and tensor permutations. The commuting multiplicity action factors through the quotient by \(N\).
 
 The image of the remaining base in this quotient is a binary code \(C\) of signs on the nonsplit coordinates. It may couple different classes. Its multiplicity action decomposes into weights. Apply \eqref{eq:clifford-avg} again if necessary to stabilize a weight \(\alpha\in C^*\). The second inertia group contains the current base. For any top permutation \(\tau\) take an arbitrary lift with signs \(v\). We pull back signs, the code and the weight to source indices. Actual signs \(s\) run through \(v+C\). Each sign fibre has all independent even choices. The normalized multiplicity trace is its value at the lift times \((-1)^{\alpha(s-v)}\). Extend \(\alpha\) to a vector \(\widetilde\alpha\) on the ambient binary space. Orthogonality gives
-\begin{equation*}\label{eq:s6.2}
+\begin{equation}\label{eq:s6.2}
 \FitDisplay{{\bf1}_{s-v\in C}(-1)^{\alpha(s-v)}
  =|\mathcal E|^{-1}\sum_{\epsilon\in\mathcal E}(-1)^{\epsilon\cdot(s-v)},
- \qquad\mathcal E=\widetilde\alpha+C^\perp .}\tag{6.2}
-\end{equation*}
+ \qquad\mathcal E=\widetilde\alpha+C^\perp .}
+\end{equation}
 Indeed a nonzero linear functional sums to zero by translation by any vector where it is one. After \eqref{eq:s6.2} all local permutations on nonsplit coordinates are independently summed. A source uses its chosen matrix or its sign twist according to \(\epsilon_i\), in the same model. A lift-dependent sign remains, of modulus one. Thus the previous cyclic bound applies before averaging over the \emph{one common word}. On nonscalar pairs take the larger moving norm and a valid common fixed price. On a scalar coordinate the two prices are \(B_{ij},E_{ij}\). In the binary case \(a=2\) take \(N=1\), making \eqref{eq:s6.2} the entire argument. There is no appeal here to extendibility of an arbitrary \(D\)-character.
 
 \paragraph{Independent restrictions of a code.} Suppose on a set \(O\) of size \(m\ge2\) the affine average in \eqref{eq:s6.2} can be taken over a full parity class on \(O\), keeping outside choices fixed. For nonnegative functions \(f_i\) of just one bit,
-\begin{equation*}\label{eq:s6.3}
+\begin{equation}\label{eq:s6.3}
 \FitDisplay{\mathbb E\prod_{i\in O}f_i(\epsilon_i)
  \le\prod_{i\in O}\left((f_i(0)^p+f_i(1)^p)/2\right)^{1/p},
- \qquad p=m/(m-1).}\tag{6.3}
-\end{equation*}
+ \qquad p=m/(m-1).}
+\end{equation}
 Write the product as the product over omitted indices \(j\) of \((\prod_{i\ne j} f_i^p)^{1/m}\). Apply H\"older with \(m\) factors and observe that every \(m-1\) bits are uniform independent. The same argument works for any collection of information sets (subsets with uniform independent restrictions) with a probability distribution covering every index with probability \(1/p\). Indeed take the weighted geometric mean of the products of \(f_i^p\) on these subsets. This works conditional on each coset of a supported subcode having the stated property. In particular an arbitrary number of disjoint supported even codes can be used at once, even if their parities are coupled.
 
 If \(\mathcal E\) consists of fixed assignments on some coordinates, the inertia group preserves their signs, since conjugation of the code by the top preserves the affine class. For sign coordinates use \eqref{eq:s3.3}. On fixed plus coordinates the required estimate is exactly the absolute symmetric packet comparison on that subsystem. More generally, \eqref{eq:s6.3} and \refsec{sec:power} suffice on the whole scalar part at three for coverage at least \(1/2\), and at four or five for coverage at least \(2/3\). A common coverage larger than the threshold decreases the required power. One may combine disjoint subgroups of the averaging space by conditioning on their sum.
@@ -230,7 +238,7 @@ For the even code the exponent in \eqref{eq:s6.3} cannot be decreased for arbitr
 \subsection{Projection, cosets and coarser blocks}\label{sec:hybrid}
 
 \begin{lemma}[Removing an invariant set]\label{lem:projection}
-Suppose \(G\) preserves a set of letters \(O\), with image \(U\) there and kernel \(V\) on the complement. A vector bound on \(U\) and trace dominance on \(V\) imply trace dominance on \(G\).
+Suppose \(G\) preserves a set of letters \(O\), with image \(U\) there and kernel \(V=\ker(G\to U)\) acting on \(O^c\). A vector bound on \(U\) and trace dominance on \(V\) imply trace dominance on \(G\).
 \end{lemma}
 \begin{proof}
 Put \(O'=O^c\) and \(X'=\bigotimes_{r\in O'}x_r\). If \(S(g)\) denotes the slot permutation there, then \(f_{A[O']}(g)=\langle\overline{X'},\overline{S(g)}\,\overline{X'}\rangle\). A normalized character of degree \(d\) is the coefficient of \(\rho\otimes I_d\) at \(d^{-1/2}\sum_j e_j\otimes e_j\). Tensor the two realizations to obtain a coefficient \(\langle w,\pi(g)w\rangle\) for the product. Since \(V\) is normal, its invariant projection \(P_V=|V|^{-1}\sum_{v\in V}\pi(v)\) commutes with \(\pi(G)\). Hence
@@ -271,27 +279,27 @@ Here the row calculation gives the column version in \eqref{eq:frame} by transpo
 For \(5\le a\le19\), every \(K\le S_a\wr S_b\) containing \(A_a^b\) satisfies \(\PDC(K)\).
 For \(a=3,4\) the same implication follows under the following sufficient additional assumptions.
 \begin{itemize}
-\item Use \(W_a(4)\) and the corresponding absolute plus inequality \(\per B\le P\).
+\item Assume the absolute plus inequality \(\per B\le P\) at the specified packet size.
 \item At four only, require also \(\per (|K_\omega(A_{ij})|)\le P\) for either nontrivial scalar line on \(A_4\), at arbitrary count and rank. Relabeling by one odd permutation in every packet interchanges the lines.
 \end{itemize}
 \end{theorem}
 \begin{proof}
 For the induction below, the small-degree versions use only the relevant inputs, with no ordinary high-degree character assumption. All conclusions allow coupled top orbits.
 
-For \(a\ge6\) first take \(N\)-inertia and then weight inertia as in \refsec{sec:filter}. On every nonscalar distinct pair use C or Appendix~\ref{app:frames}. On each split class use the unit frame and O with the frame proof in Appendix~\ref{app:frames}. For the scalar pair use S. Enlarge the top sum separately by class and apply the cut. This already proves the result without analyzing the top in these degrees.
+For \(a\ge6\) first take \(N\)-inertia and then weight inertia as in \refsec{sec:filter}. On every nonscalar distinct pair use C or Appendix~\ref{app:frames}. On each split class use the unit frame and O with the frame proof in Appendix~\ref{app:frames}. For the scalar pair use S. Enlarge the top sum separately by class and apply the cut. This already proves the result without analyzing the top in these degrees. For the \(885\) distinct nonscalar transpose pairs in degrees \(13\)--\(19\) compare also~\cite[Proposition 7.7]{PengWu2026Reduction}.
 
 Now let \(a=3,4,5\). Induct lexicographically on \((b,|K|)\) in the class containing \(A_a^b\), for \emph{all} characters. For the empty list the claim is immediate. If the top is trivial, \eqref{eq:clifford-avg} and \eqref{eq:s6.2} have only fixed prices. Ordinary dominance and the cut suffice. Restricting to proper inertia in \refsec{sec:filter} decreases \(|K|\) and preserves \(N\). Thus we may assume the \(N\)-label and multiplicity weight invariant throughout in the remaining case. Split classes are oriented as in \refsec{sec:filter}. The nonscalar prices are already available by \refsec{sec:power} and \refsec{sec:colors} at three and four, the stated additional quartic line premise, and C at five.
 
 Consider an orbit of the top \(T\) on the packets.
 \begin{enumerate}
-\item If it has size two through four, apply the reciprocal coset bound to the entire orbit, using Lemma~\ref{lem:four} at five or \(W_a(4)\) in the smaller degrees. If the orbit is primitive non-giant of size at least five, use NG instead. The kernel of this action is proper and contains \(N\), and the complementary permanent is counted only once in the bound for each coset.
+\item If its size \(m\) is two through four and \(a\le4\), the projection on all letters of the orbit is solvable, being contained in \(S_a\wr S_m\). Apply O and Lemma~\ref{lem:projection}. The kernel on the complementary letters retains the alternating factors there, so induction applies with fewer packets. For \(a=5\) and \(2\le m\le4\), apply the reciprocal coset bound with Lemma~\ref{lem:four}. For a primitive non-giant orbit of size at least five use NG. In the last two arguments the kernel of the packet action is proper and contains \(N\), and each coset incurs the complementary permanent only once.
 \item If the orbit is imprimitive, coalesce a nontrivial system of \(h\)-packet cells in that orbit. The induced permutation group on the superblocks is nontrivial. Apply the hybrid bound in \refsec{sec:hybrid} with \(c=a\). The required subkernels on the remaining letters still contain the independent alternating factors on every retained original packet. With pointwise deletions \(b\) decreases, and without them the kernel lies in the proper kernel of the superblock action. This proves the step by induction. The proof does not require arbitrary subgroups of the coalesced wreath product to satisfy \(\PDC\).
-\item Thus all moving orbits remaining have projections \(T_j=A_{m_j}\) or \(S_{m_j}\), \(m_j\ge5\). The commutator \(T'\) is subdirect in \(\prod A_{m_j}\) and a product of full diagonal strips, with isomorphisms allowed. For clarity, project away one factor at a time. The kernel in the last simple factor is normal under its full projection. If full it is independent. If trivial the last factor is an epimorphic image of the projected product of simple groups. The images of those factors are commuting normal subgroups, exactly one of which is the full nonabelian image. This proves the assertion by induction and shows the strips are intrinsic via equality of the kernels of the simple-factor projections. Sizes within a strip coincide by group orders. Each projection of the image of \(T\) on a strip is injective on that image. Indeed a tuple trivial on one member centralizes the entire diagonal there, hence on every member by normalization. The centralizer of \(A_m\) in \(S_m\) is trivial, since commuting with every three-cycle fixes every triple as a set and therefore every point.
+\item Thus all moving orbits remaining have projections \(T_j=A_{m_j}\) or \(S_{m_j}\), \(m_j\ge5\). The commutator \(T'\) is subdirect in \(\prod A_{m_j}\) and a product of full diagonal strips, with isomorphisms allowed. This is the simple-factor lemma of Scott~\cite{Scott1980}. For clarity, project away one factor at a time. The kernel in the last simple factor is normal under its full projection. If full it is independent. If trivial the last factor is an epimorphic image of the projected product of simple groups. The images of those factors are commuting normal subgroups, exactly one of which is the full nonabelian image. This proves the assertion by induction and shows the strips are intrinsic via equality of the kernels of the simple-factor projections. Sizes within a strip coincide by group orders. Each projection of the image of \(T\) on a strip is injective on that image. Indeed a tuple trivial on one member centralizes the entire diagonal there, hence on every member by normalization. The centralizer of \(A_m\) in \(S_m\) is trivial, since commuting with every three-cycle fixes every triple as a set and therefore every point.
 \end{enumerate}
 For the scalar orbits on a repeated strip we need a squared bound. Let \(V=\max(B,E)\) on one orbit. Take two identical copies of the entire input in orthogonal spaces and regard corresponding packets as one list of length \(2a\). The matrix \(V^{\circ2}\) is at most the three-price matrix of \refsec{sec:hybrid} for \(h=2,c=a\). For \(W\), each of the two candidates is the product of two equal permanent or determinant moduli on the original copies. In an arbitrary reciprocal metric of the doubled space, Cauchy--Schwarz applied separately to the two copies, then the physical cut on each transformed list, bounds this product by the reciprocal price. The unsigned price contains the identity subcell matching, as does the subcell price with the original \(W^2\). On the diagonal \(V_{ii}^2=P_i^2\). Thus
-\begin{equation*}\label{eq:s8.1}
-\FitDisplay{\per (V^{\circ2})\le P_{\rm orbit}^2 .}\tag{8.1}
-\end{equation*}
+\begin{equation}\label{eq:s8.1}
+\FitDisplay{\per (V^{\circ2})\le P_{\rm orbit}^2 .}
+\end{equation}
 This proof does not factor an infimum over metrics that could mix the two copies.
 
 If a repeated strip contains both nonscalar and scalar orbits, one can still use \eqref{eq:s8.1} on its scalar members. For each nonscalar orbit its full nonnegative sum is at most its physical permanent, so the square-sum has the same bound after taking square roots. For each scalar orbit take the pointwise maximum \(V\), disregarding the code there. Sum products over the strip image. By injectivity, Cauchy--Schwarz on any two members bounds their sum by the product of their physical permanents. For every other member a single term is at most its physical permanent, since each entry is at most the geometric mean of physical diagonals. This also explains why a linked pair of orbits cannot simply be counted as two independent top permutations before using the squared estimate.
@@ -327,30 +335,30 @@ Finally, if \(K\) is transitive and its local image is giant, the normal project
 \subsubsection{Full symmetric base}
 
 At two there is just sign beyond the trivial label. At three and four \refsec{sec:colors} lists every nontrivial label. For a full symmetric base, \eqref{eq:clifford-avg} followed by the genuine tensor extension and the nonnegative enlargement in \refsec{sec:filter} proves the pure nontrivial assertion and the following mixed bound. For a type with plus set \(S\) and remaining set \(T\), the inertia contribution is bounded by
-\begin{equation*}\label{eq:s10.1}
-\FitDisplay{\per B[S]\ P_T .}\tag{10.1}
-\end{equation*}
+\begin{equation}\label{eq:s10.1}
+\FitDisplay{\per B[S]\ P_T .}
+\end{equation}
 Apply the bound on each relabeled input separately. In particular arbitrary top coupling of the colors has no further cost. It is enough that the absolute plus comparison hold on each such \(S\). Even in the absence of a general theorem it holds for a singleton, for two packets by \eqref{eq:r2}, and whenever the corresponding reciprocal comparison is available. For \(a=2\) it also holds on internally orthogonal pairs by the argument at the end of Appendix~\ref{app:area}. The pure statement is unconditional.
 
 \subsubsection{Alternating and parity bases}
 
-At two \(A_2^b=1\), which has only the trivial type. At three the simultaneous all-order comparison of \refsec{sec:colors} proves the claim whenever an \(A_3^b\)-constituent has all coordinates nontrivial, even with an intermediate kernel. When \(D=A_3^b\) and trivial coordinates occur, on these the coset sum is \((\per Z\pm\det Z)/2\) entrywise and is bounded by \(L_2\). At the other coordinates the oriented cyclic bounds apply. The same proof gives all characters in this case, with no small-block conjecture. At four this argument with \(L_{3/2}\) works for \(D=A_4^b\) whenever the nontrivial types are three-dimensional, or have the stated separate line comparisons. The latter include the local tests in \refsec{sec:colors}. They are also available for each packet of rank at most two, or through four packets at any rank, or through joint rank seven, by~\cite[Theorem 26.1, Part 7]{PengWu2026Packets}. Here the ranks concern just the appropriate oriented class. The comparison for an individual split line remains open outside the stated ranges.
+At two \(A_2^b=1\), which has only the trivial type. At three the simultaneous all-order comparison of \refsec{sec:colors} proves the claim whenever an \(A_3^b\)-constituent has all coordinates nontrivial, even with an intermediate kernel. When \(D=A_3^b\) and trivial coordinates occur, on these the coset sum is \((\per Z\pm\det Z)/2\) entrywise and is bounded by \(L_2\). At the other coordinates the oriented cyclic bounds apply. The same proof gives all characters in this case, with no small-block conjecture. At four this argument with \(L_{3/2}\) works for \(D=A_4^b\) whenever the nontrivial types are three-dimensional, or have the stated separate line comparisons. The latter include the local tests in \refsec{sec:colors}. They are also available for each packet of rank at most two, or through four packets at any rank, or through joint rank seven, by~\cite[Theorem 26.1, Part 7]{PengWu2026Packets}. Here the ranks concern just the appropriate oriented class. The same theorem gives \(d\le\lfloor(5b+3)/4\rfloor\) for \(b\ge5\). Theorem 28.5 there gives \(d\le\lfloor29b/20\rfloor\), bipartite physical cross-block support, a spanning-tree criterion and an internal squared-overlap sum at most \(2/5\). The test above increases the last threshold to \(23/50\). Separately, the slope of the diagonal bound increases from \(29/50\) to \(4/5\) in Theorem~\ref{thm:aline}. The unrestricted complex-line comparison remains open.
 
 For an intermediate kernel at three or four one can always use \eqref{eq:s6.2} with the actual current code. In particular \(C\) may be zero on the scalar coordinates after taking inertia. In this case the supported independent bits give their power-mean bound even in the presence of nonscalar colors. For the single total-parity constraint \(C=\{\sum s_i=0\}\) on nonsplit packets, \(\mathcal E=\{\epsilon,\epsilon+\mathbf1\}\). An invariant weight need preserve only the unordered bipartition. If its two parts are individually preserved, average the two assignments and apply the positive enlargement to each. If they can interchange, the mixed arrows must be retained. The reduction in \refsec{sec:induction} covers this case at three and four under its specified premises. At five and above the preceding theorems already apply. For a general code, ``pure nontrivial on all coordinates'' is defined only relative to a specified product or chosen normal subgroup. Even a word with every bit one can restrict to the trivial weight on the even code.
 
 \subsubsection{Arbitrary binary code}
 
 For \(a=2\) the exact formula after inertia, with \(T\) its top image, is
-\begin{equation*}\label{eq:s10.2}
+\begin{equation}\label{eq:s10.2}
 \FitDisplay{I=\sum_{\tau\in T} c_\tau\,
  \mathbb E_{\epsilon\in\widetilde\alpha+C^\perp}
  (-1)^{\epsilon\cdot v_\tau}\prod_{i=1}^b
  \begin{cases}
  \per A_{i,\tau i},&\epsilon_i=0,\\
  \det A_{i,\tau i},&\epsilon_i=1 .
- \end{cases}}\tag{10.2}
-\end{equation*}
-Here \(c_\tau\) is the normalized trace at the chosen lift, \(|c_\tau|\le1\). A nonzero weight excludes the all-zero word only. If an invariant part has forced ones, that part can be removed at the nonnegative price of its exterior permanent. If the top is trivial the average is bounded by \(\prod P_i\). More generally \(W\) bounds either modulus. Thus any reciprocal comparison for this actual top suffices. This includes primitive non-giant tops by NG. It includes \(b\le5\) by~\cite[Theorem 4.4]{PengWu2026Packets}. A layer-preserving two-row grid, allowing one common interchange of the layers, has absolute dominance for any count. Indeed view the two layers as packets of length \(b\) with a common permutation within them. For \(b\ge2\) the mixed square estimate of \refsec{sec:repeated} and Cauchy--Schwarz bound the two fibers by \(P_1P_2\) and \(W_{12}^2\) in this new blocking. The pair estimate \eqref{eq:r2} bounds their sum by the joint permanent, and \(b=1\) is immediate. The same argument gives absolute dominance for subgroups with this embedding.
+ \end{cases}}
+\end{equation}
+Here \(c_\tau\) is the normalized trace at the chosen lift, \(|c_\tau|\le1\). One has \(0\in\mathcal E\) if and only if \(\alpha=0\). No particular coordinate need be forced to one. For instance \(C=\langle11\rangle,\ \alpha(11)=1\) gives \(\mathcal E=\{01,10\}\). If an invariant part has forced ones, that part can be removed at the nonnegative price of its exterior permanent. If the top is trivial the average is bounded by \(\prod P_i\). More generally \(W\) bounds either modulus. Thus any reciprocal comparison for this actual top suffices. This includes primitive non-giant tops by NG. It includes \(b\le5\) by~\cite[Theorem 4.4]{PengWu2026Packets}. A layer-preserving two-row grid, allowing one common interchange of the layers, has absolute dominance for any count. Indeed view the two layers as packets of length \(b\) with a common permutation within them. For \(b\ge2\) the mixed square estimate of \refsec{sec:repeated} and Cauchy--Schwarz bound the two fibers by \(P_1P_2\) and \(W_{12}^2\) in this new blocking. The pair estimate \eqref{eq:r2} bounds their sum by the joint permanent, and \(b=1\) is immediate. The same argument gives absolute dominance for subgroups with this embedding.
 
 \subsubsection{Proper subdirect small degrees}
 
@@ -361,14 +369,14 @@ Here are exact structural reductions, independent of a conjectural splitting of 
 \]
 Conversely this formula defines exactly the subgroup for every such datum. At three \(|Q|\) is prime to three and summing the cocycle identity over \(r\) gives \(\beta(q)=v-qv\), \(v\) the average of \(\beta(r)\). A translation conjugation removes it. At four this averaging is unavailable in general.
 
-At three \(M\) projects onto each \(C_3\) under the giant-projection hypothesis. Indeed the 2-group quotient cannot account for any factor of order three. Coordinates with distinct sign functionals of \(Q\) separate in \(M\), since averaging the actions against any one sign projects onto exactly that sign space over \(\mathbb F_3\). Within one such space an arbitrary subdirect linear code is possible. At four \(Q\) projects onto groups containing \(C_3\). The subgroup \(Q_0=Q\cap C_3^b\) projects onto every \(C_3\) since the quotient is a 2-group. The second derived subgroup of \(D\) is contained in \(M\), but by itself may project trivially at \(A_4\) coordinates. Instead take the inverse image of \(Q_0\) inside \(D\). Its projection on each coordinate is normal in the local image, has 2-power index and is contained in \(A_4\). It is \(A_4\), since \(A_4\) is generated by three-cycles. Its commutator is contained in \(M\) and projects onto \(V_4\). Over \(\mathbb F_4\) each translation module splits into the two inverse characters of \(Q_0\) given by its coordinate. Character averaging, whose denominator is odd, projects onto the corresponding eigenspaces. Combining inverse characters descends to \(\mathbb F_2\). Thus \(M\) separates across the classes of coordinate characters up to inversion. A singleton class supplies the full supported translation group. Full translations alone do not force independent three-cycles.
+For the projection assertions in this paragraph assume \(D_i\ge A_3\) at every coordinate in degree three, or \(D_i\ge A_4\) at every coordinate in degree four. At three \(M\) projects onto each \(C_3\). Indeed the 2-group quotient cannot account for any factor of order three. Coordinates with distinct sign functionals of \(Q\) separate in \(M\), since averaging the actions against any one sign projects onto exactly that sign space over \(\mathbb F_3\). Within one such space an arbitrary subdirect linear code is possible. At four \(Q\) projects onto groups containing \(C_3\). The subgroup \(Q_0=Q\cap C_3^b\) projects onto every \(C_3\) since the quotient is a 2-group. The second derived subgroup of \(D\) is contained in \(M\), but by itself may project trivially at \(A_4\) coordinates. Instead take the inverse image of \(Q_0\) inside \(D\). Its projection on each coordinate is normal in the local image, has 2-power index and is contained in \(A_4\). It is \(A_4\), since \(A_4\) is generated by three-cycles. Its commutator is contained in \(M\) and projects onto \(V_4\). Over \(\mathbb F_4\) each translation module splits into the two inverse characters of \(Q_0\) given by its coordinate. Character averaging, whose denominator is odd, projects onto the corresponding eigenspaces. Combining inverse characters descends to \(\mathbb F_2\). Thus \(M\) separates across the classes of coordinate characters up to inversion. A singleton class supplies the full supported translation group. Full translations alone do not force independent three-cycles.
 
 For either degree, choose a character \(\alpha\) occurring on the normal subgroup \(M\triangleleft K\), and take its isotypic component in the inertia group by \eqref{eq:clifford-avg}. Normality follows from normality of \(V^b\) in the wreath group. If \(\rho\) is the resulting representation then \(\rho(m)=\alpha(m)I\). For each actual lift \(u\) of a coset modulo \(M\), write \(z_i(t)\) for the packet monomial of \(u\) preceded on its source \(i\) by translation \(t\). Its total contribution is exactly
-\begin{equation*}\label{eq:s10.3}
+\begin{equation}\label{eq:s10.3}
 \FitDisplay{\frac{\tr \rho(u)}{\dim\rho}
  \mathbb E_{\epsilon\in\widehat{V^b},\,\epsilon|_M=\alpha}
-       \prod_i\sum_{t\in V}\epsilon_i(t)z_i(t).}\tag{10.3}
-\end{equation*}
+       \prod_i\sum_{t\in V}\epsilon_i(t)z_i(t).}
+\end{equation}
 Indeed expansion of the product averages to zero off \(M\), and to \(\alpha\) on \(M\). This retains the linked linear parts and any multiplier on the inertia representation. At three the nontrivial Fourier factors in \eqref{eq:s10.3} are the cubic lines. Summing over many remaining linear-part lifts without controlling their multiplicity does not follow from the line comparison.
 
 Another sufficient condition on an arbitrary small subdirect kernel is the reciprocal top comparison \(\sum_{\tau\in T}\prod W_{i,\tau i}\le P\), together with the vector bound for the single \(S_a\) packet, by \refsec{sec:hybrid} and subgroup and product closure. This is a statement about the single top image, including intransitive images. For \(S_2\) the two scalars prove the vector bound. For \(S_3\) an elementary proof follows. At four the vector bound for this route is supplied by~\cite[Theorem 2]{PengWu2026Solvable}. It is distinct from the trace comparison of \refsec{sec:colors}.
@@ -380,3 +388,494 @@ For the cubic vector bound write \(a,b,c\) temporarily for the three squared edg
 For a fixed \(a\ge2\), pad an arbitrary instance \((K,\chi,A)\) with a single disjoint orthonormal packet in a fresh summand. Take \(K\times S_a\), character \(\chi\boxtimes\sgn \), and the block-diagonal input \(A\oplus I_a\). The new character has nontrivial restriction to the enlarged base, and both sides are exactly unchanged. This preserves the full symmetric base class, the product-containing class, and the condition on coordinate projections. For the full alternating base with \(a\ge3\) use \(A_a\) and any nontrivial irreducible instead. Thus the all-\(b\) assertion for all nontrivial restrictions already implies the corresponding all-character assertion in these classes. This is a statement about the actual trace problem. It does not logically require proving a stronger entrywise absolute comparison. In particular padding an arbitrary plus-top instance proves that a theorem for \emph{every} mixed type must also resolve the original trivial-sector question.
 
 Padding produces an extra fixed packet. The implication concerns families allowing arbitrary tops and does not assume that padding preserves transitivity. This completes the small-degree assertions of Theorem~\ref{thm:ext}.
+\subsection{Decoupling selected types from the remaining top}\label{sec:decouple}
+The next assertion explains why a subdirect top presents a different problem from a product of color stabilizers. Retain the notation of \eqref{eq:fourier-block}. On packets of one type write \(m_i=m_\pi(X_i)\), \(L_{ii}=m_i\), \(L_{ij}=L_\pi(X_i,X_j)\) for \(i\ne j\). Say a type can be summed absolutely if
+\begin{equation}\label{eq:local1}
+\FitDisplay{\operatorname{per}L\le P_{[b]}}
+\end{equation}
+
+on every list. Absolute summation here takes place \emph{after} performing the local Fourier sums.
+\begin{theorem}\label{thm:twenty}
+The comparison \eqref{eq:local1} holds for sign in every degree at least two, and for the twenty labels indicated below. The two other nontrivial labels have the sufficient tests of \refsec{sec:quart}.
+\end{theorem}
+\begin{center}\small
+\begin{tabular}{@{}llrl@{}}\toprule
+Group & Nontrivial labels covered & Count & Other nontrivial labels\\\midrule
+\(S_2\)&sign&1&---\\
+\(S_3\)&sign, \(21\)&2&---\\
+\(A_3\)&\(\omega,\bar\omega\)&2&---\\
+\(S_4\)&sign, \(31,211,22\)&4&---\\
+\(A_4\)&\(3\)&1&\(\omega,\bar\omega\)\\
+\(S_5\)&sign, \(41,2111,32,221,311\)&6&---\\
+\(A_5\)&\(4,5,3_+,3_-\)&4&---\\\midrule
+Total&&20&2\\\bottomrule
+\end{tabular}
+\end{center}
+The sign assertion is Corollary~\ref{cor:ext}. The smaller nonscalar cases follow from \refsec{sec:colors} and the five-letter ones from C. We give a second proof with explicit local tests in \refsec{sec:localtest}. In the following argument \(F_C(g)=f_C(g)\) and \(K_{ij}=K_{\pi_i}(X_i^*X_j)^{\mathsf T}\) for positions of the same type, with \(f=\dim\pi_i\) on each cycle as in \eqref{eq:fourier-block}. We call the selected types charged.
+Suppose first \(K=B^b\rtimes Q\), with pure block permutations. Write \(\theta=\bigotimes_i\pi_i\). The top stabilizer \(Q_\theta\) preserves each type. Identify equal models. Permuting these tensor factors extends \(\theta\) genuinely to \(I=B^b\rtimes Q_\theta\). Indeed the permutation operators multiply exactly and implement the required conjugations. On the isotypic space divide the action by this extension. The quotient operators commute with the base, so they act on the multiplicity space only, giving an ordinary irreducible representation \(\tau\) of \(Q_\theta\). The factor set of this extension is one, irrespective of the Schur multiplier of the abstract top group.
+
+For the inertia character the contraction is \eqref{eq:g16}, or equivalently
+\begin{equation}\label{eq:local3}
+\FitDisplay{I_\psi^I(A)=\sum_{q\in Q_\theta}\frac{\operatorname{tr}\tau(q)}{\dim\tau}
+   \prod_{(i_1\ldots i_k)\ \mathrm{in}\ q}
+   \frac{\operatorname{tr}(K_{i_1 i_2}\cdots K_{i_k i_1})}{f^k}.}
+\end{equation}
+A singleton cycle costs \(m_i\). For every longer cycle use two Hilbert--Schmidt norms by Cauchy--Schwarz and operator norms on the remaining factors, then bound each operator norm by its Hilbert--Schmidt norm. Consequently \eqref{eq:local1} bounds the sum of absolute values \emph{after} the internal sums. The same estimate works with any unit matrix coefficient of the top in place of its normalized trace. This does not assert a sum of absolute values of all original monomials or a vector bound for arbitrary base vectors.
+
+\begin{theorem}[Decoupling]\label{thm:decouple}
+In the pure permutation setting, select any union \(C\) of types obeying \eqref{eq:local1} and let \(R\) be its complement. A sufficient remaining comparison is ordinary trace dominance on \(B^R\rtimes U\), where \(U\) is the subgroup of \(Q_\theta\) fixing every cell of \(C\). It suffices to check the constituents on the remaining space. In particular if only trivial types remain this is the permanent-packet comparison for \(U\) on those cells. When the top stabilizer is a direct product, trace dominance on each corresponding wreath factor suffices even without \eqref{eq:local1}.
+ No assumption of \(\PDC(Q)\) is required.
+\end{theorem}
+\begin{proof}
+Here is a more general precise form and its proof. Let the inertia group preserve \(C,R\) and contain the independent source groups \(D_C=\prod_{i\in C}D_i\) supported on \(C\), normal as a product, acting isotypically. Let \(H'\) fix all letters of \(C\). The kernel of the action on \(C\) modulo \(D_C\) is \(D_C\times H'\), since its action on \(C\) can be canceled inside \(D_C\). Choose one representative \(s\) per coset of this kernel. Each source bijection \(s_i\) implements an equivalence from its model to the target model, say by a unitary \(V_i\). On the isotypic space \(s\) acts by the tensor permutation with these intertwiners times a unitary \(W_s\) on the multiplicity space, by the commutant argument. On \(H'\) the latter space has an ordinary representation \(\eta\). Choices of \(V_i\) may introduce scalar multipliers canceled on the multiplicity side.
+
+The sum on this coset factors. Its charged factor is the normalized cycle contraction of the source matrices
+\[
+\FitDisplay{\left(\sum_{g\in D_i}V_i\pi_i(g)\prod_l (A_{i,qi})_{l,s_i g l}\right)^t .}
+\]
+The other factor is
+\[
+\FitDisplay{(\dim\eta)^{-1}\sum_{h\in H'}\operatorname{tr}(W_s\eta(h)) F_{A[R]}(s_R h).}
+\]
+Its absolute value is at most \(I_\eta^{H'}(A[R])\). To see this, \(H'\) is normal in \(I\), and one can work with a single lift at a time. On the space of the restricted letters use the conjugate tensor permutation representation at the conjugate ordered tensor so its coefficient is \(F_{A[R]}(t_R)\). The unitary \(W_s\) implements conjugation by \(s\) on \(\eta(H')\), since the charged part of every \(h\) is the identity. Thus the product unitary commutes with the average projection for \(H'\) in the tensor representation. Compress that unitary to the projection and take the sum of the diagonal coefficients at the multiplicity basis tensored with that conjugate ordered root vector. Their absolute sum is at most the sum of the corresponding projection diagonals. Multiplication by \(|H'|/\dim\eta\) gives the stated inequality. No extension relation on powers of \(s\) is needed.
+
+It follows that the sum of the absolute charged contractions over these \emph{distinct cosets} times the remaining trace bound suffices. In the pure permutation setting the cosets correspond precisely to the different restrictions of \(q\) to \(C\). Enlarging to independent permutations within each charged type gives a product of the permanents in \eqref{eq:local1}. Equation~\eqref{eq:r1} gives the physical cut to finish the proof. In the direct product case each irreducible factors by the commuting actions and Schur's lemma, the original sums multiply, and the same cut applies. For the full wreath products the stabilizer is the product of the full wreath products on the types, using the actual base \(B\). A subgroup with diagonal simultaneous swaps on two pairs of different types shows why an arbitrary top stabilizer need not be such a product.
+
+\end{proof}
+For a direct base with arbitrary lifts the invariant classes must respect \emph{transport} by the actual bijections, including any outer automorphisms induced by them. Trivial versus nontrivial is always preserved. For example on two \(A_3\) cells add a swap accompanied by the same transposition in both cells. Its square is one and it stabilizes \((\omega,\bar\omega)\). Distinct restrictions to the charged letters modulo the base may have the same top action when the residual letters move. Counting just one of these would lose multiplicity. If all cells are charged and the base is the full kernel, there is exactly one coset per top element. For \(D=A_n^b\) and all cells nontrivial the bounds above also work with arbitrary lifts for the listed types. For the split types of \(A_3,A_5\), relabel each cell once by an odd permutation if necessary to make the labels equal in each orbit. Every remaining transport there is even because odd conjugation swaps the two labels. For an extendible type use one symmetric extension. A sum with prescribed parity is half the sum or difference of the two extended Fourier matrices, up to unitary factors. Its longer-cycle price is bounded by the larger norm, and its singleton absolute trace by the average of the two nonnegative normalized traces. For \(A_4(3)\) use the common local price in the quartic calculation and for \(A_5(4),A_5(5)\) the common estimates in the five-letter calculation. The same reasoning covers pure permutations.
+
+For a nonproduct kernel a constituent need not have well-defined factors. Even for the diagonal binary kernel \(D=\{00,11\}\) the restrictions of \((\mathrm{sgn},1)\) and \((1,\mathrm{sgn})\) agree and a swap preserves this character. Its apparent support is not invariant. One may instead apply the argument to the normal product of actual one-cell subgroups \(\prod_i(D\cap S_{n,i})\) and count every coset as above. This product can be trivial.
+
+If \(A_n^b\le D\le S_n^b\) and every alternating label is covered and nontrivial, apply the two successive inertia reductions of \refsec{sec:filter}. The affine average in \eqref{eq:s6.2} uses the larger of the two moving norms on each extendible pair and the larger diagonal trace on fixed points. The bounds below are simultaneous for these pairs. At split sites orient the models first. This yields the same conclusion for intermediate kernels.
+For independent one-cell kernels of degree three with every type nontrivial, the only extra subgroup up to conjugacy is a single transposition. Its normalizer is itself. After aligning its support, its sign price is a two-by-two determinant times the remaining scalar entry. The diagonal is at most one and the unit frame follows by Hadamard. The \(n=3,b_i=1\) case of the transfer criterion applies. This covers every direct kernel with no trivial factors in degrees two and three, including arbitrary lifts.
+
+For a trivial residual type in Theorem~\ref{thm:decouple} put \(G_{ij}=\sum_{g\in B}F_{A_{ij}}(g)\). What is needed is \(I_\mu^U(G)\le P_R\), for each residual constituent \(\mu\). Even a comparison with \(\operatorname{per}G\) would still leave the physical comparison with \(P_R\). For \(B=S_n\) or \(A_n\) the residual test holds on zero, one or two cells, since \(G_{ii}\le P_i\) by the half sum with the determinant in the alternating case, and \eqref{eq:r2} pays \(|G_{12}|^2\). It holds for any count if \(U\) is trivial. In the symmetric-base case it holds also for three residual cells when \(n\ge3\). In fact \(R_{ij}\ge1+(2^n-1)t_{ij}^2\) for \(t_{ij}=|G_{ij}|/\sqrt{P_iP_j}\). Symmetrize each normalized packet tensor first and expand the full symmetrizing projection according to the number \(k\) exchanged. There are \(\binom nk^2\) choices of the exchanged subsets after the normalization by the two packet permanents. The exchange expectation is \(\operatorname{tr}(\rho_{i,k}\rho_{j,k})\) for the \(k\)-slot reductions. If \(U,V\) are the corresponding flattenings, it equals \(\|U^*V\|_{\rm HS}^2\), at least \(|\operatorname{tr}U^*V|^2/\binom nk\). Indeed the flattening rank is at most \(\binom nk\) by the subset expansion of a symmetrized product. The trace modulus is \(t_{ij}\). Sum \(k\ge1\) and retain the constant for \(k=0\). On three cells the normalized absolute price is at most \(1+3t_{\max}^2+2t_{\max}^3\), covered by the strongest pair and the cut. In rank one nontrivial base types give zero directly, because all monomials are the same and the character sum vanishes.
+For \(B=S_2,S_3,S_4,S_5,A_3,A_5\) there is an exact equivalence inside the family \(B^b\rtimes Q\) as \(b,Q\) vary. Dominance whenever the base type is nontrivial somewhere is equivalent to dominance for homogeneous \emph{trivial} base and all \(Q\). Sufficiency is Theorems~\ref{thm:twenty} and~\ref{thm:decouple}. For necessity append a single independent cell with any nontrivial irreducible of \(B\) and keep the original top fixing the new cell. Padding by \(I_n\) multiplies both sides by one. For \(A_4\) one must also supply the two remaining homogeneous scalar comparisons to obtain this sufficiency.
+
+Even with the \emph{full} top prescribed there is a necessary consequence for every nontrivial \(B\). If the trivial-top-character comparison \(\operatorname{per}G\le P\) for the trivial base failed with ratio \(c>1\), take \(k\) orthogonal copies of this Gram and append an identity cell of nontrivial type. On the \(kb\) trivial cells take the trivial representation of the full corresponding wreath product. Its ratio is \(c^k\), because the matrix of packet sums is block diagonal. Induction from the stabilizer of the exceptional cell is irreducible. Indeed the translates have different isotypic types and any invariant subspace must decompose over them, then contain all or none by irreducibility at the stabilizer. Its normalized ratio is at least \(c^k/(kb+1)\) by \eqref{eq:clifford-avg} and positivity. This exceeds one eventually. This amplification uses the trivial top character on the replicated part. A general top immanant need not multiply on block diagonal sums with a prescribed irreducible label.
+
+\subsection{Local tests for the twenty labels}\label{sec:localtest}
+We spell out a sufficient test using the excess on the physical diagonal. It permits the proof for five letters without assuming the full five-letter classification. In this argument \(K(C)\) denotes the transpose of \eqref{eq:fourier-block}, \(w\) is as in \refsec{sec:fock}, and \(\rho_i\) is the density of \refsec{sec:marginal}. All roots have unit norm. We use \eqref{eq:r1} and \eqref{eq:r2} in the form already proved. A subscript \(ij\) on a physical permanent means the two-packet set.
+By the mixed Gram formula \(L_{ij}\le\sqrt{m_i m_j}\). Reciprocal changes of metric preserve the cross Gram, so \(m_i\le P_i\) for all lists implies \(L_{ij}\le\sqrt{P_iP_j}w_{ij}\). More generally a bound \(\|K(A_{ii})\|_{\rm HS}^2\le f^2 qP_i^2\) for all lists gives \(L_{ij}^2\le qP_iP_j w_{ij}^2\) by Hilbert--Schmidt Cauchy--Schwarz on \(Z_X Z_X^*, Z_Y Z_Y^*\).
+
+\subsubsection{An all-count transfer criterion}
+
+Take a nonnegative symmetric price with diagonal \(b_i\in[1,P_i]\) and off-diagonal entries \(L_{ij}=\sqrt{b_i b_j}\,t_{ij}\), \(0\le t_{ij}\le1\). Put \(t_{ii}=0\),
+\(M_i=X_i X_i^*,\ s_i=\sum_{l<k}|(A_{ii})_{lk}|^2\), \(h_i=(1+s_i)^{2/n}-1\). Suppose
+\begin{equation}\label{eq:local6}
+\FitDisplay{L_{ij}^2\le\prod_{x\in X_i} x^* M_j x,\qquad
+ P_{ij}/(b_i b_j)\ge1+\min(2t_{ij},3t_{ij}^2).}
+\end{equation}
+Define
+\[
+\FitDisplay{\ell(v)=\min\{1.8v/(1+4v),\,0.3,\,1.8/(4.5+v)\},\quad
+ B(h)=\int_0^{\min(h,1.5)}\ell(v)\,dv .}
+\]
+All terminating decimals denote rationals. The local test is
+\begin{equation}\label{eq:local7}
+\FitDisplay{\log b_i\le(1-2/n)\log P_i+
+ \min\{B(h_i),\,1.8\log(1+h_i/4.5),\,(1.8/n)\log b_i\}.}
+\end{equation}
+Then the permanent of this price matrix is at most \(P_{[b]}\). The same holds when its diagonal is decreased.
+
+To prove this suppose a shortest failing list exists. It has no isolated vertices by the physical cut. Set \(Z=\operatorname{per}(I+t)\) and give each permutation probability proportional to its product of entries of \(I+t\). Write \(\delta_{ij}\) for the probability of both fixed. Minimality and the cut give
+\begin{equation}\label{eq:local8}
+\FitDisplay{\delta_{ij}=Z_{-i-j}/Z < b_i b_j/P_{ij}.}
+\end{equation}
+Here and below the empty permanent is one.
+
+For \(r\ge0\) solve \(r=x^2/(1+x)\) with \(x\ge0\), and put
+\[
+\FitDisplay{U(r)=\min\{126/151,x/(1+r)\},\qquad y=(1+r)U(r),\qquad D(y)=y-\log(1+y),}
+\]
+\[
+\FitDisplay{J(y)=D(y)/y,\quad
+ \Phi(y)=D(y)-\int_0^y\left(\frac{t}{1+t}\right)^2 e^{-1/[t(1+t)]}\,dt,\quad
+ g(r)=2[\Phi(y)-U(r)J(y)] .}
+\]
+Use continuous values at zero. The scale increases to its cap at \(x=9/5,\ r=81/70\). The scalar checks in the entropy and scalar certificates below give \(g'\ge\ell\) on both branches. Choose \(u_i=U(R_i')\) with
+\[
+\FitDisplay{r_i=\sum_{j\ne i}t_{ij}u_j/u_i,\qquad R_i'=h_i+b_i^{1/n}r_i .}
+\]
+Such positive numbers exist. Start all \(R_i'\) at the smallest row sum of \(t\) and update each to the solution above \(h_i\) of
+\((R_i'-h_i)U(R_i')=b_i^{1/n}\sum_j t_{ij}u_j\).
+The map is increasing and the start is a subsolution. A common upper bound is \(\max_i(h_i+b_i^{1/n}\sum_j t_{ij})\), a supersolution. Restrict to the monotone limit.
+
+Put \(T=\sum u_i M_i\), \(v_x=x^*Tx\). The geometric mean of \(v_x\) over the packet is at least \(y_i=(1+R_i')u_i\). Indeed geometric means are superadditive by H\"older. The diagonal contribution is at least \(u_i(1+s_i)^{2/n}\), since the within-row excesses belong to \([0,s_i]\), sum to \(2s_i\), and the chord of \(\log(1+t)\) gives the bound. Each external contribution is at least \(u_j(b_i b_j)^{1/n}t_{ij}^{2/n}\ge u_j b_i^{1/n}t_{ij}\) by \eqref{eq:local6}.
+
+We give the radial lower bound explicitly. In the Gaussian norm integral replace each root square \(q=|x^*z|^2\) by
+\[
+\FitDisplay{f_s(q)=\begin{cases}
+       e^{sq/(1+s)}/(1+s)&q\le1/s,\\
+       sq\,e^{1/(1+s)}/(1+s)&q\ge1/s
+       \end{cases}}
+\]
+with \(s=y_i>0\). This can only lower the integral. The two functions \(q,f_s(q)\) have equal mean one under \(e^{-q}dq\) by integration, and \(f_s(q)/q\) decreases to a constant below one. Condition on the perpendicular coordinates. The other factors have nondecreasing circular means along the chosen complex line. In fact their logarithms are convex increasing functions of the log squared modulus of an affine holomorphic function, as \(q(\log f_s)'(q)\) increases to one. They are subharmonic by the submean inequality, hence so is the product by exponentiation. A regularization by adding a positive constant to raw squares handles zeros. Subtract the circular mean at the single crossing and integrate to prove the assertion successively.
+
+Change the trial law to a centered complex Gaussian with covariance \(I+T\) and apply log Jensen. The log density cost is \(\operatorname{tr}T-\log\det(I+T)=\operatorname{tr}T J(T)\le\sum_i u_i\sum_{x\in X_i}J(v_x)\) by scalar concavity of \(J\) on spectral measures, using \(J(v)=\int_0^1 tv/(1+tv)\,dt\). Write \(F_s(v)=\mathbb E\log f_s((1+v)E)\) for a unit exponential \(E\). It is convex in \(\log(1+v)\) and
+\[
+\FitDisplay{F_y(y)=\Phi(y),\qquad (1+v) F_s'(v)=
+ \frac{s}{1+s}\big(1+v(1-e^{-1/[s(1+v)]})\big).}
+\]
+For the first identity the correction to \(D(y)\) is \(\int_\beta^\infty e^{-t}dt/t-y e^{-\beta}\), \(\beta=1/[y(1+y)]\). Differentiate and take the zero limit. The second follows by integrating the two derivative branches.
+
+The tangent in \(\log(1+v)\) at \(v=y_i\) has slope \(c\ge y_i/(1+y_i)\ge u_i/2\) since \(u_i\le1,\ y_i\ge u_i\). The function \(c\log(1+v)-u_i J(v)\) is convex increasing in \(\log v\). Indeed \((vJ'(v))'=(1+v)^{-2}-J'(v)\le1/[2(1+v)^2]\) by the integral for \(J\), and the log derivative starts at zero. The geometric mean bound now gives
+\begin{equation}\label{eq:local9}
+\FitDisplay{\log P_{[b]}\ge (n/2)\sum_i g(R_i').}
+\end{equation}
+For \(h\ge0,\ k\ge1\), the difference \(g(h+kr)-g(r)\) is at least
+\(\min\{B(h),1.8\log(1+h/4.5),1.8\log k\}\).
+Integrate \(\ell\) between the arguments. When both are at most \(1.5\) the integral increases with \(r\). When they straddle \(1.5\) its derivative \(k\ell(h+kr)-\ell(r)\) is nonincreasing, so use the endpoints. At zero the integral is at least \(B(h)\). With both arguments above \(1.5\) the integral is \(1.8\log((4.5+h+kr)/(4.5+r))\), giving the other two alternatives. Combining \eqref{eq:local9} with weight \(2/n\) and the cut with weight \(1-2/n\), \eqref{eq:local7} yields
+\[
+\FitDisplay{\log P_{[b]}\ge\sum_i\log b_i+\sum_i g(r_i).}
+\]
+The entropy argument below proves \(\log Z\le\sum_i g(r_i)\), the contradiction. In particular for \(b_i=1,\ n\ge3\), \eqref{eq:local9} and the simpler baseline in the entropy argument already suffice by \(3g(r)\ge\log(1+r^2)\), without the pair hypothesis.
+
+\subsubsection{The entropy bound}
+
+Here only \eqref{eq:local6}, \eqref{eq:local8}, and the scales \(r_i=\sum_j t_{ij}u_j/u_i\) with \(u_i\le126/151\), equal to the cap if \(r_i\ge81/70\), are needed. All logarithms are natural. Use \(H(m)=-m\log m-(1-m)\log(1-m)\) and \(0\log0=0\).
+
+Let \(p_{ij}=\Pr(\sigma i=j)=p_{ji}\) by reversal. At row \(i\) put \(m=1-p_{ii}\), \(p=\max(m/2,\max_{j\ne i}p_{ij})\), \(A=2p-m\). Mark its unique largest off-diagonal neighbor \(j\) only if \(A>0\). Write \(f=1-m\), \(c=m-p\) and
+\[
+\FitDisplay{6C=2(m\log m-p\log p-c\log c)+f\log f-(1-p)\log(1-p)-(1-c)\log(1-c).}
+\]
+The baseline upper bound for \(\log Z\) is a sum of costs
+\begin{equation}\label{eq:local10}
+\FitDisplay{m\log r_i+H(m)/2-C-mD(P_i^{\rm off}\Vert Q_i),\qquad
+ P_i^{\rm off}(j)=p_{ij}/m,\quad Q_i(j)=t_{ij}u_j/(u_i r_i).}
+\end{equation}
+Here \(D\) denotes relative entropy. Indeed \(\log Z\) is the expected log weight plus the entropy of the permutation. Scaling each off-diagonal weight by \(u_j/u_i\) does not change a product. The log weight in a row contributes \(m(\log r_i-H(P_i^{\rm off})-D(P_i^{\rm off}\Vert Q_i))\).
+
+Apply \eqref{eq:a11} and \eqref{eq:a12} to the row vector with the off-diagonal mass concentrated at \(p,c\). Convexity of the correction permits this concentration with the diagonal fixed. Evaluation gives \eqref{eq:local10}, with
+\[
+\FitDisplay{6C=2m H(p/m)+\int_0^p\int_0^c(f+s+t)^{-1}dt\,ds .}
+\]
+It increases with \(m\) at fixed \(A\) because both \(p,c\) increase and \(p/m\) decreases toward \(1/2\). At fixed \(m\) it decreases with \(A\), directly by differentiating the finite formula. In particular \eqref{eq:local10} is at most \(\log(1+r_i^2)/2\), by optimizing in \(m\). For a marked row with \(r_i\ge81/70\) we can replace \(m\log r_i-mD\) by
+\begin{equation}\label{eq:local11}
+\FitDisplay{m\log(r_i+v)-p\log(1+v)}
+\end{equation}
+for any \(v\ge0\). Tilt weight \(j\) by \(1+v\), use \(t_{ij}u_j/u_i\le1\) and drop the new nonnegative divergence.
+
+For a marked row put \(h=1-p_{jj},\ \delta=\delta_{ij},\ z=t_{ij}^2\delta,\ X=p-z\). The probability of transposing the pair is \(z\). Either directed arrow occurs with probability \(2p-z\le m\). The probability of at least one exit from the pair is \(1-\delta-z\le m+h-2p\). Consequently
+\begin{equation}\label{eq:local12}
+\FitDisplay{A\le z\le\min(p,1/3),\quad
+ z\le\delta\le1-z-k(z),\quad h\ge A+k(z),\quad 1-h-\delta\le z-A,
+ \qquad k(z)=\min(2z,2\sqrt{z+z^2}-3z).}
+\end{equation}
+Indeed \eqref{eq:local6},\eqref{eq:local8} give \(\delta+\min(2\sqrt{z\delta},3z)\le1\). This implies the displayed upper bound and \(z\le1/3\), using \(\delta\ge z\). The function \(k\) is concave, \(k(1/3)=1/3\), and \(z+k(z)\) increases.
+
+Define
+\[
+\FitDisplay{B_*(L,X,q)=\tfrac16\sup_{K\ge1}\{L\lambda_K(q)-X\log K\},\qquad
+ \lambda_K(q)=-\log(q+(1-q)/K).}
+\]
+Use zero when \(q\ge1\) or \(L=0\). Otherwise this equals \(L/6\) times the binary divergence of \(1-X/L\) from \(q\) if \(1-X/L>q\), and zero otherwise, by maximizing in \(K\). It increases with \(L\), decreases with \(X,q\), and \(B_*(Y+X,X,q)\) decreases with \(X\) since \(\lambda_K\le\log K\).
+
+The following three savings can be subtracted simultaneously from \eqref{eq:local10} or its version with \eqref{eq:local11}.
+\begin{equation}\label{eq:local13}
+\FitDisplay{S=B_*(f-\delta+X,X,f/(f+p)),\quad
+ R=B_*((p+z)/2,X,p/h),\quad
+ F=B_*(z,z-A,f/(1-p)).}
+\end{equation}
+To verify this, compare the baseline predictor to a modified one. Its expected log gain is a lower bound on the original conditional divergence by nonnegativity for the modified prediction.
+
+\par\smallskip\noindent\(\bullet\)\enspace At \(i\), if row \(j\) was exposed and moved and both columns \(i,j\) are free, increase the relative weight of column \(i\) by \(K\) within those two columns, preserving their combined mass. The masses selecting \(i,j\) on this signal are \((f-\delta)/6,X/6\). In the first case the order must be \(j,i,\sigma^{-1}j\), and in the second \(j,i,\sigma^{-1}i\). This yields \(S\).
+\par\smallskip\noindent\(\bullet\)\enspace At \(j\), if the exposed \(i\) chose its marked \(j\) and column \(i\) is available, raise the return weight by \(K\). The diagonal is gone. With other available mass \(s\in[0,h-p]\) the log gain on a return is \(\log(K(p+s)/(Kp+s))\), at least \(s\lambda_K(p/h)/(h-p)\) by concavity. On a miss subtract \(\log K\). In a transposition, each other column is available on the signal with joint order probability \(1/6\) because its preimage must follow \(j\) after \(i\). For a nonreturn \(i\to j\), the signal requires \(i,j,\sigma^{-1}i\) in order, probability \(1/6\). Conditional on this, the chosen column is available and each other eligible preimage outside the triple follows \(j\) with probability \(1/2\). This yields \(R\), with zero allowed for \(h=p\).
+\par\smallskip\noindent\(\bullet\)\enspace At \(i\), if \(j\) was exposed and fixed and column \(i\) is available, raise the diagonal weight by \(K\). Use the same chord, now with total eligible mass \(1-p\) and preferred mass \(f\). On both fixed, each other column contributes with joint order probability \(1/6\). A move on this signal costs at most \(\log K\), occurring with probability \((1-h-\delta)/6\). This saves \(B_*(\delta,1-h-\delta,f/(1-p))\), at least \(F\) by \eqref{eq:local12}.
+
+The first and third signals have different states of the marked neighbor, and the second requires an unavailable diagonal with a unique sender. Thus no prediction is charged twice.
+
+For clarity, the final scalar check proved by the finite certificate in the finite certificates is
+\begin{equation}\label{eq:local14}
+\FitDisplay{\min_{\text{allowed }v}
+   [m\log(r+v)-p\log(1+v)]+H(m)/2-C-S-R-F\le g(r).}
+\end{equation}
+Use \(v=0\) only below the cap threshold or when unmarked, and set all three savings to zero on unmarked rows. For small and large \(r\) the baseline suffices. This proves the claimed entropy estimate by summation.
+
+\subsubsection{The determinant}
+
+Use \(b_i=1\). Hadamard's inequality gives both the frame in \eqref{eq:local6} and \(t_{ij}=|\det A_{ij}|\le\sqrt{\det A_{ii}\det A_{jj}}\le1\) by exterior Cauchy--Schwarz. For \(n\ge3\) \eqref{eq:r2} gives \eqref{eq:local6}. For \(n=2\), put \(\gamma_i=|\langle x_{i1},x_{i2}\rangle|\), \(v=\sqrt{(1-\gamma_i^2)(1-\gamma_j^2)}\). The unnormalized first exchange in \eqref{eq:r1} is \(\operatorname{tr}M_i^2 M_j^2\). Indeed differentiating the quadratic gives the matrix \(X_i A_{ii} X_i^*=M_i^2\). This trace is \(\|M_i M_j\|_{\rm HS}^2\ge 2v t_{ij}\), since the two singular values have product \(v t_{ij}\) by taking the second exterior power of \(X_i A_{ij}X_j^*\). It follows that
+\[
+\FitDisplay{P_{ij}\ge (1+\gamma_i^2)(1+\gamma_j^2)+2v t_{ij}\ge1+2t_{ij}.}
+\]
+Here \(\gamma_i^2+\gamma_j^2\ge1-v^2\ge2v(1-v)\) and \(t_{ij}\le v\). Condition \eqref{eq:local7} is immediate. This proves in particular
+\[
+\FitDisplay{\operatorname{per}(\det A_{ij})\le\operatorname{per}(|\det A_{ij}|)\le P_{[b]}}
+\]
+without any hypothesis on symmetric-group immanants.
+
+The analogous absolute consequence on orthogonal pairs is proved in \refsec{sec:orthogonal}.
+
+\subsubsection{Off-diagonal frames}
+
+Normalize rows of a cross matrix \(C\) to Euclidean norm one, treating zero rows by continuity. Set \(a_g=|F_C(g)|\), \(p_w=\prod_l|C_{l,w(l)}|^2\) for any word \(w\). These words have total weight one. The squared Hilbert--Schmidt norm is at most \(\sum_{g,h}|\chi(g^{-1}h)|a_g a_h\) by expansion. The diagonal uses coefficient \(f\) on permutation words. For unequal \(g,h\) mix the two images at differing sites, using all choices with one selected multiplicity profile. Take the profile with one duplicate (type I) or with two duplicates (type II), all remaining occupied symbols single. The complement has the same profile, since each column has total count two. The average \(p_w\) therefore pays \(a_g a_h\) by AM--GM. A single switch gives I and two switches onto disjoint adjacent pairs of a cycle decomposition give II whenever such pairs exist.
+
+The total coefficient on a profile is uniform by row and column permutations. For an alternating group both parities of rows and columns can be corrected independently on type II by exchanging equal positions and exchanging missing symbols. On type I, for \(n\ge4\) one can also swap the two singleton letters and their positions together, then correct the row parity on equal positions. For \(A_3\) a direct bound \(|\sum_{g\in A_3}\chi(g)F_C(g)|\le1\) follows by H\"older on the three cyclic rows and \(\ell^3\le\ell^2\).
+
+Here are the charges per fixed \(g\) for the remaining estimates. Entries list the total sent to I and II. A sign twist has the same costs.
+
+
+\begin{center}\small\begin{lrbox}{\tabledata}\begin{tabular}{@{}lccc@{}}\toprule
+group and type & I & II & squared bound after division by \(f^2\)\\\midrule
+\(S_3(21)\) & \(2\) & \(0\) & \(1/2\)\\
+\(A_4\) line & \(11\) & \(0\) & \(1\)\\
+\(S_4(31)\) & \(15\) & \(0\) & \(1\)\\
+\(S_4(22)\) & \(12\) & \(2\) & \(1/2\)\\
+\(S_5(41)\) & \(48\) & \(36\) & \(3/10\)\\
+\(S_5(32)\) & \(55\) & \(40\) & \(11/50\)\\
+\(A_5(3_\pm)\) & \(0\) & \(15+12\sqrt5\) & \(1/3\)\\
+\bottomrule\end{tabular}\end{lrbox}\showtabledata\end{center}
+
+Indeed the profile sizes are \(18\) in degree three, \(144,36\) in degree four and \(1200,900\) in degree five by multinomial counting. Multiply each charge by the group order and divide by the profile size, take the maximum with \(f\), then divide by \(f^2\). The point character is the fixed count minus one, and the two-subset difference is \(\binom{r}{2}+\#(2\text{-cycles})-r\) for \(r\) fixed points. For the point type remove the constant line. For the pair difference in degrees four and five the point module embeds in the pair module by mapping \((v_i)\) to \((v_i+v_j)_{i<j}\), which has trivial kernel. The point permutation character has squared norm two and the pair character squared norm three by counting orbits on ordered pairs of subsets. Hence in each case the indicated remainder has norm one. For \(22\) move two units of the six from double transpositions to II. For \(41,32\) the respective forced I charges from transpositions and three-cycles are \(40,30\), and the flexible charges are \(44,65\). Split the flexible charges in the displayed totals. The two degree-three alternating characters in degree five take values \(3,-1,0,(1\pm\sqrt5)/2,(1\mp\sqrt5)/2\) on the identity, doubles, triangles and the two five-cycle classes. For detail, the exterior square of the four-dimensional standard representation has the indicated parent values below by the exterior-square formula. Its squared character norms are one on \(S_5\) and two on \(A_5\), by class sizes. Thus restriction splits into two inequivalent pieces interchanged by odd conjugation, each of degree three. The unsplit class values are equal halves. Inverses are in the same class, so the values \(x,y\) on the two five-cycle classes are real. Their sum is one, and \(9+15+12(x^2+y^2)=60\) gives the stated pair. Their off-diagonal support permits II throughout.
+
+Undoing row normalization gives the first bound in \eqref{eq:local6} with the indicated constant. Transposition gives the reverse orientation. An extendible alternating type uses the average of the two signed extensions on even permutations, so the larger constant always suffices. For the parent \(S_5(311)\), compression to the two spaces of the even subgroup alone would discard the odd entries. Instead use its character directly. The exterior square takes absolute value two on the 15 double transpositions, one on the 24 five-cycles and zero at the remaining nonidentity classes by \((\chi(g)^2-\chi(g^2))/2\). Assign all 54 units to I, giving squared bound \(1/6\).
+
+\subsubsection{Local tests}
+
+Here take \(b=\max(1,m)\) per packet. For a maximum over several extending types take the largest such \(b\). Once \eqref{eq:local7} and \(b\le P\) are proved, the Gram bound gives \(t\le1\) and \eqref{eq:r2} gives \(P_{ij}\ge P_iP_j+nL_{ij}^2\) in degrees at least three. Thus \eqref{eq:local6} follows. The local test is monotone in the needed sense. In each of its three inequalities move all \(\log b\) terms to the left. The coefficients are positive, so upper bounds on \(m\) and lower bounds on \(s,P\) suffice.
+
+For a triple let \(r+iI\) be its directed triangle product. Then \(r^2+I^2\le(s/3)^3\), \(r\ge(s-1)/2\), \(P=1+s+2r\). The two \(A_3\) lines have \(m=1-r\pm\sqrt3 I\) and the \(S_3\) standard has their average. For \(s\le1/4\), \(m\le1+s/5,\ P\ge1+4s/5\), whence \(b^3\le P\). The remaining compact test is certified by the function cubic in the finite certificates.
+
+For four roots put \(d=\det G,\ G=X^*X,\ w_{ij}=|G_{ij}|^2,\ D=\sum w_{ij}w_{kl}\) over the three opposite pairs. Let \(r+iI\) be the sum of the four triangle products oriented in one \(A_4\) class. Write \(e_j\) for the elementary symmetric functions of the eigenvalues. Direct expansion gives
+\begin{equation}\label{eq:local15}
+\FitDisplay{P=2+2D+4r-d,\quad e_3=4-2s+2r,\quad
+ m_{31}=(4+2s+2r-P)/3,\quad m_{22}=1+D-r,\quad
+ P-m_\pm=1+D+5r\pm\sqrt3 I-d.}
+\end{equation}
+The six four-cycle terms have total absolute value at most \(2D\) by AM--GM on alternating edges. Thus \(3m_{211}\le3-s-D+2D\le3\), since \(D\le s/2\). The \(A_4\) standard uses the average of \(31,211\).
+
+We use a spectral reduction several times. At fixed trace and \(e_2\), a convex function of the elementary coefficients attains a maximum at a spectrum with at most two distinct positive values. Choose a maximizer with most zeros and then largest \(e_3\). For three distinct positive roots vary the constant term of their cubic until a collision or a zero in each direction. The coefficients of the whole polynomial vary affinely and \(e_3\) strictly. One endpoint improves the choice by convexity, a contradiction. Negate for concave minima. Thus with \(k\) nonzero values use \(l\) copies of \(n(1-x)/k\) and \(k-l\) copies of the complementary mean, \(0\le x\le1\). This includes all-equal and rank-one endpoints.
+
+For \(22\), minimize \(P-(1+D-r)^2\) using concavity first at \(D=0,s^2/4\) and then at the two-value spectra. The interval for \(D\) follows by summing the squares of the three opposite edge sums. Both polynomials are nonnegative by the finite certificates, so \(b\le\sqrt P\). For \(31\) and \(s\le1\), set \(D=0\) to decrease \(P\) and increase the nonnegative amplitude. The same concave minimum test gives
+\[
+\FitDisplay{P\ge1+s/2,\qquad m_{31}^2\le P(1+4s^2/25).}
+\]
+These imply \(b\le P\) and \( (1-1.8/4)\log b\le\frac12\log P\), since \(1+4s^2/25\le(1+s/2)^{1/2}\) on this interval. For the other tests we need the first two allowances in \eqref{eq:local7} to cover \(\frac12\log(1+4s^2/25)\). Up to \(s=1/2\) use \(h=\sqrt{1+s}-1\le.225\), \(B(h)\ge.9h^2/(1+4h)\), \(1.8\log(1+h/4.5)\ge1.8h/(4.5+h)\), and \(.08s^2=.08(2+h)^2h^2\). The rest is checked in quartic.
+
+For the larger interval let \(H=G-I_4,\ v_i=(H^2)_{ii}\). Newton identities and expansion give
+\[
+\FitDisplay{\det H=d-1+s-2r,\quad \operatorname{tr}H^4=2s^2-4\det H,\quad
+ \sum v_i^2=s^2+\sum w_{ij}^2-2D,\quad
+ \sum w_{ij}^2\ge s^2/3-2D.}
+\]
+Compare \(\sum v_i^2\le\operatorname{tr}H^4\) to obtain \(D\ge d+s-1-2r-s^2/6\). Hence \(P\ge2s-s^2/3+d\) and \(P\ge4s-6-d\) by \(e_3\ge0\). From \eqref{eq:local15},
+\[
+\FitDisplay{m_{31}=(3+2s+d/2-D-P/2)/3\le
+ \min(1+s/3+s^2/18,(5+d)/3).}
+\]
+For the second bound substitute \eqref{eq:local15} and \(r\ge s-2\). The estimate \(d\le(1-s/6)^2\) is AM--GM on the six pair products of eigenvalues. These bounds imply \eqref{eq:local7} and \(b\le P\) by quartic for \(1\le s\le6\).
+
+For the split \(A_5\) types \(3_\pm\) let \(D\) sum the products of weights on the 15 disjoint edge pairs. Each five-cycle modulus is at most the average of its five disjoint-pair products, by AM--GM and weights at most one. Each class of twelve cycles weights the 15 pairs uniformly by conjugation. Thus by the character values in the frame table and \(\sqrt5\le9/4\),
+\[
+\FitDisplay{m_\pm\le1+4D/15,\qquad m_++m_-\le2-2D/15 .}
+\]
+Positivity then gives \(m_\pm\le5/3\) by splitting at \(D=5/2\). At fixed mass \(s\) maximize \(D\) with fewest positive weights, allowing arbitrary nonnegative weights. Two intersecting edges can be merged to the better endpoint because their product is absent. At most two disjoint edges remain, so \(D\le s^2/4\). The parent \(311\) has the average normalized trace. The five-letter argument below proves \(P^2\ge1+2s/3\). For \(s\le1\) use \((1+s^2/15)^4\le1+2s/3\) by expansion to get \(b\le\sqrt P\). For \(1\le s\le10\) use fivelines in the finite certificates. This completes their local tests.
+
+\subsubsection{The remaining degree-five types}
+
+For \(41,32\), their transposes \(2111,221\) and the corresponding alternating types we prove the bound with \emph{diagonal \(P_i\)}. A common maximum over a transpose pair is permitted. We detail the argument to avoid assuming any external group comparison.
+
+For \(41,32\) there is a unit vector fixed by a two-part stabilizer in the indicated subset module. Indeed the orthogonal projection of a coordinate vector to the constituent is nonzero by transitivity. Its matrix coefficient is constant on stabilizer double cosets, indexed by the number of letters exchanged between the parts. Each double coset sum of \(F_G\) is nonnegative. Averaging on both sides symmetrizes the ordered tensor within the two parts. Swapping \(k\) positions between them contracts their positive \(k\)-slot reduced matrices by a trace of their product, as follows by summing the two exchanged multi-indices. This equals the double coset average. Coefficients have modulus at most one, giving the permanent bound. Averaging the vector over conjugates gives the normalized trace by Schur's lemma.
+
+For \(221\) the signed pair-minus-point character gives
+\(5m=\sum_{|S|=2}\det G[S]\det G[S^c]-e_4\le e_3-e_4\).
+The spectral test of the finite certificates verifies \((e_3-e_4)^4\le625(1+2s/3)\), by the convex maximum reduction. In particular \(m\le P\). For \(2111\) use \(4m=e_4-e_5\le4\). At fixed trace five, equalizing any two eigenvalues increases the expression weakly, since the product coefficient is \(e_2-e_3\) on the remaining three values. It is nonnegative by AM--GM on the three pair products and the trace bound. Iterating on the largest and smallest eigenvalues converges to equality, since the variance decreases by half their squared difference each time. Even-subgroup estimates follow by half sums.
+
+For the normalized point matrix \(H_{ij}=G_{ij}\operatorname{per}G[\widehat i,\widehat j]/P\), put \(d_j=P_{-j}/P=H_{jj}\). The constant eigenvalue is one and the orthogonal complement gives the standard block divided by \(P\). Move multiplication by \(x_j^*z\) in the complementary inner product to the other side as differentiation in direction \(x_j\). Equation \eqref{eq:r1} for that linear form gives \(\|\partial_{x_j}p_{-j}\|^2=P-P_{-j}\). Hence
+\[
+\FitDisplay{|H_{ij}|^2\le |G_{ij}|^2(P_{-ij}/P)(1-d_j)\le\min(d_j,1/2)(1-d_j)\qquad(i\ne j).}
+\]
+Use the cuts at a singleton and the pair for the last step. Since \(d^2+4\min(d,1/2)(1-d)\le5/4\) on \([0,1]\), removing the constant line gives squared price factor \(21/64\). In the signed point module use the complementary determinants, bounded by one in modulus by exterior Cauchy--Schwarz and Hadamard. The full squared sum is at most \((5+2s)/P^2\le5\) by the estimate proved next. Thus for a common normalized matrix \(t\) off the diagonal with \(t=L/\sqrt{P_iP_j}\) we have
+\begin{equation}\label{eq:local16}
+\FitDisplay{t_{ij}^2\le q w_{ij}^2,\quad P_iP_jt_{ij}^2\le F\prod_{y\in X_j}y^*M_i y,\quad
+ (q,F)=(1/3,3/10)\ \text{for the point pair},\quad (1,11/50)\ \text{for the subset pair}.}
+\end{equation}
+These hold in all reciprocal metrics for the respective bounds. In a least failure of \(Z=\operatorname{per}(I+t)\le R_{[b]}\) one has \(R_S<Z/Z_{-S}\) for every nonempty \(S\) by the cut.
+
+\subsubsection{A matching bound}
+
+Here are details of the affine interpolation argument. For \(n=5\) let \(D_i=\min(n\rho_i,I/n)\) spectrally, so \(\operatorname{tr}D_i\le1\). Denote the sum of matching weights including the empty matching by \(\mathcal M\). We claim
+\begin{equation}\label{eq:local17}
+\FitDisplay{R_{[b]}^2\ge\mathcal M(2A),\qquad
+ A_{ij}=(1-5/(4n))\,\tfrac n2\operatorname{tr}(\rho_iD_j+\rho_jD_i).}
+\end{equation}
+
+This is the interpolation of \eqref{eq:r21}, with the improved coefficient from \eqref{eq:frac20}. For clarity the following variance argument gives another way to obtain that coefficient. With derivative matrix \(B\) at one endpoint and current affine matrix \(E\) at the other put \(T=\tr BE,\ C=TE-EBE,\ c=1-\tr E\). The projection and phase integration of \refsec{sec:cap} reduce the gain to the unweighted expectation below.
+
+Under the unweighted Gaussian let \(Y=\sqrt{cT+z^*Cz}\). Its squared real gradient is at most \(\|C\|\), and \(\operatorname{Var}Y\le\mathbb E|\nabla Y|^2/4\) by evenness. For the latter expand in orthonormal products of Hermite polynomials for density proportional to \(e^{-|z|^2}\). Integration by parts or Rodrigues' formula gives derivative lowering coefficients \(\sqrt{2\nu_j}\). Bessel's inequality on the derivatives counts every nonconstant even total degree at least four times. Completeness follows by the entire Laplace transform of a Gaussian-weighted function orthogonal to polynomials and Fourier uniqueness. Approximate a zero radicand by adding \(\epsilon>0\). Since \(\mathbb E Y^2\ge(1-\|E\|)T,\ \|C\|\le T\|E\|\), the squared expectation pays \((1-5/(4n))T\).
+
+On differentiating \(V^2\), both orientations at scale \(u\) therefore pay \(4u(1-5/(4n))\operatorname{tr}D_iD_j\) times \(V_{-ij}^2\). Upgrading the earlier endpoint \(i\) pays \(2(1-5/(4n))\operatorname{tr}[(n\rho_i-D_i)D_j]\) times \(V_{-ij}^2\). Integrate these coefficients as increasing edge activities. A derivative in a matching edge deletes both endpoints, so induction on list size throughout the interpolation bounds \(V^2\) below by the matching sum, starting from one. Average the upgrade order. On disjoint edges the orientations are independently fair, yielding \eqref{eq:local17}. Endpoints with \(c=0\) follow by continuity. For individual unit roots alone the first stage with \(D_i=x_i x_i^*\) and just \(cT\) gives derivative of \(V^2\) at least \(4u(1-u)s\), since \(V_{-ij}\ge1\). Integration proves the promised \(P^2\ge1+2s/3\) for every unit list.
+
+For eigenvalues \(\lambda,\mu\) of the two densities put \(v=\sqrt{\lambda\mu}\). Before the factor \(3/4\) the summand in \eqref{eq:local17} is at least \(v\) when both clip by AM--GM, and at least \(13v^2\) when one is unclipped since \(D(\mu)/(5\mu)\ge1/25\). A common convex minorant is \(13v^2\) up to \(1/26\), then \(v-1/52\). Pad the squared eigenbasis overlaps with zeros to total weight five. Jensen and \eqref{eq:r2} imply, whenever \(t_{ij}\le.26\),
+\[
+\FitDisplay{A_{ij}\ge k t_{ij}^2,\qquad k=1.81.}
+\]
+Indeed the minorant divided by \(v^2\) is nonincreasing, and \((3/4)(1/.26-5/(52\cdot.26^2))\ge k\).
+
+\subsubsection{Deletions and small rows}
+
+Let \(h\) bound row sums of \(t\) and \(z\) bound its entries. The price \(Z/Z_{-i}\) at remaining row sum \(x\) is bounded by
+\begin{equation}\label{eq:local18}
+\FitDisplay{D_z(x)=1+(x^2+x\min(x,z))/2 .}
+\end{equation}
+Expand the two arrows incident to \(i\). Diagonal cofactor ratios in the remaining matrix are at most one and off-diagonal ratios at most \(1/2\). To see the latter, fix the directed odd cycles of length at least three, disjoint from the endpoints, and consider the remaining subgraph. Let \(a_S\) sum perfect matching products on \(S\), with empty value one and odd sizes zero. Superposing two matchings counts each even cycle in its two orientations and each doubled edge once, giving \(\sum_S a_S^2\) for the closed configurations. The cofactor has in addition an open path between specified endpoints \(j,k\). Its two alternating colorings count it twice in \(\sum_S a_S a_{S\triangle\{j,k\}}\), since toggling the endpoints supplies exactly the missing incidences. Cauchy--Schwarz proves the bound, and summing over odd cycles preserves it. This proves \eqref{eq:local18}.
+
+By \eqref{eq:r2},\eqref{eq:local16}, an entry at least \(a\) is impossible if \(1+5a^2/q\ge D_z(h)D_z((h-a)_+)\), deleting one endpoint and then the other. Iterative bisection from \(z=1\) gives \(z\le.26\) for \(h\le.54\), even using \(q=1\). We now exclude this entire range.
+
+Write \(e_i=\sum_j t_{ij}^2\le e=.54\cdot.26,\ d_i=2ke_i,\ d=2ke\). For the log matching sum \(L(u)\) at weights \(2ukt_{ij}^2\), let \(m_i\) be coverage probabilities. Then \(\sum m_i=2uL'\). Joint vacancy is at least \(1-m_i-m_j\). Differentiating and adding \(2udL'\) gives
+\[
+\FitDisplay{(1+2ud)L'\ge\sum_i[d_i/2+(d-d_i)m_i].}
+\]
+In the graph without \(i\), vacancy at a neighbor is at least \(1/(1+ud)\) by the one-vertex matching recursion. Apply the recursion at \(i\) to get \(m_i\ge ud_i/(1+u(d+d_i))\). By \eqref{eq:local17} the lower bound for \(\log R_{[b]}\) is the sum of \(e_i/2\) times
+\begin{equation}\label{eq:local19}
+\FitDisplay{\int_0^1\frac{k(1+u(3d-d_i))}{(1+u(d+d_i))(1+2ud)}du.}
+\end{equation}
+For the other direction differentiate \(\log\operatorname{per}(I+ut)\). This is the sum of moved probabilities divided by \(u\). With incident vector \(w\) and remaining off-diagonal matrix \(N\), the deletion excess is at most \(u^2w^t(I-uN)^{-1}w\) by summing all returning walks, since simple cycles have untouched permanent ratio at most one. The Schur complement at \(hI-t\) gives \(w^t(hI-N)^{-1}w\le h\), first increasing \(h=.54\) infinitesimally. Jensen in its spectral measure of mass \(e_i\), using concavity of \(v/(u+(1-uh)v)\) at \(v=1/(h-\lambda)\), bounds this excess by \(u^2 e_i/(1-uh+u e_i/h)\). Convert excess \(a\) to moved probability \(a/(1+a)\). Thus the upper bound for \(\log Z\) is the sum of \(e_i/2\) times
+\begin{equation}\label{eq:local20}
+\FitDisplay{\int_0^1 \frac{2u}{1-uh+u e_i/h+u^2 e_i}\,du .}
+\end{equation}
+The first integrand decreases in time and \(d_i\), the second increases in time and decreases in \(e_i\), directly by differentiation. Right sums on 128 steps and 32 equal bins for \(e_i\in[0,e]\), taking the upper bin endpoint in \eqref{eq:local19} and lower in \eqref{eq:local20}, give \eqref{eq:local19} larger throughout by exact rational checks.
+
+\subsubsection{Larger rows}
+
+For a center \(X\) and \(k\ge2\) positive leaves set \(m=k+1,d=k+2\). Project onto a padded five-plane containing the center, which decreases the physical permanent. Every leaf root has nonzero projection by \eqref{eq:local16}. For positive \(S\) on the plane, changing variables by \(S^{1/2}\), integrating the Gaussian radius and using log Jensen on the uniform complex unit sphere gives
+\begin{equation}\label{eq:local21}
+\FitDisplay{\log P_{\rm star}\ge B_k+\log\det S+\sum_y\log(y^*S y)-5d\,\mathbb E\log(\xi^*S\xi),
+ \quad B_k=\log(5)_{5m}-125m/12.}
+\end{equation}
+Here \((5)_l=5\cdot6\cdots(4+l)\). The radial integral gives \((5)_{5m}(\xi^*S\xi)^{-5d}\), and a squared unit coordinate has density \(4(1-x)^3\) on \([0,1]\), with mean log \(-25/12\).
+
+Take eigenvalues \(s(x)=\max(1+x,dx)\) on eigenvalues \(x\) of \(M_X\). The center contributes at least \(\sum x\log s(x)\) by log concavity. The leaves use \(S\ge d M_X\) and \eqref{eq:local16}. Linearize the last log at \(d\) and use \(\mathbb E(\xi^*S\xi)=\operatorname{tr}S/5\). After subtracting the unprojected packet log permanents one obtains
+\begin{equation}\label{eq:local22}
+\FitDisplay{\log R_{\rm star}\ge B_k-k\log F+2\sum_{j\le k}\log t_j+
+ \sum_x x H_d(x)-5(1+2\log d)+(k-1)\log P_X,\quad
+ H_d(x)=d+[(1+x)\log s(x)-s(x)+1]/x .}
+\end{equation}
+Use zero for the weighted summand at \(x=0\). Put \(v=\operatorname{tr}M_X^2/5\in[1,5]\), so \(2\log P_X\ge\log(1+5(v-1)/3)\). For \(2\le k\le180\) the last three terms in \eqref{eq:local22} are at least \(-1/2\). Here are the complete bounds used. On the low branch \(H_d\ge d\), and on the high branch \(H_d(x)=(1+1/x)\log(dx)+1/x\). For a trial \(t\in\{1,1.1,\ldots,5\}\), \(b=(\log(dt)-t)/t^2\ge0\), the derivative of \(H_d(x)+bx\) on the high branch has the sign of \(x+bx^2-\log(dx)\). This strictly convex function is checked negative at \(1/2\), zero at \(t\), so only the junction or \(t\) can minimize there. Hence use \(H_d(x)\ge a-bx\) with \(a=\min(d,H_d(t)+bt)\). On each tenth interval of \(v\) the checker finds a trial with
+\[
+\FitDisplay{5(a-bv-1-2\log d)+(k-1)\log(1+5(v-1)/3)/2\ge-1/2}
+\]
+at both endpoints. Concavity in \(v\) fills the interval.
+
+Sort incident entries decreasingly. For an upper row bound \(h\), update \(z\) by \eqref{eq:local18} and set \(p=D_z(h)\). The first log prefix is at most \(\log z\). The \(k\)-th through \(N=180\) is at most \(((k+1)\log p+k\log F-B_k+1/2)/2\) by minimality, \eqref{eq:local18},\eqref{eq:local22}. Also propagate the preceding mean. The least concave majorant of these bounds starting at zero has slopes \(s_i\) with \(\sum_{i\le N}t_i\le\sum_{i\le N}e^{s_i}\). Indeed positive parts above any log threshold sum to the maximum prefix excess. Integrate that inequality against the exponential of the threshold. Missing or zero entries contribute zero.
+
+For the first \(j\) leaves alone use the Gaussian covariance \(I+jM_X\). The trial cost is at most \(5j\). A unit exponential has mean log \(-\gamma\), by integrating \(\log x\) against \((1-x/l)_+^{l-1}\) of integral one and passing from \(\log l-H_l\) to the limit by dominated convergence. Using \eqref{eq:local16} on the variances and \(P_X\ge1\) gives
+\[
+\FitDisplay{R_{\rm leaves}\ge (j/e^{1+\gamma})^{5j}\prod_{i\le j}t_i^2/F^j,\qquad
+ t_j^2\le pF(5/j)^5.}
+\]
+Here \(e^{1+\gamma}<5\) follows from \(\gamma\le H_{64}-\log(64+1/2)<.6,\ \log5>1.6\), with the first inequality obtained by integrating \(1/x\) on intervals centered at integers above 64. The tail mass is at most \(2N\sqrt{pF(5/N)^5}/3\). Integrating the minimum of one and the entry bound over all positive positions at the actual maximum row \(h\) gives \(h\le(25/3)(F(1+h^2))^{1/5}\), impossible for \(h\ge50\) by monotonicity of \(h^5/(1+h^2)\). The closed cover in the finite certificates bounds the mass at every center strictly below the lower endpoint of each possible remaining interval for the maximum. This completes the proof of Theorem~\ref{thm:twenty}.
+
+\subsubsection{\texorpdfstring{The two scalar lines of \(A_4\)}{The two scalar lines of A4}}
+
+Both lines have ordinary dominance and \(m\le8/3\). We include the argument since equality obstructs the direct use of \eqref{eq:local7}. We use the ordinary, four-packet and two-plane calculations of~\cite[Theorems 24.1, 25.1 and 26.1]{PengWu2026Packets}. For the order-four subgroup result see also~\cite{Zeng2026}.
+Split the fourth unit root into its normalized projection onto the first three and its normalized perpendicular component. Each of \(P,m\) is the convex combination with weights the two squared lengths. Indeed a monomial moving the last position uses the projection twice, and one fixing it uses its squared norm. For an isolated fourth root the deficit is \(s_3+3r\pm\sqrt3 I\) with the triple notation of the local tests. When \(s_3\le1\) use \(2\sqrt3(s_3/3)^{3/2}\le s_3\). Otherwise \(r\ge0\) and \(\sqrt3(s_3/3)^{3/2}\le s_3\). The amplitude itself is at most \(1+2(s_3/3)^{3/2}\) up to one, then at most \(1-(s_3-1)/2+\sqrt3(s_3/3)^{3/2}\), a convex function bounded by \(8/3\) at the endpoints.
+
+In rank at most three, \(d=0\) in \eqref{eq:local15}. Count the imaginary part on each edge of the coherently oriented faces. The two adjacent faces traverse that edge oppositely. Thus Cauchy--Schwarz gives, with \(k,l\) the opposite indices,
+\[
+\FitDisplay{9I^2\le s\sum_{i<j}|H_{ik}H_{kj}-H_{il}H_{lj}|^2
+ =s\left(\tfrac32\sum v_i^2-2\sum w_{ij}^2-\tfrac12\operatorname{tr}H^4\right)
+ \le s(s^2/3-2D+2s-2-4r).}
+\]
+The middle equality expands each squared difference as twice the sum of squares minus the squared sum. The final step uses the identities after \eqref{eq:local15}. With eigenvalues padded to three, \(2/3\le s\le6\). For \(s=(2+t^2)/3,\ 0\le t\le2\), use \(r\ge s-2+u^2(4-2u)/2,\ u=(4+t)/3\). At fixed sum and squared sum the cubic sum on the real three-coordinate circle is minimized at two equal larger values, by Lagrange multipliers and substitution. Those values are \(u,u,4-2u\), nonnegative on the interval, giving the inequality by \(e_3\). For \(s\ge2\) use \(r\ge s-2\).
+
+For \(t\le1\) lower \(D\) to zero. For \(1\le t\le2\) and \(s\ge2\) lower \(D\) to \(s-1-2r-s^2/6\). Each substitution weakens the desired inequality \(1+D+5r\ge\sqrt3|I|\). After substitution the left side increases with \(r\) and the upper bound on \(3I^2\) does not increase. Use the lower bounds on \(r\). The polynomial checks of the finite certificates give nonnegativity of both the left side and the difference of squares. For the separate amplitude bound use \(\sum w_{ij}^2\ge2D\) in the middle expression instead. This yields \(3I^2\le(4s/3)(B-D)\) with \(B=s^2/8+s/2-1/2-r\). Completing a square gives \(D+\sqrt{(4s/3)(B-D)}\le B+s/3\), hence \(m\le1/2+s^2/8+5s/6-2r\le8/3\) by the same polynomial checks.
+
+For example the four columns
+\[
+\FitDisplay{(1,0)^t,\qquad (1,\sqrt2\,\omega^j)^t/\sqrt3\quad (j=0,1,2),\qquad \omega^3=1,\quad\omega\ne1}
+\]
+have \(s=2,\ P=8/3,\ \{m_+,m_-\}=\{8/3,0\}\) by multiplication. Relabel to interchange the lines. For the larger line even the last allowance of \eqref{eq:local7} would require \(0.55\log P\le0.5\log P\), which fails. This is a counterexample to that \emph{sufficient test} only.
+
+The local test \eqref{eq:local7} still works on arbitrary lists satisfying it with \(b_i=\max(1,m_i)\), since the frame and reciprocal bounds have been proved. For example \(s_i\le1/4\) suffices in every packet. The sum \(T\) of the four triangle moduli is at most \(4(s/6)^{3/2}\). To verify, write the six edge moduli in three opposite pairs. For fixed squared sums in those pairs, contracting the first two pairs gives a two-vector with coordinates each at most the product of their lengths by Cauchy--Schwarz. Contract with the third and use AM--GM. This gives \(\sqrt2(s/3)^{3/2}\). Now
+\[
+\FitDisplay{m^2-P\le -s+3D+2\sqrt7 T+(D+2T)^2}
+\]
+by \(P\ge1+s-D+2r\) and \(|2\omega-1|=\sqrt7\). With \(D\le s^2/4\), division by \(s>0\) and substitution of \(1/4\) in the increasing positive terms gives a negative result. At zero there is equality. Thus \(b\le\sqrt P\).
+
+\subsubsection{Up to four packets, arbitrary rank}
+
+Here enlarge the diagonal to \(P_i\), use \(t=L/\sqrt{P_iP_j}\) off it, and pad to four by isolated packets. Formula \eqref{eq:local22} holds with 5 replaced by 4, \(B_k=\log(4)_{4(k+1)}-4(k+1)11/6,\ F=1\) by the identical radial computation in four dimensions. The same tangent test now uses \(1+4(v-1)/3\). It gives
+\(R_{\rm star}\ge c_k\prod t_j^2\) with \(c_2=36,\ c_3=2200\), using \((k-1)\log P_X\) as in \eqref{eq:local22}.
+
+Put \(p=R_{[4]}-1\). At zero \eqref{eq:r2} makes all entries zero, and at \(p\ge23\) the bound \(Z\le24\) suffices. Pair the edges oppositely. Denote the two values of \(4t^2/p\) in pair \(i\) by \(x_i\ge y_i\), sorted so \(x_1\ge x_2\ge x_3\). By \eqref{eq:r2}, the cut and the star bounds,
+\[
+\FitDisplay{x_i+y_i+p x_i y_i\le1,\quad x_i\le4/p,\quad
+ x_1x_2\le16(1+p)/(36p^2),\quad
+ x_ix_j y_k\le64(1+p)/(2200p^3)}
+\]
+for distinct \(i,j,k\), since the two larger selected edges in different pairs meet. Expanding cycles gives
+\begin{equation}\label{eq:local23}
+\FitDisplay{4(Z-1)/p\le\sum_i(x_i+y_i+3p x_i y_i/4)
+ +\sqrt p\left[\sqrt{x_1x_2x_3}+\sum_i\sqrt{x_i y_j y_k}\right].}
+\end{equation}
+Doubled transpositions cost \(p\sum x_i y_i/4\) and the four-cycles cost at most \(p\sum x_i y_i/2\) by AM--GM. The four triangles select either the even or the odd choices in the three pairs. The displayed even sum dominates by the product of the three square-root differences. Its bracket is at most \(\sqrt2\) by the two-vector argument above. This proves the result up to \(p=1/2\). The interval cover of the finite certificates bounds \eqref{eq:local23} by four on the remainder.
+
+\subsubsection{Individual ranks at most two, arbitrary joint rank}
+
+Again enlarge the diagonal. Write \(C=8/3\). For a center \(X\) project the leaves onto a padded two-plane containing \(X\). For each leaf \(j\), Gram Cauchy--Schwarz gives \(P_XP_j t_j^2\le m_X C\prod_{y\in X_j}\|\Pi y\|^2\). Apply \eqref{eq:local21} in dimension two with \(S=I\), mean log coordinate \(-1\), to this star. Thus
+\[
+\FitDisplay{R_{\rm star}\ge (4(k+1)+1)!\,e^{-4(k+1)} C^{-(k+1)}\prod_{j\le k}t_j^2.}
+\]
+Indeed before using \(m_X\le\min(P_X,C)\) the center factor times \(C^{-k}\) is \(P_X^{k-1}/m_X^k\). For one leaf the constant exceeds 17. Also \eqref{eq:r2} now uses overlap weight at most two, giving \(R_{ij}\ge1+8t_{ij}^2\).
+
+Apply \eqref{eq:local18} with these two pair tests. At \(h=.64\) obtain \(z\le.238\). In \eqref{eq:local17} put \(n=4\), so the multiplier is \(11/16\), and the eigenvalue minorant is \(17v^2/2\) up to \(1/17\) followed by \(v-1/34\). Padding to weight two gives \(k=2.17\) since \((11/16)(1/z-1/(17z^2))\ge2.17\) at the cap. Equations \eqref{eq:local19},\eqref{eq:local20} cover this range by the same grid test. For larger rows use the star prefixes through 900. Applying the two-plane estimate to the leaves alone gives \(R_{\rm leaves}\ge (4j+1)!e^{-4j}C^{-j}\prod t_i^2\), since \(m_X/P_X\le1\). Thus \(t_j\le6\sqrt{D_z(h)}/j^2\) by \((4j)!\ge(4j/e)^{4j}\) from log integration and \(e^4\sqrt C<96\). The tail price is \(6\sqrt{D_z(h)}/900\), and integrating the minimum with one excludes \(h\ge32\) by \(h\le2\sqrt{6\sqrt{1+h^2}}\). The interval checks complete the claim.
+
+\subsubsection{A joint rank bound}
+
+With the actual diagonal, \(\operatorname{per}L\le b!C^b\) by Gram Cauchy--Schwarz. On a padded common \(r\)-plane, \eqref{eq:local21} with identity metric gives \(P_{[b]}\ge(r)_{4b}\exp(-4bH_{r-1})\). The comparison holds at \((r,b)=(5,5),(6,7),(7,9),(8,11)\) and at the respective consecutive ratios by the finite certificates. The ratio of growth factors increases thereafter because the log derivative of the four-factor product is at least \(16/(r+4b+3)\ge1/(b+1)\). This gives the corresponding infinite ranges and in particular every count through joint rank five.
+
+\subsubsection{Finite certificates and their coverage}
+
+The finite inequalities here use outward integer bounds. Tests on individual matrices are separate.
+
+\subsubsection{Arithmetic and scalar envelopes}
+
+Let \(Q=3\cdot 2^{40}\) be the integer unit. Floors and ceiling divisions enclose all scaled arithmetic. A log argument is reduced by an exact power of two to \(1\le t\le2\). With \(w=(t-1)/(t+1)\) use \(2\sum_{j=0}^{12}w^{2j+1}/(2j+1)\), taking the initial \(w\), its square, subsequent powers and divisions down. The tail in integer units is at most \(2Q/(27\cdot3^{27}(1-1/9))<1\). The squared weight error is less than two units. Each odd power has error less than three units by the recurrence with multiplier at most \(1/9\) and previous power at most \(1/3\). Including the final floors, 128 units cover the error. Use this allowance for a negative coefficient of \(\log2\) and negate a lower bound at the reciprocal to obtain upper logs. Integer roots are rounded down by square root or decreasing integer Newton iteration started above the root. The real Newton update stays at least the real root by AM--GM, so the integer update cannot undershoot its floor, and strictly decreases above that floor.
+
+For \(y\le9/5\) put \(\beta=1/(y(1+y))\). Differentiation gives
+\[
+\FitDisplay{(1+r)^2 g'(r)/2=D(y)+
+ \frac{y^2(1+r)}{y+2}\bigl(1-(1+\beta)e^{-\beta}\bigr).}
+\]
+For \(y\le1/5\), \(D(y)\ge r/2\) by differentiation, and \((1+\beta)e^{-\beta}<.1\) by the degree-16 lower exponential series at \(25/6\). The second term is at least \(.45r\), giving \(g'\ge\ell\) since \((1+r)^2\le1+4r\) there. Also \(e^{-\beta}\le2/\beta^2\) gives \(g\ge r^2/(1+r)-4y^5/5\ge r^2/2\). On the capped branch \(u=126/151\),
+\[
+\FitDisplay{g'/2=u\left(\frac{y}{1+y}-\frac{y^2e^{-\beta}}{(1+y)^2}
+            -u\frac{\log(1+y)-y/(1+y)}{y^2}\right).}
+\]
+Thus \((1+r)g'/2\ge(y/(1+y))^2-\log(1+y)/y\), increasing and greater than \(1/2\) from 16 and \(9/10\) from 64. This yields \(g'\ge\ell\) above 64. The function derivative checks the inequalities on the intervening closed cells in \(y\), width \(1/5000\) up to 16 and \(1/1000\) to 64. It uses the positive exponential series through degree 16 rounded down by nested multiplication to upper bound \(e^{-\beta}\) at right endpoints. In the uncapped correction use monotonicity of \((1+\beta)e^{-\beta}\) in \(y\). On the capped branch the denominator of the last fraction uses the left endpoint and the numerator an upper endpoint bound. The targets use the increasing portion or constant before the cap and the constant or falling portion after it.
+
+For the lower values of \(g\), \texttt{make\_hulls} accumulates a right sum with mesh \(1/5000\) for the increasing integrand in \(\Phi\), with the same upper exponential estimate. It evaluates
+\[
+\FitDisplay{g/2=D(y)(1-U/y)-\int_0^y(t/(1+t))^2 e^{-1/[t(1+t)]}\,dt}
+\]
+at left endpoints. Comparing to right endpoints proves \(3g\ge\log(1+r^2)\) through \(y=16\) and \(2g\ge\log(1+r^2)\) through \(3/4\), after the analytic small range. At 16 it checks \(g>\log(1+r)\) and the derivative estimate propagates this forever. This handles both infinite ends of \eqref{eq:local14}.
+
+\subsubsection{The entropy certificate}
+
+On \(3/4\le y\le16\) enclose the expression \(m\log(r+v)-g(r)\) by lines using the right log and left \(g\). Use \(r=y^2/(1+y)\) before the cap and \(r=151y/126-1\) after it. From \(y>4\) a line covers twelve consecutive mesh cells, with the last endpoint allowed to overshoot. Elsewhere use one cell. Below the cap take \(v=0\). Above it take trials \(j/16,\ 0\le j\le16\), \(j/4,\ 5\le j\le12\), and \(4,6,9\). The function addline stores upper envelopes on integer \(Qm\) by increasing slope, dropping a line only when its winning integer interval is empty. It computes the first winning integer by ceiling division of the intercept difference by the slope difference. These envelopes are queried \emph{only at the two grid endpoints} of an \(m\)-interval. For the interior use convexity of the supremum of the original affine upper bounds. For each \(v\) subtract the lower value of \((m+A_{\rm lo})\log(1+v)/2\) at each endpoint, take the larger result, then minimize over trials. When \(A_{\rm lo}=0\) use only zero, so unmarked rows are included.
+
+The function certificate bisects \([0,1]\times[0,1/3]\) for \(m,A\), discarding \(A_{\rm lo}>m_{\rm hi}\). It checks exact divisibility for the half sums \(p\). Use the point closest to \(1/2\) for the entropy upper bound, and \(m_{\rm lo},\min(m_{\rm lo},A_{\rm hi})\) for the \(C\) lower bound by monotonicity. Denote the excess over the target by the resulting upper bound. Nonpositive excess closes a box.
+
+For positive excess subdivide \(A_{\rm lo}\le z\le\min(p_{\rm hi},1/3)\) as needed. On a closed subinterval \([l,w]\) use
+\[
+\FitDisplay{\delta\le1-l-k(l),\quad h\ge A_{\rm lo}+\min(k(l),1/3),\quad X\le p_{\rm hi}-l}
+\]
+by \eqref{eq:local12}. For \(S\) lower \(f-\delta\) to the positive part of \(1-m_{\rm hi}-(1-l-k(l))\) and raise \(X\) as indicated. For \(R\) lower \(L\) to \((p_{\rm lo}+l)/2\) and raise \(X\) separately. For \(F\) use \(B_*(w,w-A_{\rm lo},q)\). In all cases raise the preferred fraction \(q\) by using \(m_{\rm lo},p_{\rm lo}\) in \(S,F\) and \(p_{\rm hi}\) over the lower \(h\) in \(R\). These are lower bounds by the monotonicities proved for \(B_*\). The function boost floors the resulting divergence, using zero when unhelpful. Unresolved subintervals cause \emph{further subdivision of the outer rectangle}, never automatic acceptance. The full cover has 1,220 accepted rectangles with maximum depth 16. This proves \eqref{eq:local14}.
+
+\subsubsection{Local and star certificates}
+
+\par\smallskip\noindent\(\bullet\)\enspace The function internal takes a lower integer root for \(h\), clamps to \(1.5\) and evaluates the minimum of the first two allowances in \eqref{eq:local7} from below. For \(t=\min(h,.5)\), \(B=.45t-.1125\log(1+4t)+.3(h-t)\) after clamping. The two-unit subtraction covers an intermediate error of half a unit. The last allowance is tested separately in fits.
+\par\smallskip\noindent\(\bullet\)\enspace The function cubic covers \(s\in[1/4,3],r\in[-1,1]\). Raise the lower \(r\) to \((s_{\rm lo}-1)/2\) rounded down. With \(d\) the distance from zero to the resulting interval and \(T=(s_{\rm hi}/3)^3-d^2\), discard negative \(T\). Use \(m\le1-r_{\rm lo}+\sqrt{3T}\) and \(P\ge1+s_{\rm lo}+2r_{\rm lo}\), subdividing until fits succeeds. There are 140 accepted rectangles.
+\par\smallskip\noindent\(\bullet\)\enspace The function positive maps a closed interval \([a,b]\) to \(x=(a+bz)/(1+z)\). Multiply the test polynomial by \((1+z)^D\), \(D=8\) for degree-four spectra and the three rank-three tests, \(D=16\) for degree-five spectra. These bound the degrees since each eigenvalue is affine, \(s\) is quadratic, and each \(e_j\) has degree at most \(j\). Reconstruct the numerator by rational forward differences at \(0,\ldots,D\) in the basis \(\binom zi\). Nonnegative coefficients in ordinary powers suffice, including the endpoint at infinity by continuity. Otherwise bisect. The \(31\) restriction discards intervals whose left endpoint has \(s>1\), since \(s\) increases in the spectral parameter. The degree-four rank-three cases use \(t=x,1+x\) or \(s=2+4x\). Their three polynomials are the left side in the deficit comparison, its squared excess and \(8/3\) minus the amplitude bound.
+\par\smallskip\noindent\(\bullet\)\enspace The function quartic takes \(1/1000\) cells on \([1/2,6]\). To lower bound \(P\) above one it takes the maximum of \(2s-s^2/3,\ (6s-6-s^2/3)/2,\ 4s-6-(1-s/6)^2\), using interval endpoints term by term. The middle bound averages the two bounds containing \(d\). The function fivelines takes \(1/100\) cells on \([1,10]\), using the upper endpoint for the amplitude and lower for \(P,s\).
+\par\smallskip\noindent\(\bullet\)\enspace The functions \texttt{spectrum\_star} and \texttt{match\_grid} implement the trials and sums in the five-letter and line calculations. For the row covers use \eqref{eq:local18} rounded up, nine cap updates each with 17 bisection steps. A successful exclusion lowers the upper cap, while a failed comparison retains that cap. All bounds are therefore valid even for incomplete bisections. For the prefix majorant pool consecutive increasing slopes until concave. Exponentials of nonpositive slopes are rounded up by \((1-t/2^{20})^{-2^{20}}\) with upward squaring. A row interval is accepted only when the mass bound computed with its right endpoint is less than its left endpoint. There are 31 accepted intervals for the two five-letter tests combined and 14 for the two-plane case. The remaining tail, growth and rank ratio inequalities use the log bounds of the scalar enclosures.
+\par\smallskip\noindent\(\bullet\)\enspace In \texttt{four\_cells} start at \(p\in[l,h]=[.5,23]\), \(x_i\in[a_i,b_i]=[0,1]\). Intersect by the ordering and the upper bounds for \(x_1,x_1x_2\), using \(l\) in decreasing quotients. Bound \(y_i\) by \(v_i=\min(b_i,(1-a_i)/(1+la_i),64(1+l)/(2200l^3 a_j a_k))\), omitting division by zero. Try \eqref{eq:local23} at upper endpoints. A second upper bound, from \(\sqrt{y_jy_k}\le(y_j+y_k)/2\) and the pair constraint, is
+\[
+\FitDisplay{\sqrt{h b_1b_2b_3}+\sum_i
+ \min\{1+(c_i-la_i)_+v_i,\ b_i+(1+c_i)v_i\},\qquad
+ c_i=3hb_i/4+(\sqrt{h b_j}+\sqrt{h b_k})/2 .}
+\]
+  Accept a nonempty box only when one bound is at most four. Bisect the largest of the relative \(p\) width and the three absolute \(x_i\) widths. This gives 7,128 accepted boxes.
+
+The checker also evaluates group identities on small integer Grams and the tetrahedral equality over the Eisenstein integers. Those are checks on the formulas. The unrestricted quantifiers come from the analytic arguments together with the closed interval covers. No formal proof assistant or external submission is involved.

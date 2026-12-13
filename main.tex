@@ -31,7 +31,9 @@
 \newtheorem{remark}[theorem]{Remark}
 \newtheorem{example}[theorem]{Example}
 
-\newcommand{\Wsmall}{\mathcal W_{3,4;5}}
+\numberwithin{equation}{section}
+\newcommand{\Wthree}{\mathcal W_{3;5}}
+\newcommand{\Wfour}{\mathcal W_{4;5}}
 \newcommand{\Qt}{\mathcal Q_2}
 \newcommand{\E}{\mathbb E}
 \newcommand{\packetframe}{\mathcal F}
@@ -100,8 +102,7 @@
 \maketitle
 
 \begin{abstract}
-We prove Lieb's permanental dominance inequality for every irreducible character of a transitive imprimitive group with blocks of size
-\(5,6,7,8,9,10,11,13,17\) or \(19\). The number of blocks and the rank of the complex Gram matrix are arbitrary. In all degrees from five through nineteen we treat every primitive local action, including all subdirect kernels with alternating coordinate projections or larger. The decisive case of five letters uses a conditional average over a parity class. It replaces the maximum of the permanent and determinant moduli by their power mean of order \(3/2\). We also prove an absolute determinant comparison for packets of every size at least two, and a reciprocal square comparison in every size except possibly two. We specify two further packet hypotheses sufficient to include block sizes twelve, fourteen and fifteen, and describe the remaining local actions in sizes sixteen and eighteen.
+We prove Lieb's permanental dominance inequality for every character of a transitive imprimitive group with a minimal nonsingleton block of size at least five. The Gram matrix may have arbitrary complex rank. For prescribed blocks, a direct reduction covers ten sizes between five and nineteen. A separate argument for five triples also treats size fifteen. A parity average handles the alternating kernel in degree five. For triples we bound the Fourier operator of the total translation, including its two-dimensional constituent. For eight and nine pairs we bound all alternating characters and reduce the ten binary local images in degrees sixteen and eighteen to a single nine-pair permanent inequality, subject to the quadratic square comparison for linked orbits. For quartets we separate the two remaining dihedral tests and give a diagonal and spectral criterion for the complex alternating lines. The analytic results include absolute exterior dominance in the missing sizes three through five and a reciprocal permanent comparison at every entrywise exponent at least \(99/50\) for packets of size at least three.
 \end{abstract}
 
 \begingroup
@@ -114,7 +115,8 @@ We prove Lieb's permanental dominance inequality for every irreducible character
 \input{sec_02_reciprocal_small_a}
 \input{sec_03_nontrivial_base_chars}
 \input{sec_04_nonsplit_subdirect_base}
-\input{sec_05_appendices}
+\input{sec_05_a16_a18_and_a4_deep}
+\input{sec_06_appendices}
 \FloatBarrier
 \phantomsection
 
