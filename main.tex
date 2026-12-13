@@ -1,0 +1,134 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,tabularx,placeins}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{graphicx,mathrsfs}
+\definecolor{navyink}{HTML}{1A3D5C}
+\definecolor{greenink}{HTML}{19513F}
+\usepackage[colorlinks=true,linkcolor=navyink,citecolor=greenink,urlcolor=navyink,bookmarksdepth=2]{hyperref}
+
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\allowdisplaybreaks[1]
+
+\setcounter{tocdepth}{2}
+\newtheorem{mainthm}{Theorem}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\newcommand{\Wsmall}{\mathcal W_{3,4;5}}
+\newcommand{\Qt}{\mathcal Q_2}
+\newcommand{\E}{\mathbb E}
+\newcommand{\packetframe}{\mathcal F}
+\newcommand{\refsec}[1]{\S\ref{#1}}
+\DeclareMathOperator{\per}{per}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\capop}{cap}
+\DeclareMathOperator{\Irr}{Irr}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Ind}{Ind}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\parop}{par}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\spanop}{span}
+\DeclareMathOperator{\ran}{ran}
+\DeclareMathOperator{\fix}{fix}
+\DeclareMathOperator{\cyc}{cyc}
+\DeclareMathOperator{\pr}{pr}
+\DeclareMathOperator{\ASL}{ASL}
+\DeclareMathOperator{\AGL}{AGL}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\PSL}{PSL}
+\DeclareMathOperator{\PGL}{PGL}
+\DeclareMathOperator{\PGammaL}{P\Gamma L}
+\DeclareMathOperator{\PDC}{PDC}
+
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Zcal}{\mathcal{Z}}
+\newcommand{\Ecal}{\mathcal{E}}
+\newcommand{\Bcal}{\mathcal{B}}
+\newcommand{\Mcal}{\mathcal{M}}
+\newcommand{\Ocal}{\mathcal{O}}
+\newcommand{\Wrec}{{W^{\mathrm{rec}}}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\op}{\mathrm{op}}
+
+\newsavebox{\tabledata}
+\newcommand{\showtabledata}{\ifdim\wd\tabledata>\linewidth
+\resizebox{\linewidth}{!}{\usebox{\tabledata}}\else\usebox{\tabledata}\fi}
+\newsavebox{\displaybox}
+\newcommand{\FitDisplay}[1]{%
+  \sbox{\displaybox}{$\displaystyle #1$}%
+  \ifdim\wd\displaybox>.88\displaywidth
+    \resizebox{.88\displaywidth}{!}{\usebox{\displaybox}}%
+  \else\usebox{\displaybox}\fi}
+
+\hypersetup{
+  pdftitle={Imprimitive permanental dominance in small block degrees: giant kernels, nontrivial base characters, and nonsplit extensions},
+  pdfauthor={Qian Peng and Peiwei Wu}
+}
+
+\title{Imprimitive permanental dominance in small block degrees: giant kernels, nontrivial base characters, and nonsplit extensions}
+\author{Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.} \and Peiwei Wu}
+\date{December 13, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove Lieb's permanental dominance inequality for every irreducible character of a transitive imprimitive group with blocks of size
+\(5,6,7,8,9,10,11,13,17\) or \(19\). The number of blocks and the rank of the complex Gram matrix are arbitrary. In all degrees from five through nineteen we treat every primitive local action, including all subdirect kernels with alternating coordinate projections or larger. The decisive case of five letters uses a conditional average over a parity class. It replaces the maximum of the permanent and determinant moduli by their power mean of order \(3/2\). We also prove an absolute determinant comparison for packets of every size at least two, and a reciprocal square comparison in every size except possibly two. We specify two further packet hypotheses sufficient to include block sizes twelve, fourteen and fifteen, and describe the remaining local actions in sizes sixteen and eighteen.
+\end{abstract}
+
+\begingroup
+\small
+\tableofcontents
+\endgroup
+\clearpage
+
+\input{sec_01_intro_clifford}
+\input{sec_02_reciprocal_small_a}
+\input{sec_03_nontrivial_base_chars}
+\input{sec_04_nonsplit_subdirect_base}
+\input{sec_05_appendices}
+\FloatBarrier
+\phantomsection
+
+\section*{Author contributions and use of AI}
+\addcontentsline{toc}{section}{Author contributions and use of AI}
+
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, verification scripting, and manuscript drafting.
+
+\FloatBarrier
+\bibliographystyle{plain}
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begingroup
+\normalsize\raggedright
+\bibliography{references}
+\endgroup
+\end{document}

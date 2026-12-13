@@ -1,0 +1,3 @@
+b06aae35af1d58c86889ab6fbe00098822f574a30a5bd7a4d94301edb555cd21  main.pdf
+3bdd1a1f056827cbb2ab6294e420a126c10d2adaafde617267f0622a08f55d29  verify.py
+2e052776ec71a413a324a7658bc4e43374cf159bcce45cb91105a5664596e408  lieb-imprimitive-giant-kernel-nontrivial-characters-v1.0.0.tar.gz

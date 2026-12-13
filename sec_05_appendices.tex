@@ -1,0 +1,524 @@
+\appendix
+\section{The exterior comparison for pairs}\label{app:area}
+A quadratic exterior product records an oriented area. For two packets with the same plane the normalized area overlap can be one even if the mixed permanent vanishes. Appendix~\ref{app:witness} shows that the two-packet lower bound \(1+2v\) is sharp at that endpoint. We therefore need a permanent estimate using this linear deletion bound. The first part below supplies a lower bound from the planes themselves. The second part proves the upper bound using conditional probabilities as a permutation is revealed.
+
+We use local notation. The two roots are \(a_i,b_i\), the polynomial is \(p_i=f_{X_i}\), and \(L_e(z)=e^*z\). Normalize nonzero roots to length one.
+
+\subsection{Balancing and a two-plane inequality}\label{sec:plane}
+
+For a real symmetric matrix \(V\) with unit diagonal and \(0\le V_{ij}\le1\), give isolated vertices balance zero. On the others put
+\begin{equation*}\label{eq:a4}
+\FitDisplay{r(x)=x^2/(1+x),\qquad u(x)=x(1+x)/(1+x+x^2),\qquad
+ r_i u_i=\sum_{j\ne i}V_{ij}u_j,\quad x_i=(1+r_i)u_i .}\tag{A4}
+\end{equation*}
+Here \(u_i=u(x_i)\), \(r_i=r(x_i)\). A positive balance exists. Start \(r_i\) at the minimum positive-subsystem off-diagonal row sum and update \(r_i u_i\) by the right side of \eqref{eq:a4}. Both \(u\) and \(ru\) are strictly increasing in \(r\). The iterates increase and are bounded by the maximum row sum, giving a fixed point. If two positive balances differ, take a largest ratio of their \(u_i\)'s and interchange the balances if necessary to make that ratio greater than one. Equation \eqref{eq:a4} at its maximizing vertex gives the opposite ordering of the two \(r_i\)'s. This proves uniqueness. Every edge of weight \(v>0\) satisfies \(v\le\min(r_i,r_j)\). Indeed, if \(r_i<v\), its equation forces \(u_j<u_i\), and then \(r_j<r_i<v\), contradicting the other equation.
+
+Use the functions of Zhang~\cite[\S\S3--4 and Appendix A]{Zhang2026}. Put
+\begin{equation*}\label{eq:a5}
+\FitDisplay{\begin{aligned}
+ D(t)&=t-\log(1+t),\quad L(t)=D(t)/t,\quad L(0)=0,\\
+ \Phi(0)&=0,\quad \Phi'(t)=\frac{t}{1+t}
+             -\frac{t^2}{(1+t)^2}e^{-1/[t(1+t)]},\\
+ B(x)&=\Phi(x)-u(x)L(x),\qquad g(r(x))=2B(x).
+ \end{aligned}}\tag{A5}
+\end{equation*}
+The increasing function \(g\) vanishes at zero. Indeed with \(s(t)=t/(1+t)\), \(Q(t)=1+t+t^2\),
+\[
+\FitDisplay{B(x)=\frac{x^2}{Q(x)}D(x)-\int_0^x s(t)^2e^{-1/[t(1+t)]}\,dt .}
+\]
+The prefactor increases, \(D'=s\), and \(s(x)e^{-1/[x(1+x)]}<s(x)u(x)=x^2/Q(x)\), since \(e^y>1+y\).
+\paragraph{Gaussian replacement.} For unit roots \(e\) and \(T\succeq0\), the one-coordinate argument of Zhang~\cite{Zhang2026} gives
+\[
+ \log\Big\|\prod_e L_e\Big\|^2\ge\sum_e\Phi(e^*Te)-\tr T+\log\det(I+T).
+\]
+For a variance increment \(t>0\), use
+\[
+\FitDisplay{f_t(y)=
+ \begin{cases}e^{ty/(1+t)}/(1+t),&y\le1/t,\\
+ ty\,e^{1/(1+t)}/(1+t),&y\ge1/t.\end{cases}}
+\]
+Use \(f_0=1\). Integrating the two branches against \(e^{-y}dy\) gives mass one. The ratio \(f_t(y)/y\) decreases and then is constant. The radial logarithm is subharmonic since \(y(\log f_t)'(y)\) is nondecreasing, with an upward jump at the junction. In replacing one factor at a time, condition on the coordinates orthogonal to this root. The other factors have subharmonic logarithm as functions of its complex coordinate, so their product is subharmonic and has nondecreasing circular means. Integrating \(y-f_t(y)\) against these means and \(e^{-y}dy\) gives a nonnegative result by its single sign change and zero integral. Identically zero factors are harmless. Successive replacement is therefore a lower bound. Change the Gaussian covariance to \(I+T\) and apply Jensen to the log, subtracting the relative entropy \(\tr T-\log\det(I+T)\), obtained from the Gaussian densities. Under the new law, the expected log of the replacement is \(\Phi(t)\) at variance \(1+t\), as integration by parts in the two branches gives
+\begin{equation*}\label{eq:a6}
+\FitDisplay{\Phi(t)=-\log(1+t)+t(1-e^{-\beta})+
+              \int_\beta^\infty e^{-y}\,dy/y,\qquad \beta=1/[t(1+t)] .}\tag{A6}
+\end{equation*}
+Differentiation gives \eqref{eq:a5} and the expression tends to zero at the origin. All replacements have at most linear growth in the squared radius.
+
+\begin{theorem}[Two-plane comparison]\label{thm:plane}
+For a positive operator \(K\) on a complex two-plane with eigenvalues \(\lambda_1,\lambda_2\), let \(e,f\) be unit vectors, \(w_1=e^*Ke,\ w_2=f^*Kf\), \(d=1-|\langle e,f\rangle|^2>0\). For \(x>0\), if \(\lambda_1\lambda_2\ge x^2\) and \(0\le t\le u(x)\), then
+\begin{equation*}\label{eq:a7}
+\FitDisplay{\Phi(w_1)+\Phi(w_2)-\log d-t[L(\lambda_1)+L(\lambda_2)]
+       \ \ge\ 2[\Phi(x)-t L(x)].}\tag{A7}
+\end{equation*}
+\end{theorem}
+In particular, with orthogonal eigenvectors the same inequality applies to any two scalar variances whose geometric mean is at least \(x\). For real angles one can take \(e=(\cos a,\sin a)\) and \(f=(\cos b,-\sin b)\), giving precisely \(d=\sin^2(a+b)\). A zero determinant in the logarithm is interpreted by a limit.
+
+\begin{proof}
+To prove \eqref{eq:a7}, first observe that \(e^{\Phi(y)}\) is convex. Write \(z=1-e^{-1/[y(1+y)]}\ge1/Q(y)\). Direct differentiation gives
+\[
+\FitDisplay{(1+y)^4(\Phi''+\Phi'^2)=-2y+(1+4y+2y^2+2y^3)z+y^4z^2>0,}
+\]
+since subtracting \(2yQ(y)\) from the linear coefficient leaves \(1+2y\). Set \(s=\Phi'(x)/(1-x\Phi'(x))\). We have \(\Phi'(x)>x/Q(x)\) using \(e^{-1/[x(1+x)]}<u(x)\). Also \((1+x)\Phi'(x)\le1\) because \(x^2e^{-1/[x(1+x)]}\ge x^2-1\), by \(e^{-z}\ge1-z\). Thus
+\[
+\FitDisplay{u(x)/2\le x/(1+x)<s\le1 .}
+\]
+The tangent line to \(e^\Phi\) at \(x\) yields \(\Phi(w)\ge\Phi(x)+\log[(1+sw)/(1+sx)]\). Hadamard's two-column inequality applied to \((I+sK)^{1/2}[e,f]\) gives
+\((1+sw_1)(1+sw_2)\ge d(1+s\lambda_1)(1+s\lambda_2)\).
+
+It remains to compare the eigenvalues. For \(H(y)=\log(1+sy)-tL(y)\),
+\[
+\FitDisplay{(yL'(y))'=(1+y)^{-2}-L'(y)\le[2(1+y)^2]^{-1},
+ \qquad L'(y)=\int_0^1\frac{a}{(1+ay)^2}\,da .}
+\]
+Consequently \((yH'(y))'\ge s/(1+sy)^2-t/[2(1+y)^2]\ge0\).
+Since \(yH'(y)\) tends to zero at zero, \(H\) is increasing and \(H(e^z)\) is convex. Jensen on the logs of the eigenvalues gives \(H(\lambda_1)+H(\lambda_2)\ge2H(x)\). This proves \eqref{eq:a7}.
+\end{proof}
+\paragraph{Signed area.} Write \(D_i=\det A_{ii}\). If all \(D_i>0\), take an isometric frame \(B_i\) of the plane spanned by the two roots of packet \(i\), with projection \(E_i=B_iB_i^*\). Factoring each two-column root matrix as its frame times an invertible two-by-two coordinate matrix gives \(v_{ij}:=|G^-_{ij}|/\sqrt{D_iD_j}=|\det B_i^*B_j|\). Use \(T=\sum_j u_jE_j\) at the balance of \(v\). On a nonisolated plane \(K_i=B_i^*TB_i\succeq u_iI_2\) is positive definite. The superadditivity of the square root of the two-by-two determinant gives
+\[
+\FitDisplay{\sqrt{\det K_i}\ge\sum_j u_j\sqrt{\det(B_i^*E_jB_i)}=x_i.}
+\]
+For a positive definite summand conjugate by its inverse square root and use \(\tr C\ge2\sqrt{\det C}\) in \(\det(I+C)\). Continuity and induction cover all PSD summands. Compression of \((I+yT)^{-1}\) to the plane dominates \((I+yK_i)^{-1}\), by the block inverse formula. Integrate against \(T=\sum u_iE_i\) for \(0\le y\le1\), using \(\int_0^1\tr (T(I+yT)^{-1})\,dy=\log\det(I+T)\). With \(\lambda_{is}\) the eigenvalues of \(K_i\) this gives
+\[
+\FitDisplay{\tr T-\log\det(I+T)
+ \le\sum_i u_i[L(\lambda_{i1})+L(\lambda_{i2})].}
+\]
+In the ratio of the squared polynomial norm to the determinant product, normalization contributes \(-\log(1-\gamma_i^2)\) to \(\log(P_{[b]}/\prod D_i)\), where \(\gamma_i\) is the absolute inner product of the unit roots. Apply \eqref{eq:a7} and the replacement to get the unrestricted bound
+\begin{equation*}\label{eq:a8}
+\FitDisplay{\log J_{[b]}:=\log(P_{[b]}/\textstyle\prod D_i)
+                    \ \ge\ \sum_i g(r_i(v)).}\tag{A8}
+\end{equation*}
+An isolated vertex can first be discarded by \eqref{eq:r1} since \(P_i\ge D_i\), even if its plane meets the others in lines.
+
+For the two-packet cut use the derivative Gram \(\Gamma_i\) of \(p_i\), with quadratic form \(\|\partial_e p_i\|^2\) on directions \(e\). With unit roots let \(M_i=a_i a_i^*+b_i b_i^*\). Expansion of the two linear derivatives gives \(\Gamma_i=M_i^2\) in coefficient-vector coordinates. The one-contraction term of \eqref{eq:r1} for \(p_i,p_j\) is \(\tr \Gamma_i\Gamma_j\). The other two terms are \(P_iP_j\) and \(|G^+_{ij}|^2\). The product of the two singular values of \(M_iM_j\) on its two frame spaces is \(D_iD_j v_{ij}\), since \(\det(B_i^*M_i B_i)=D_i\). Thus
+\begin{equation*}\label{eq:a9}
+\FitDisplay{J_{\{i,j\}}\ge P_iP_j/(D_iD_j)+2v_{ij}.}\tag{A9}
+\end{equation*}
+In particular \(J_{\{i,j\}}\ge1+2v_{ij}\). This is the pair cost used in \refsec{sec:area-del}.
+
+\subsection{Random reveal and the entropy inequality}\label{sec:reveal}
+
+Here \(V\) is any real symmetric unit-diagonal matrix with entries in \([0,1]\). No positive semidefiniteness is required. Put \(Z=\per V\). Give \(\pi\) probability \(\prod_i V_{i,\pi(i)}/Z\), put \(p_{ij}=\Pr(\pi(i)=j)\), and \(m_i=1-p_{ii}\). Inversion of permutations gives \(p_{ij}=p_{ji}\). Remove isolated vertices. Then \(0<m_i<1\) and each positive edge has \(p_{ij}>0\), by the identity and the transposition on that edge. Write \(\delta_{ij}=\per V[-i,-j]/Z\) for joint deletion of rows and columns.
+
+\begin{theorem}[Entropy bound]\label{thm:reveal}
+Each of the following hypotheses implies \(\log Z\le\sum_i g(r_i)\).
+\begin{enumerate}
+\item For each positive edge \(v=V_{ij}\), \(\delta_{ij}\le1/(1+3v^2)\).
+\item Every nonisolated \(x_i\) is at least \(3\).
+\item For each positive edge \(v=V_{ij}\), \(\delta_{ij}\le1/(1+2v)\).
+\end{enumerate}
+\end{theorem}
+The proof of the third assertion, which strengthens the reveal estimate, is in \refsec{sec:area-del}.
+
+To see the arithmetic of the pair condition, the probability both vertices are fixed is \(\delta\). The probability of their transposition is \(v^2\delta\). The two events \(i\mapsto j\) and \(j\mapsto i\) have union of probability \(2p-v^2\delta\), bounded by both moved probabilities. The probability their pair is not preserved is \(1-(1+v^2)\delta\), at most \(m_i+m_j-2p\) by the union bound. Hence
+\begin{equation*}\label{eq:a10}
+\FitDisplay{\delta\le \min(1-m_i,1-m_j),\quad 2p\le\min(m_i,m_j)+v^2\delta,\quad
+ m_i+m_j-2p\ge1-(1+v^2)\delta.}\tag{A10}
+\end{equation*}
+
+For a row law \(y\), write \(T(y)=\mathbb E\sum_j y_j\log(\sum_{k:U_k\le U_j}y_k)\) with independent uniform priorities. The random-order entropy bound of Anari and Rezaei~\cite{AnariRezaei2025} follows by revealing the destination of each row in uniform random order. Its conditional entropy is at most its cross entropy against its row probabilities restricted and renormalized to available columns. Conditional on the completed permutation the column priorities are independent uniforms, and reversing the order of priorities preserves their law. The expected log of the available row mass is therefore \(T(y)\). Add the expected log weight of the permutation to its entropy to obtain
+\begin{equation*}\label{eq:a11}
+\FitDisplay{\log Z\le\sum_i[m_i\log r_i+h(m_i)+T(P_i^{\rm row})-m_i{\rm KL}_i],}\tag{A11}
+\end{equation*}
+where \(h\) is binary entropy, \(P_i^{\rm row}=(p_{ij})_j\), \({\rm KL}_i\) is the Kullback--Leibler divergence of the off-diagonal law \(p_{ij}/m_i\) from \(q_{ij}=V_{ij}u_j/(r_i u_i)\). Indeed these \(q\)'s sum to one, and \(\sum_{i\ne j}p_{ij}\log(u_i/u_j)=0\). Equation \eqref{eq:a11} retains the full KL term of each row.
+The symmetry and convexity of \(T\) follow from the representation \(\int_0^1\mathbb E[S_t\log S_t]\,dt/t\) for \(S_t=\sum_j y_j{\bf1}_{U_j\le t}\), by conditioning on one included index. Thus concentrating entries increases \(T\). This follows directly by writing a transfer toward equality as a convex mixture of the original vector and its transposition. For a row with largest off-diagonal mass \(p\), put \(a=(2p-m)_+\). Its off-diagonal part is majorized by \(((m+a)/2,(m-a)/2,0,\ldots)\). The permutations of this vector are the extreme points of the simplex cut by the upper bound \((m+a)/2\) on each coordinate. Indeed two entries strictly between zero and that upper bound can be perturbed oppositely. Appending the diagonal entry preserves this comparison. For \(a\in[0,m]\), put \(P=(m+a)/2,\ C=(m-a)/2,\ F(z)=z\log z\), with \(F(0)=0\). Evaluation of the six orders in three coordinates yields
+\begin{equation*}\label{eq:a12}
+\FitDisplay{h(m)+T(P_i^{\rm row})\le h(m)/2-K(m,a),\qquad
+ 6K=2[F(m)-F(P)-F(C)]+F(1-m)-F(1-P)-F(1-C).}\tag{A12}
+\end{equation*}
+Each of the two bracketed costs (the second being the last three terms) is nonnegative and increases separately in \(P,C\). For example the partial derivatives in \(P\) are \(\log((P+C)/P)\) and \(\log((1-P)/(1-P-C))\). At fixed \(m\), they decrease as \(a\) increases, by the same derivatives or convexity of \(T\).
+
+The following allocation of KL is important. Keep three quarters of each row's KL in its row. In the remaining quarter use
+\[
+\FitDisplay{m_i{\rm KL}_i=\sum_{j\ne i}D(p_{ij},m_i q_{ij}),\quad
+ D(A,B)=A\log(A/B)-A+B\ge0 .}
+\]
+Assign each summand to its opposite endpoint. In a row with \(a>0\), retain the incoming summand from its unique largest neighbor \(j\). Each summand has been spent at most once. The forward binary KL is at least \(2(\theta-q)^2\), with \(\theta=p/m,\ q=q_{ij}\), since aggregation uses the log-sum inequality, and the second derivative of the binary divergence in its first argument is \(1/[t(1-t)]\ge4\). Since \(q\le1/(r u)\), the forward charge is at least \(\tfrac32m(\theta-1/(ru))_+^2\).
+
+Under the first hypothesis, put \(v_*=\min(1,r)\). Equation \eqref{eq:a10} and \(v\le v_*\) imply
+\begin{equation*}\label{eq:a13}
+\FitDisplay{a\le \min\{m,v_*^2(1-m), v_*^2/(1+3v_*^2)\}.}\tag{A13}
+\end{equation*}
+For \(a>0\), \(v\ge v_0=\sqrt{a/(1-3a)}\) and \(m_j\ge a+2v^2/(1+3v^2)\ge3a\). Since \(q_{ij}\le1\), \(u_j\le U=ru/v_0\). If \(U<1\), set \(X=(\sqrt{1+4U/(1-U)}-1)/2\). Solving \(u(X)=U\) in this way gives
+\[
+\FitDisplay{m_j q_{ji} \ge z=\frac{3a v_0 u}{r(X)U}.}
+\]
+The quarter of the reverse divergence contributes at least \((z-p)_+^2/(8z)\). Indeed \(D(p,z)\ge(z-p)^2/(2z)\) for \(z\ge p\), by integrating the second derivative in \(p\), and \(D(p,z)\) increases with \(z\ge p\). Use zero reverse charge if \(U\ge1\). Diffuse rows (\(a=0\)) only use \eqref{eq:a12}. Under the second hypothesis the forward charge alone suffices for \(a>0\), with \(0\le a\le m\).
+
+The calculation in \refsec{sec:rat} proves, for each of these three cases, that
+\begin{equation*}\label{eq:a14}
+\FitDisplay{m\log r+h(m)/2-K(m,a)-\text{retained charges}\ \le\ g(r).}\tag{A14}
+\end{equation*}
+Summing \eqref{eq:a14} proves the entropy theorem. All charges use only one largest neighbor. In particular no restrictions on the number of incoming neighbors or on the equality of their weights occur in this theorem.
+
+\paragraph{Comparison by deletion.} Suppose nonnegative costs \(J_S\) are supermultiplicative on disjoint sets, \(J_\varnothing=1,\ J_{\{i\}}\ge1\). Assume on every induced subfamily \(\log J_S\ge\sum_i g(r_i(V_S))\). Suppose every pair costs at least \(1+2V_{ij}\), or every pair costs at least \(1+3V_{ij}^2\). Then \(\per V\le J_{[b]}\). In a smallest failing subfamily, remove any isolate using supermultiplicativity and its singleton cost. On every positive edge, the smaller complementary permanent is at most its cost. Thus \(\delta_{ij}<1/J_{\{i,j\}}\), and the corresponding entropy theorem contradicts failure. The argument includes the empty complement when there are two vertices.
+
+Apply this principle with \(D_i=\det A_{ii}>0\), \(V=v\) from \refsec{sec:plane} and \eqref{eq:a8}--\eqref{eq:a9} on all subfamilies. Multiplication by \(\prod_i D_i\) gives \eqref{eq:s3.3} because \(\per |G^-|=(\prod_iD_i)\per v\). If \(D_i=0\), the exterior vector at that vertex vanishes and the signed permanent and its absolute comparison are both zero. The full Gram permanent is nonnegative by \refsec{sec:fock}. The triangle inequality gives the first comparison of \eqref{eq:s3.3}.
+
+\subsection{Rational enclosures for the three row estimates}\label{sec:rat}
+
+This appendix specifies the finite inequalities checked by the accompanying pure-Python verifier. The Gaussian estimates, representation identities and reductions are proved analytically. The script checks the interval covers in this appendix.
+
+For \(0<x\le1/4\), \(D(x)\ge r/2\) by integrating \(t/(1+t)\ge t/(1+x)\). The exponential in \eqref{eq:a5} is at most \(2[t(1+t)]^2\). Thus \(g(r)\ge r^2/(1+r)-4x^5/5>r^2/2\), since \(20/21-(4/5)(1/4)(5/4)^2>1/2\). For \(x\ge32\), \eqref{eq:a6} implies \(\Phi(x)\ge\log x-\gamma_E\), as is also immediate from the alternating series below. Therefore \(g(r)\ge2\log x-2(1+\gamma_E)\ge\log x\ge\tfrac12\log(1+r^2)\). Here \(\gamma_E<2/3,\ \log32>10/3\), and \(x^2\ge1+r(x)^2\) for \(x\ge2\). On both tails maximize \(m\log r+h(m)/2\) to get \(\tfrac12\log(1+r^2)\). All costs in \eqref{eq:a12} and \eqref{eq:a14} are nonnegative.
+
+On \([1/4,32]\) the following outward bounds suffice. Use fixed-point unit \(1/S,\ S=2^{40}\). Range-reduce every logarithm to a power of two and a mantissa in \([1,2]\). For the mantissa sum \(2\sum_{k=0}^{12}z^{2k+1}/(2k+1)\), \(z=(y-1)/(y+1)\), with remainder between zero and \(9z^{27}/(4\cdot27)\). Approximate each operation outwards. For \(n=32768\), \(H_n-\log n-1/n\le\gamma_E\le H_n-\log n\) by integral comparison. From \eqref{eq:a6},
+\[
+\FitDisplay{\Phi(x)=\log x-\gamma_E+\sum_{k\ge1}(-1)^{k-1}(x+1/k)\beta^k/k!.}
+\]
+For the constant in the exponential integral, integration by parts gives \(\lim_{\beta\downarrow0}[\int_\beta^\infty e^{-y}dy/y+\log\beta]=\int_0^\infty e^{-y}\log y\,dy=-\gamma_E\). For the last equality integrate \((1-y/n)^n\log y\) on \([0,n]\), obtaining \(n(\log n-H_{n+1})/(n+1)\) by substitution and a finite geometric sum, then use dominated convergence. Expanding the exponential gives the displayed series. Since \(\beta\le16/5\), the magnitudes decrease after order 20. The partial sums at 20 and 21 give lower and upper bounds. For \(x\ge32\) the terms decrease from the start. The verifier uses \eqref{eq:a5} with these enclosures for \(g\).
+
+Here are the rectangle tests. For a box \(x\in[l,h],m\in[M,N],a\in[A,B]\), decrease \(B\) to at most \(N\). For an edge box also clip it by \eqref{eq:a13} evaluated at \(r(h),M\). Discard if \(B<A\). Bound \(m\log r+h(m)/2\) above by using \(r(h)\) and clamping \(r(h)^2/(1+r(h)^2)\) to \([M,N]\). Subtract \(g(r(l))\) and \(K(M,\min(M,B))\). The second term is a lower bound by the monotonicity after \eqref{eq:a12}. For a nondiffuse box subtract the forward charge with \(m=M,\ \theta\ge(1+A/N)/2,\ q\le1/[r(l)u(l)]\), using zero charge if \(N=0\). In an edge box with \(A>0\) bound \(v_0\) below at \(A\), \(U\) above at \(r(h)u(h)/v_0\), \(z\) below using \(A,v_0,u(l)\) and that upper \(U\), and \(p\) above by \((N+B)/2\). The resulting reverse charge is a lower bound by monotonicity. Early acceptance once an upper bound is nonpositive is legitimate at each step.
+
+The integer grid has denominator \(2^{16}\). The three initial boxes use the \(x\) intervals \([1/4,32],[1/4,32],[3,32]\), respectively, all \(m\in[0,1]\), and \(a\in\{0\},[0,1/4],[0,1]\). Bisect a failing box at the middle grid index of a longest scaled side, comparing its \(x\)-width divided by \(\max(1,l)\), three times the \(m\)-width, and twice the \(a\)-width. The code specifies ties and integer approximations. Each split retains both closed halves. Every leaf is accepted, with 2,392 diffuse leaves, 70,361 edge leaves and 5,859 dense leaves. The third test checks the dense bound without using \eqref{eq:a13} or reverse KL. Consequently \eqref{eq:a14} holds continuously on the asserted domains, including all limits of positive probabilities.
+
+\subsection{Area deletion and three conditional predictions}\label{sec:area-del}
+
+Let \(V,Z,p_{ij},m_i,\delta_{ij}\) be as in \refsec{sec:reveal}. Assume \(\delta_{ij}\le(1+2V_{ij})^{-1}\) on every positive edge. We prove \(\log Z\le\sum_i g(r_i)\). The matrix may be indefinite. An isolated vertex factors out of \(Z\) and has \(g=0\), so we work on the remaining vertices. Define the unmodified excess
+\[
+\FitDisplay{\Delta_i=m_i\log r_i+h(m_i)+T(P_i^{\rm row})-m_i{\rm KL}_i-g(r_i).}
+\]
+Mark \(i\to j\) precisely when \(p_{ij}>m_i/2\). There is at most one mark out of a vertex. In the following, \(i\to j\) is a mark, \(m=m_i,\ h=m_j,\ p=p_{ij},\ v=V_{ij},\ \delta=\delta_{ij}\), and \(\ell=v^2\delta\). Thus \(p-\ell\) is the probability that \(i\) maps to \(j\) without a return. Write
+\[
+\FitDisplay{\lambda_K(q)=-\log(q+(1-q)/K),\qquad
+ {\cal G}(L,X,q)=\tfrac16\sup_{K\ge1}\{L\lambda_K(q)-X\log K\}.}
+\]
+All three arguments are nonnegative and \(0\le q\le1\). The gain is nonnegative, increases in \(L\), and decreases in \(X\) and \(q\). Moreover \({\cal G}(A+X,X,q)\) increases in \(A\) and decreases in \(X\) since \(\lambda_K(q)\le\log K\). For \(L>0\) and \(d=1-X/L>q\), maximization gives \(L D_{\rm bin}(d\|q)/6\). Otherwise the value is zero. Indeed the derivative with respect to \(\log K\) vanishes at \(K=d(1-q)/[q(1-d)]\) if the maximizer is interior. The endpoint cases follow by limits.
+
+\paragraph{Three predictions.} When a row is revealed we start with the predictor of \eqref{eq:a11}, the known row marginals restricted and normalized to available columns. For a mark \(i\to j\), modify the predictor on the following three events. ``Earlier'' always refers to the order in which the rows are revealed. A gain is the log of the modified prediction probability divided by the starting prediction probability for the actual destination. Its expectation is subtracted from \eqref{eq:a11}.
+\begin{enumerate}
+\item At row \(j\), if row \(i\) has already taken column \(j\) and column \(i\) is available, multiply the weight of destination \(i\) by \(K\). On the transposition of \(i,j\), when \(i\) is earlier, the gain is \(f(s)=\log[K(p+s)/(Kp+s)]\), where \(s\) is the available mass outside these two columns. This function is increasing, concave and zero at zero. For example \(f'(s)=(K-1)p/[(p+s)(Kp+s)]\). The maximum possible \(s\) is \(h-p\). For each other column its preimage is distinct from both rows on this transposition. The order \(i<j<\text{preimage}\) occurs with probability \(1/6\). Hence the expected \(s\) times the indicator of \(i<j\) is \((h-p)/6\), conditional on the transposition. The chord from zero to \(h-p\) gives an expected gain of at least \(\lambda_K(p/h)/6\). If \(h=p\) both sides are zero. On a nonreturn with \(i\mapsto j\), there can be a loss only when \(i<j<\pi^{-1}(i)\), of probability \(1/6\) conditional on that permutation. Its size is at most \(\log K\). The unconditional optimized gain is at least \(C_R={\cal G}(\ell,p-\ell,p/h)\).
+\item At row \(i\), if its own column is available, row \(j\) has already moved, and column \(j\) is available, divide the weight of destination \(j\) by \(K\). The available mass before this adjustment is at most one. When any other column is chosen the gain is therefore at least \(\lambda_K(1-p)\). If \(i\) is fixed and \(j\) moves, the event occurs for \(j<i<\pi^{-1}(j)\), of conditional probability \(1/6\). The unconditional probability of the fixed/moved pattern is \(A=1-m-\delta\). The only possible loss occurs on a nonreturn \(i\mapsto j\), for \(j<i<\pi^{-1}(i)\), with conditional probability \(1/6\). Here the gain is at least \(\lambda_K(1-p)-\log K\). This gives \(C_S={\cal G}(A+p-\ell,p-\ell,1-p)\).
+\item At row \(i\), if its own column is available and row \(j\) has already been revealed fixed, multiply the weight of its own destination by \(K\). When both are fixed, its mass is \(1-m\) and the available mass outside \(i,j\) ranges from zero to \(m-p\). The same chord and three-row order calculation gives an expected gain of at least \(\lambda_K((1-m)/(1-p))/6\) conditional on both being fixed. A loss is possible when \(j\) is fixed and \(i\) moves, of probability \(1-h-\delta\), and then only when \(j<i<\pi^{-1}(i)\). Its size is at most \(\log K\). This gives \(C_F={\cal G}(\delta,1-h-\delta,(1-m)/(1-p))\).
+\end{enumerate}
+These predictors are admissible because their actions use the already revealed rows and the available columns. The incoming rule requires the row's own column to have been taken by the revealed source of the mark. At most one incoming mark can therefore issue a prediction at that row. The other two rules require its own column to be free, use its unique outgoing mark, and distinguish a moved neighbor from a fixed neighbor. Thus no reveal receives two modifications. Different events may optimize \(K\) separately. Take a limit of finite \(K\)'s if necessary. Applying the conditional cross-entropy bound exactly as in \eqref{eq:a11}, charge all three gains to the source of each mark, including the return prediction made at its neighbor. This gives
+\begin{equation*}\label{eq:a19}
+\FitDisplay{\log Z-\sum_i g(r_i)\le\sum_i e_i,\qquad
+ e_i=\begin{cases}\Delta_i-C_R-C_S-C_F,&i\text{ marked},\\
+                         \Delta_i,&i\text{ unmarked}.\end{cases}}\tag{A19}
+\end{equation*}
+
+\paragraph{Weighted charge.} We now prove that if \(e_i>0\), the vertex is marked and its neighbor satisfies
+\begin{equation*}\label{eq:a20}
+\FitDisplay{p\,\Delta_j+h\,e_i\le0.}\tag{A20}
+\end{equation*}
+This one inequality treats any number of incoming marks. Indeed \(h,p>0\), so a recipient has \(e_j\le\Delta_j<0\). The arrows from positive vertices to their recipients are disjoint stars. At a given recipient \(\sum_i p_{ij}\le h\) by the symmetry of the marginals. Summing \(e_i\le-(p_{ij}/h)\Delta_j\) over its positive leaves bounds their combined excess, with no equality-of-weights condition. Other nonpositive rows cost nothing. Equations \eqref{eq:a19} and \eqref{eq:a20} prove the theorem.
+
+Here are the inequalities and finite certificate proving \eqref{eq:a20}. They also locate all possible positive sources without restricting \(b\). In a marked row put \(a=2p-m>0\). The constraints \eqref{eq:a10} and the area deletion hypothesis imply
+\begin{equation*}\label{eq:a21}
+\FitDisplay{\begin{aligned}
+ &a\le\min(m,1-m,1/3),\qquad v\ge v_0=a+\sqrt{a(1+a)},\\
+ &d_L=\max\{a,(1-h+a)/2\}\ \le\delta\le\
+ d_H=\min\{1-m,1-h,(1+2v_0)^{-1}\},\\
+ &\ell\ge\ell_L=\max\{a,(1-h+a)v_0^2/(1+v_0^2)\},\\
+ &h\ge a+\min\{1/3,v_0(2-v_0)/(1+2v_0)\},\qquad
+ 2p\le\min(m,h)+d_H .
+\end{aligned}}\tag{A21}
+\end{equation*}
+Indeed \(a\le\ell=v^2\delta\le v^2/(1+2v)\). The inverse gives \(v_0\), and the right side is at most \(1/3\). Also \((1+v^2)\delta\ge1-h+a\). The map \(t\mapsto t^2/(1+t^2)\) is increasing, giving the quoted transposition bound. Combining the same inequality with \(\delta\le(1+2v)^{-1}\) gives \(h\ge a+v(2-v)/(1+2v)\). The derivative of the last fraction has sign \(1-v-v^2\), so its minimum on \([v_0,1]\) is at an endpoint. This proves \eqref{eq:a21}.
+
+For a distinguished neighbor with off-diagonal probability \(p\) in a row of moved mass \(m\), an upper bound \(U\) for the neighbor's balance \(u_j\) gives
+\[
+\FitDisplay{m{\rm KL}_i\ \ge\ 2m\left(p/m-\min(1,U/(r(x)u(x)))\right)_+^2.}
+\]
+This is the full forward binary bound from \refsec{sec:reveal}, using \(v\le1\). No reverse KL is spent in \eqref{eq:a19} or \eqref{eq:a20}. A diffuse row has \(\Delta_i\le0\) by \eqref{eq:a14}. For a marked row \eqref{eq:a14} and the tails of \refsec{sec:rat} likewise give \(\Delta_i\le0\) outside \(1/4<x_i<3\), since the dense estimate there needs only three quarters of the available forward bound. In this compact range \(u_i\le12/13\).
+
+For clarity, define the row upper bound on an \(x\)-interval \(I\) by
+\begin{equation*}\label{eq:a22}
+\FitDisplay{{\cal B}_{I,U}(m,\theta,a)=h_{\rm bin}(m)/2-K(m,a)
+ +\sup_{x\in I}\{m\log r(x)-g(r(x))
+                    -2m(\theta-\min(1,U/(r(x)u(x))))_+^2\}.}\tag{A22}
+\end{equation*}
+At a source use \(\theta=p/m,\ a=2p-m\). At the recipient use \(\theta=p/h\) and the concentration parameter
+\[
+\FitDisplay{a_j=\min(|2p-h|,1-h,1/3,h).}
+\]
+To justify this choice, merging all its other off-diagonal entries gives an upper bound on its \(T\) with parameter \(|2p-h|\). Using its own largest neighbor instead gives parameter at most \(\min(1-h,1/3,h)\) by \eqref{eq:a21}, or zero if diffuse. Equation \eqref{eq:a12} is monotone in that parameter. The KL in \eqref{eq:a22} is still taken along the specified incoming edge.
+
+The first finite check uses \(I=[1/4,3],U=1\). It proves that if the source row bound is positive, then
+\begin{equation*}\label{eq:a23}
+\FitDisplay{1/8\le m\le3/4,\qquad a\ge1/8,\qquad \Delta_i\le p/4.}\tag{A23}
+\end{equation*}
+By \eqref{eq:a21}, \(v_0\ge1/2,\ h\ge11/24\). The latter follows because \(v(2-v)/(1+2v)\ge1/3\) on \([1/2,1]\). From \eqref{eq:a4} \(r_j\ge v\), so \(x_j\ge1\). For \(x_j\ge32\), \refsec{sec:rat} gives
+\(\Delta_j\le-\log x_j+2(1+\gamma_E)<-1/4\). The log and harmonic-sum enclosures certify the strict numerical inequality at 32. Since \(h\le1\), \eqref{eq:a23} implies \eqref{eq:a20} on this tail.
+
+There are two remaining balance ranges. If \(x_j\le4\), then \(u_j\le20/21\), and we bound the source and recipient in \eqref{eq:a22} on \(([1/4,3],20/21)\) and \(([1/4,4],12/13)\), respectively. If \(4\le x_j\le32\), use \(([1/4,3],1)\) and \(([4,32],12/13)\). The shared endpoint is covered twice.
+
+\paragraph{Outward rational bounds.} We give the finite procedure in detail so the continuous inequalities can be reproduced independently. \refsec{sec:rat} provides outward bounds on \(r,u,g,\log\) with denominator \(S=2^{40}\). For each of the four interval-and-cap pairs, partition \(x\) on the grid with denominator 1024. Take coarse intervals of 16 grid steps when the left endpoint is below 5, and 128 steps otherwise. Within a coarse interval take fine steps of one and eight steps, respectively, trimming at the right endpoint. For the common cap \(q\) of a coarse interval, evaluate \(\min(1,U/(r u))\) upwards at its left endpoint and take the ceiling on the grid of denominator \(N=512\). On each fine interval \([y,z]\) the affine function \(m\log r(z)-g(r(y))\) bounds its unpenalized contribution above, by monotonicity. For \(m=k/N,\theta=t/N\), the table stores the maximum of these upper affine values minus \(2m(\theta-q)_+^2\). All logs, products and divisions in an upper estimate use ceilings, with lower bounds where a sign is subtracted.
+
+The upper-envelope implementation is an arithmetic optimization of this maximum. Within one cap, slopes of the fine-interval lines are ordered. For slopes \(s_1<s_2<s_3\) with intercepts \(b_i\), remove the middle line if \((b_1-b_2)(s_3-s_2)\ge(b_2-b_3)(s_2-s_1)\), since it never exceeds both outer lines. Equal slopes keep the greater intercept. Across different caps, the inactive penalties give a suffix maximum. For active penalties, adding \(2m\theta^2\) makes each a line of slope \(4m q\), in increasing order as \(q\) enters. An overtaken line of smaller slope can be discarded for all subsequent \(\theta\). Between adjacent \(m\) grid points, linear interpolation gives an upper bound because the supremum in \eqref{eq:a22} is convex in \(m\) at fixed \(\theta\). Approximate \(\theta\) down to evaluate an upper bound. On an interval \([m_L,m_H]\) take the larger interpolated endpoint, add the maximum of the half entropy there, and subtract \(K(m_L,\min(m_L,a_H))\), where \(a_H\) bounds the concentration parameter. This bounds \eqref{eq:a22} throughout the box.
+
+For \eqref{eq:a23}, start with \([0,1]\times[0,\lceil 2^{14}/3\rceil/2^{14}]\) for \((m,a)\) and apply \eqref{eq:a21} to clip \(a_H\) by \(m_H,1-m_L,1/3\). Discard an empty box. Evaluate \eqref{eq:a22} with \(\theta\ge(1+a_L/m_H)/2\), or use \(1/2\) if \(m_H=0\). Accept if the row upper bound \(B\le0\), or if the two interval inclusions in \eqref{eq:a23} hold and \(8B\le m_L+a_L\). Bisect other boxes on the dyadic grid with denominator \(2^{14}\), comparing the \(m\)-width with twice the clipped \(a\)-width. Both closed children are processed. The cover accepts 958 leaves.
+
+For \eqref{eq:a20} the initial \((m,h,a)\) box is the outward \(2^{-14}\)-grid enclosure of \([1/8,3/4]\times[11/24,1]\times[1/8,1/3]\). Clip \(a_H\) by \(m_H,1/3\). Take \(p_L=(m_L+a_L)/2,\ p_H=\min(m_H,h_H,(m_H+a_H)/2)\), using outward endpoints. Discard inconsistent intervals and any box on which \eqref{eq:a21} is impossible. The bounds \(d_L,d_H,\ell_L\) in the code follow from \eqref{eq:a21} by using \(a_L,h_H,v_0(a_L)\) for a lower bound and \(m_L,h_L,v_0(a_L)\) for the upper bound on \(\delta\). In the lower bound involving the unimodal fraction take the minimum with \(1/3\), including when its argument has been approximated from below. Set \(X_H=(p_H-\ell_L)_+,\ A_L=(1-m_H-d_H)_+\). From the source row upper bound subtract the following three lower gains, clipping displayed upper arguments \(q\) at one.
+\[
+\FitDisplay{{\cal G}(\ell_L,X_H,p_H/h_L),\quad
+ {\cal G}(A_L+X_H,X_H,1-p_L),\quad
+ {\cal G}(d_L,(1-h_L-d_L)_+,(1-m_L)/(1-p_H)).}
+\]
+Take the upper ratio to be one if the denominator vanishes. Validity follows from the monotonicities of \({\cal G}\) proved above. For a lower evaluation of a positive gain, take the floor of \(d=1-X/L\) and the ceiling of \(q\) on the grid of denominator 8192. If the grid values satisfy \(d\le q\) return zero. Otherwise the binary divergence increases in \(d\) and decreases in \(q\), as follows by differentiation. Apply the log bounds of \refsec{sec:rat} and take the floor of the resulting gain, using \(0\log0=0\). Raising a zero proposal to \(1/8192\) is conservative.
+
+Call the resulting upper bound for \(e_i\) \(E\). Accept if \(E\le0\). Otherwise bound \(\Delta_j\) by \(J\) from \eqref{eq:a22}, using \(\theta\ge p_L/h_H\) and
+\[
+\FitDisplay{a_j\le\min\{\max(|2p_L-h_H|,|2p_H-h_L|),\,1/3,\,1-h_L,\,h_H\}.}
+\]
+Accept if \(J\le0\) and \(p_LJ+h_HE\le0\). Each remaining box is bisected on the longest of the \(m\)-width, the \(h\)-width and twice the \(a\)-width, with ties taken in that order. Both children include the midpoint. The two covers accept 17,243 and 929 leaves, respectively. The verifier fails explicitly if a needed split has no interior grid point. This proves \eqref{eq:a20} uniformly, including asymmetric stars, boundary equalities and all graph sizes.
+
+\subsection{Orthogonal pairs}\label{sec:orthogonal}
+
+If the two roots in each packet are orthonormal, put
+\(V_{ij}=|(A_{ij})_{11}(A_{ij})_{22}|+|(A_{ij})_{12}(A_{ij})_{21}|\).
+It has unit diagonal and is at most half the Frobenius square of the block, hence at most one. Cauchy--Schwarz with the second row reversed gives the unit frame. The Gaussian part of the proof of Lemma~\ref{lem:unit} applies at two and gives \(\log P\ge\sum_i g(r_i)\) on every subfamily. The two-packet first contraction is \(\tr M_i M_j\ge2V_{ij}\), since each \(M_i\) is now an orthogonal projection. Apply the linear deletion theorem above. Thus \(\per V\le P\) at every count and all binary subgroup sums are bounded even after taking absolute monomials.
+
+This finishes the proof of \eqref{eq:s3.3} at \(a=2\). In the orthogonal case the nonnegative kernel used here is exactly the quadratic reciprocal kernel of \refsec{sec:quadratic}.
+\section{Split frames and the high-degree transpose pairs}\label{app:frames}
+
+We prove the comparison invoked in Theorem~\ref{thm:full}. The estimates below use columns of equal height. They give a second set of bounds alongside the horizontal and vertical strip calculation of \refsec{sec:damping}. The two calculations have different class maxima and use different deletion estimates. We report each separately.
+\begin{proposition}\label{prop:large}
+For \(6\le n\le19\) either half of every split alternating label satisfies the unit frame. For \(13\le n\le19\) the entrywise maximum of the moving norms of a distinct nonscalar transpose pair, with physical diagonal, has permanent at most \(P\), under the ordinary character input O and the pair bounds below.
+\end{proposition}
+The analytic method in this appendix is adapted from \cite[\S25, Parts 4--7]{PengWu2026Packets}. We use a shorter prefix, a two-subset estimate and a separate enumeration. The only ordinary character input here is O. For the upper-degree pair constants we use precisely
+\begin{equation*}\label{eq:b1}
+\FitDisplay{P_{\{i,j\}}\ge J_n W_{ij}^2,\quad
+ (J_{13},\dots,J_{19})=(37,47,60,76,96,120,152),}\tag{B1}
+\end{equation*}
+from~\cite[\S11, Part 1]{PengWu2026Packets}. We give the rest of the certificate argument to specify exactly how these constants enter.
+
+\subsection{Column heights and reciprocal damping}\label{sec:columns}
+
+Let \(\lambda\vdash n\), \(f=f^\lambda\), and \(m_h\) the number of columns of height \(h\). A valid frame for \(L_\lambda\) has squared constant
+\begin{equation*}\label{eq:b2}
+\FitDisplay{F_\lambda=\frac{n!}{f^2\prod_h(h!)^{m_h}m_h!}\prod_h C_{m_h},}\tag{B2}
+\end{equation*}
+omitting zero multiplicities. Indeed the Specht module occurs in the representation induced by the product of within-column signs, trivial on permutations of equal columns. The column alternation of the defining row tabloid is nonzero and transforms by this character, giving the inclusion by reciprocity. In the induced model a row indexed by a partition of the source into columns has entries, up to signs, products over heights of permanents of the arrays of minors pairing its columns to the target columns. The vector of minors of each source column has norm at most one for unit input rows, by Cauchy--Binet and Hadamard.
+
+Bound the norm of the row after replacing these vectors by their moduli and allowing independent nonnegative unit vectors. At a maximum they can be taken equal within each height. To see this choose a maximizer with largest sum of squared lengths of the group sums and dualize the output against its normalized nonnegative direction. The bilinear equalization proof in \refsec{sec:row} applies to any two vectors of a common height. For a height \(h\) write \(x_{h,T}\) for the common squared coordinates on \(h\)-sets. A row's squared norm is now \(\prod_h (m_h!)^2\) times the sum over target partitions of the products of these coordinates. Give weights \(m_h x_{h,T}\) a single total budget \(\sum m_h\). A maximizing partition sum with fewest positive weights cannot have intersecting positive sets, since no monomial uses both and their combined mass can be moved to the better one. Some full partition is positive, so exactly its sets have positive weight. AM--GM bounds their product by one. Undo scaling, count the input partitions, and divide by \(f^2\). Compression decreases Hilbert--Schmidt norm. This proves \eqref{eq:b2}, also for column normalization by transposing the input.
+
+For a self-transpose diagram, the even permutations act within each alternating half and odd ones exchange the halves. The block for either half is a compression of the full Fourier matrix, so \(4F_\lambda\) suffices. The verifier enumerates partitions by nonincreasing rows and checks \(4F_\lambda\le1\) for every self-transpose diagram in degrees 6--19. At five we use C directly. This establishes the split claim under the ordinary comparison of the actual half.
+
+For distinct nonscalar transpose pairs sort the representative lexicographically above its transpose. The number of boxes below its first row is one, two, or at least three. Use
+\[
+\FitDisplay{q_1=1/3,\qquad q_2=
+ \begin{cases}3/4&n=13,\\2/3&14\le n\le19,\end{cases}
+ \qquad q_3=1.}
+\]
+We show \(L^2\le q W^2\) for the pointwise maximum in each class. It suffices by \refsec{sec:colors} to check the corresponding Hilbert--Schmidt square on each unit-root diagonal. Here \(p_I\) is the product of the factors indexed by the root set \(I\). Write \(P_0=\per G\), \(s=\sum_{i<j}|G_{ij}|^2\). The cut along a uniformly random maximum matching gives \(P_0\ge1+s/n\), since each edge is included with probability at least \(1/n\).
+
+For the point module divide the diagonal Fourier matrix by \(P_0\). Its diagonal is \(d_j=P_{-j}/P_0\). Each entry in column \(j\) off the diagonal has squared modulus at most \(d_j(1-d_j)\). In fact move the factor at \(j\) from \(p_{-i}\) across the inner product with \(p_{-j}\) as a derivative. Its derivative norm squared is \(P_0-P_{-j}\) by normal ordering. Use \(P_{-ij}\le P_{-j}\) and \(|G_{ij}|\le1\). Thus each column costs at most \((n-1)^2/[4(n-2)]\) by maximizing \(d^2+(n-1)d(1-d)\). For the sign twist the complementary determinants have modulus at most one by mixed Gram Cauchy--Schwarz. The total square is at most \((n+2s)/P_0^2\le n\). Divide the respective totals by \((n-1)^2\) to obtain the first price.
+
+At two boxes the representations are \( (n-2,2),(n-2,1,1)\) and their sign twists. They occur in the two-subset and oriented two-subset modules and their twists by Pieri. Dimensions are at least \(f_0=n(n-3)/2\). Put \(b_0=\binom n2,\ d_0=\binom{n-2}2\). In the untwisted models a row has entries, up to signs, of the form
+\[
+\FitDisplay{D(G[I,J])\per G[I^c,J^c],\qquad |I|=|J|=2,}
+\]
+where \(D\) is a permanent or a determinant. Every entry has modulus at most \(P_0\) by Cauchy--Schwarz and the cut. If \(I\cap J=\varnothing\), then
+\[
+\FitDisplay{|\per G[I^c,J^c]|^2
+ \le(P_0-P_I P_{I^c})\,P_{(I\cup J)^c}.}
+\]
+Here \(P_I\) refers to the root subset. Move the two factors of \(I\) in \(p_{J^c}\) across the inner product as \(M_{p_I}^*\) on \(p_{I^c}\), and retain the zeroth and full derivatives in normal ordering. Multiply by \(|D|^2\le P_I P_J\) and use the cut on \(I^c\). Each such entry costs at most \(P_0^2/4\). For the sign twists the complementary determinant is bounded by one. The sum of squares of the remaining two-slot minors or permanents is at most \((n+2s)^2\) by bounding a squared two-term sum by twice the sum of squares and dropping restrictions on ordered edges. Thus squared prices after normalization are at most
+\[
+\FitDisplay{\frac{b_0(b_0-3d_0/4)}{f_0^2},\qquad
+ \frac{4n^2}{f_0^2}}
+\]
+respectively. The code checks both against \(q_2\). For other diagrams use O directly. Combining these bounds with \eqref{eq:b2}, \eqref{eq:r2} and \eqref{eq:b1} gives, for the physical-diagonal problem with \(t_{ij}=L_{ij}/\sqrt{P_iP_j}\) off diagonal and \(t_{ii}=0\),
+\begin{equation*}\label{eq:b3}
+\FitDisplay{t_{ij}^2\le q w_{ij}^2,\quad
+ R_{ij}\ge\max(1+n t_{ij}^2/q,(J_n/q)t_{ij}^2),\quad
+ P_iP_jt_{ij}^2\le F\prod_{y\in X_j}y^*M_i y.}\tag{B3}
+\end{equation*}
+Take \(F\) the larger frame from the pair, then its maximum in the class.
+
+In the twisted two-subset bound we used \((n+2s)/P_0\le2n\), a consequence of \(P_0\ge1+s/n\). The column formula alone gives \(4F_{311}=10/9\) at five, which explains the use of the separate split comparison there.
+
+\subsection{Deletion and small row sums}\label{sec:smallrow}
+
+Suppose a smallest failing list exists. Put \(R=P/\prod P_i,\ Z=\per (I+t)\). Always \(R_S<Z/Z_{-S}\) for nonempty \(S\) by the cut and minimality. Write \(h,z,e\) for upper bounds on the maximum row sum, maximum entry and maximum squared row norm of \(t\). For a row of remaining mass at most \(x\), let \(v\) be \(x\) packed into entries of size \(z\) with one possible remainder. A valid one-vertex deletion ratio bound is
+\begin{equation*}\label{eq:b4}
+\FitDisplay{D(x)=1+\min\left\{\frac{x^2+\min(e,\sum v_j^2)}2,\
+ \frac12\sum_j v_j(v_j+\sqrt{v_j^2+(x-v_j)^2})\right\}.}\tag{B4}
+\end{equation*}
+To prove this, expand both incident arrows. The excess over one is the quadratic form on incident weights of the remaining matrix of unsigned cofactors divided by its permanent. Fix its directed odd polygons of length at least three. On the remaining vertices let \(a_S\) sum perfect-matching products on \(S\) (zero for odd size, one at the empty set). The contribution with no such odd polygons is \(\sum_S a_S^2\), by superposing two matchings. A doubled edge has one realization, and an even polygon has two, corresponding to the two orientations. A nondiagonal cofactor has an additional open path. Each such path has two alternating colorings in \(\sum_S a_S a_{S\triangle\{j,k\}}\), accounting for the factor \(1/2\). A diagonal cofactor requires absence of the marked vertex. Thus for the normalized matching vector the entries are expectations of \((1+Z_j)/2\) on the diagonal and \(X_j X_k/2\) off the diagonal, with \(Z_j\) the absence sign and \(X_j\) the bit flip. Vertices removed by the odd polygons have zero entries and can be padded by absent bits for an upper bound. Average these estimates with the permanent weights of the odd polygons. This gives the first bound.
+
+For the second maximize over all unit vectors. Taking moduli and flipping individual bits permits nonnegative vectors with all \(Z_j\) expectations nonnegative, preserving cross terms in the flips. The two corresponding diagonal coefficients now sum to at least twice the off-diagonal coefficient. Moving mass between two unsaturated weights is a convex quadratic, so one can pack at an endpoint and reoptimize. Fill to \(x\) first, padding by zeros as needed. The operator \(Z_j\) anticommutes with the weighted average of \(X_jX_k\) over \(k\ne j\), a contraction. Squaring a linear combination bounds its norm by the Euclidean norm of its two coefficients. Sum the resulting row estimates to get \eqref{eq:b4}.
+
+If an edge has size at least \(u\), its two-vertex price is at most \(D(h)D(h-u)\), reducing the second energy cap by \(u^2\). Therefore its existence is excluded if the lower pair bound at \(u\) in \eqref{eq:b3} meets this upper bound. One may also cap entries by \(\sqrt e\). This describes \texttt{cap}, so no numerical solution of an implicit equation is assumed.
+
+For the small-row test take \(\rho_i\) as in \refsec{sec:marginal} and \(D_i=\min(n\rho_i,I/n)\) spectrally. It has trace at most one by its rank. Put \(\ell=5/(4n)\). We use the matching sum \(\mathcal M\), including the empty matching. Then
+\begin{equation*}\label{eq:b5}
+\FitDisplay{R^2\ge\mathcal M(2A),\qquad
+ A_{ij}=(1-\ell)\frac n2\tr (\rho_iD_j+\rho_jD_i).}\tag{B5}
+\end{equation*}
+We give the interpolation of~\cite[\S25]{PengWu2026Packets} with the variance term needed here. Replace each normalized polynomial square by \(1-\tr D_i+z^*D_i z\). Against a sum of holomorphic squares this affine factor adds the derivative form with matrix \(D_i\) to the integral without that factor. This follows from Gaussian monomial integration. Normal ordering shows that upgrading to the original square adds at least the derivative form with matrix \(n\rho_i-D_i\). Start all affine matrices at zero and grow them linearly together, then upgrade one slot at a time by linear interpolation in a chosen order. Each factor is the squared norm of a holomorphic vector. Denote the present integral by \(V\), with omissions in subscripts. Always \(V\ge V_{-i}\) by these same positive forms.
+
+When differentiating slot \(i\) with derivative form \(B\ge0\), project the derivative of the other tensor factors perpendicular to one affine slot \(j\) and parallel to the rest. Different \(j\)'s give orthogonal projections. For that slot write \(E\) for its current matrix, \(c=1-\tr E,\ f=c+z^*Ez,\ T=\tr BE,\ C=TE-EBE\ge0\). Subtracting the squared parallel component at \((\sqrt c,\sqrt E z)\) gives the contribution
+\[
+\FitDisplay{V_{-ij}\mathbb E_{-ij}\frac{cT+z^*Cz}{f}\ge
+ \frac{V_{-ij}^2}{V_{-i}}\big(\mathbb E_{-ij}\sqrt{cT+z^*Cz}\big)^2.}
+\]
+The tilted expectation uses all other squared factors. Diagonalize \(C\) and integrate phases. The remaining density is a mixture of products of gamma laws of integer shapes at least one, by monomial expansion. These dominate independent unit exponentials by addition. Thus the expectation is bounded below by the ordinary Gaussian one. For the even real function \(F=\sqrt{cT+z^*Cz}\), \(|\nabla F|^2\le\|C\|\), and Gaussian variance is at most \(\mathbb E|\nabla F|^2/4\). Indeed normalized Hermite products for density proportional to \(e^{-|x|^2}\) have derivative coefficients \(\sqrt{2\nu_i}\) by integration by parts. Only even total degrees occur, and Bessel's inequality on the derivatives gives at least four times the nonconstant squared mass. Completeness follows by expanding the entire Gaussian-weighted Laplace transform of a function orthogonal to polynomials and using Fourier uniqueness. Add a small constant to the radicand and take a limit if needed. As \(\mathbb EF^2\ge(1-\|E\|)T\) and \(\|C\|\le\|E\|T\), the squared expectation is at least \((1-5\|E\|/4)T\).
+
+Differentiate \(V^2\). The two orientations together in the first stage at scale \(u\) yield at least \(4u(1-\ell)\tr D_i D_j\,V_{-ij}^2\). In the upgrade of the earlier endpoint \(i\) there is a further \(2(1-\ell)\tr [(n\rho_i-D_i)D_j]V_{-ij}^2\). Integrate these coefficients as growing edge activities. Induction on the subset size works at every stage, since differentiating the matching sum in one activity leaves the sum on the complementary vertices. The final activity for \(i\) earlier is \(2(1-\ell)n\tr \rho_i D_j\). Average over orders. Disjoint matching edges have independent fair orientations, proving \eqref{eq:b5}. The first stage alone on individual unit roots with \(E=u x_jx_j^*\) and only the \(cT\) term gives derivative of the squared integral at least \(4u(1-u)s\), since \(V_{-ij}\ge1\). Integration yields \(P_0^2\ge1+2s/3\).
+
+For eigenvalues \(\lambda,\mu\) of the two marginals put \(v=\sqrt{\lambda\mu}\). Before the factor \(1-\ell\), the summand in \(A\) is at least \(v\) if both clip and at least \((n^2+1)v^2/2\) if one is unclipped, since \(D(\mu)\ge\mu/n\). Use the convex minorant equal to this quadratic up to \(1/(n^2+1)\) and its tangent thereafter. Pad eigenbasis overlap weights to mass \(n\) with zeros. By \refsec{sec:marginal} their weighted sum of \(v\) is at least \(t_{ij}/\sqrt q\). Jensen and the decreasing ratio of the minorant to \(v^2\) give \(A_{ij}\ge k t_{ij}^2\), where \(y=z/\sqrt q\) and
+\[
+\FitDisplay{k=\frac{1-\ell}q
+ \begin{cases}
+ (n^2+1)/(2n)&(n^2+1)y\le n,\\
+ 1/y-n/(2(n^2+1)y^2)&\text{otherwise}.
+ \end{cases}}
+\]
+One may increase \(q\) to its grid ceiling in this calculation. Let \(E_0=\sum_{i<j}t_{ij}^2\), \(L(u)=\log\mathcal M(2uk t^2)\). For coverage probabilities \(m_i\), \(\sum_i m_i=2uL'\). The probability of joint vacancy is at least \(1-m_i-m_j\), so \(L'\ge2k E_0-4ukeL'\). Integrate from zero to one and use \eqref{eq:b5}. When \(h<1\) this gives the stopping test
+\[
+\FitDisplay{\log R\ge E_0\frac{\log(1+4ke)}{4e},\qquad
+ \log Z\le E_0\sum_{r\ge0}\frac{2h^r}{r+2}.}
+\]
+For the latter drop disjointness of nontrivial cycles by exponentiating the sum of cycle weights, then use \(\tr t^j\le2E_0 h^{j-2}\). The routine \texttt{series} uses a geometric tail from length 30.
+
+\subsection{Products on stars}\label{sec:star}
+
+For a center \(X\) and \(k\ge2\) neighbors set \(m=k+1,\ d=m+1,\ v=\tr M_X^2/n\in[1,n]\). Project all roots to a padded \(n\)-plane containing \(X\), decreasing the physical permanent by contraction of the symmetric tensor. Positive edges ensure nonzero projections. For positive \(S\) on the plane, change variables by \(S^{1/2}\) in the Gaussian integral and integrate the radius. For uniform unit \(\xi\) the resulting expression is the angular mean of
+\(\det S\,(n)_{nm}\prod_y|y^*S^{1/2}\xi|^2/(\xi^*S\xi)^{nd}\).
+The rising factorial is the ratio of the radial gamma integrals. A squared coordinate has beta density \((n-1)(1-t)^{n-2}\) by independent exponentials, with mean logarithm \(-H_{n-1}\) by integrating the geometric sum. Jensen on the log therefore gives
+\[
+\FitDisplay{\log P_{\rm star}\ge \mathcal B+\log\det S+
+ \sum_y\log(y^*Sy)-nd\,\mathbb E\log(\xi^*S\xi),\quad
+ \mathcal B=\log(n)_{nm}-nm H_{n-1}.}
+\]
+Take eigenvalues \(s(x)=\max(1+x,\tau x)\) on eigenvalues \(x\) of \(M_X\), \(\tau\ge3\). The center logs contribute at least \(\sum x\log s(x)\) by log concavity on squared coordinates. The leaves use \(S\ge\tau M_X\) and \eqref{eq:b3}. Use the tangent to log at \(d\) for the subtracted expectation, with mean \(\tr S/n\). This gives
+\[
+\FitDisplay{\begin{aligned}
+ \log R_{\rm star}&\ge 2\sum_{j\le k}\log t_j+A_k,\\
+ A_k&=\mathcal B+n(m-d\log d)+n(k\log\tau-\tau)
+ +\sum_x x H_\tau(x)+(k-1)\log P_X-k\log F,\\
+ H_\tau(x)&=\tau+[(1+x)\log s(x)-s(x)+1]/x.
+ \end{aligned}}
+\]
+The zero eigenvalue contributes zero. Use \(2\log P_X\ge\log(1+n(v-1)/3)\) from \refsec{sec:smallrow} since \(n(v-1)=2s\).
+
+Choose \(b\ge0\), \(a\le\inf_{x>0}(H_\tau(x)+bx)\). The sum is at least \(n(a-bv)\). Below the junction \(H_\tau\ge\tau\). Above it \(H_\tau=(1+1/x)\log(\tau x)+1/x\), and the derivative after adding \(bx\) has the sign of \(x+bx^2-\log(\tau x)\). In each trial this convex function is certified negative at \(1/2\) and positive at 16. Since the junction is at most \(1/2\), only the junction or the larger zero can minimize on this branch. \texttt{tangent} brackets the larger zero and substitutes the left endpoint in increasing factors and the right endpoint in decreasing factors, taking the minimum with \(\tau\). If the lower bracket is uncertain, zero is a valid lower bound. \texttt{stars} divides \(v\) from 1 to 3 into steps \(1/48\) at \(k<8\) and \(1/8\) thereafter, then uses 4, 6 and \(n\). On each closed interval use its lower endpoint for the permanent correction and its upper endpoint for \(-bv\). The two choices of \(\tau\) are \(d\) and \(m+1/v_{\rm high}\) approximated from below, and every tested nonnegative slope must satisfy the sign condition. Take the best lower bound separately in each interval and then the worst across intervals. No angular bonuses are used.
+
+\subsection{Closed interval covers and class maxima}\label{sec:bounds}
+
+For a decreasing list \(t_1,t_2,\dots\) out of a center, each positive prefix of length \(k\ge2\) has log sum at most \(((k+1)\log D(h)-A_k)/2\) by minimality and sequential deletion. Also use \(k\log(e/k)/2\) and the preceding prefix mean times \(k\), with first bound \(\log z\). Up to length nine, test a smaller proposed log bound \(g\). Exceeding it forces removed mass at least \(k\exp(g/k)\) by AM--GM. Deleting the center last thus permits replacing the last price by \(D((h-k\exp(g/k))_+)\). If this gives a bound at most \(g\), keep \(g\). The calculation uses only successful trials.
+
+Take the least concave majorant of these prefix bounds through \(N=60\), including the origin. Its slopes bound the decreasing log entries in weak majorization. Indeed at any threshold the sum of positive parts of excesses is the maximum of the corresponding prefix excesses. Integrate this inequality against the second derivative of \(\exp(px)\) for \(p=1,2\), to bound mass and squared mass by the sums of the exponentials of the slopes times \(p\) in the exponent. Zero entries correspond to minus infinity.
+
+For a tail estimate tilt the Gaussian on the first \(j\) leaves by covariance \(I+jM_X\), of log density cost at most \(jn\). Jensen on the log of the original product and the mean log \(-\gamma\) of a unit exponential give
+\(R_{\rm leaves}\ge(j/e^{1+\gamma})^{nj}\prod_{i\le j}t_i^2/F^j\)
+by \eqref{eq:b3} and \(P_X\ge1\). Hence \(t_j^2\le D(h)F(97/(20j))^n\), since \(e^{1+\gamma}<97/20\) by the log check in the verifier. If the right side at \(N\) is \(T_2\), integration gives remaining mass at most \(2N\sqrt{T_2}/(n-2)\) and remaining squared mass at most \(NT_2/(n-1)\). Integrating the minimum of one and the entry bound starting at zero gives for the actual maximum row sum \(r\)
+\[
+\FitDisplay{r\le\frac{97n}{20(n-2)}[F(1+r^2)]^{1/n}.}
+\]
+The reverse strict inequality at \(32n\) is checked by powers and persists thereafter.
+
+The program covers the remaining range \([0,32n]\) by closed bisection. Start a cell with its upper endpoint \(h\), \(z=\min(h,\sqrt q)\), \(e=hz\). Iterate \eqref{eq:b4} and \eqref{eq:b3} to improve caps, then use either the small-row test or the prefix estimates. A uniform improvement on squared mass can be fed back into the pair cap. If the mass bound is below the lower endpoint the cell is impossible. All other unresolved cells must split, or the verifier raises an error.
+
+Here the unit is \(2^{-36}\). The routine \texttt{ln} is a lower bound using powers of two and mantissas as in \refsec{sec:rat}, retaining odd powers through 31. With downward arithmetic the error of the squared series variable is below two last units, and successive odd powers lose at most the previous error divided by nine plus \(2/3+1\), hence below two units. Each divided term loses fewer than three units, and the scaled series tail is below one. Thus 128 units suffice on a mantissa, also when an upper \(\log2\) is needed for negative binary exponents. Upper logs use reciprocals. For \(v\le0\) the upper exponential uses \((1-v/2^{18})^{-2^{18}}\) with directed bounds and the lower uses \((1+v/2^{18})^{2^{18}}\) approximated from below for \(v>-18\) or zero otherwise. Integer square roots, upper ceilings and lower floors are used throughout. The code never accepts an unresolved interval. The output lists all 21 class maxima and leaf counts. This completes the maximum comparisons needed in \refsec{sec:induction} subject to O and \eqref{eq:b1}.
+
+For precision, enumerate all partitions of \(n\) by choosing each new part from one to the smaller of the last part and the remaining sum, starting with bound \(n\). Transpose by counting heights. Use
+\[
+ f^\lambda=\frac{n!}{\prod_{(i,j)\in\lambda}
+  (\lambda_i-j+\lambda'_j-i+1)}
+\]
+and check \(\sum_\lambda(f^\lambda)^2=n!\). Remove the row and column and take each nonsingleton transpose orbit once. The resulting counts in degrees five through twelve are \(2,4,6,9,13,19,26,36\), totalling \(115\). Table~\ref{tab:split} records the split estimates, and Table~\ref{tab:high} gives all \(885\) distinct nonscalar pairs of degrees thirteen through nineteen in \(21\) classes.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Self-transpose diagrams. Here \(s_n\) counts diagrams and \(F_{\max}\) is the largest squared frame after compression, using \eqref{eq:b2}.}\label{tab:split}
+\begin{tabular}{@{}rrr@{\qquad\qquad}rrr@{}}
+\toprule \(n\)&\(s_n\)&\(F_{\max}\)&\(n\)&\(s_n\)&\(F_{\max}\)\\\midrule
+6 & 1 & \(15/16\) & 13 & 3 & \(1300/14553\)\\
+7 & 1 & \(7/15\) & 14 & 3 & \(182/12375\)\\
+8 & 2 & \(40/63\) & 15 & 4 & \(162000/2403401\)\\
+9 & 2 & \(160/189\) & 16 & 5 & \(375/9152\)\\
+10 & 2 & \(175/2048\) & 17 & 5 & \(4165/73216\)\\
+11 & 2 & \(352/2625\) & 18 & 5 & \(61965/9613604\)\\
+12 & 3 & \(21/704\) & 19 & 6 & \(7626752/143548119\)\\
+\bottomrule\end{tabular}
+\end{table}
+\begin{table}[htbp]
+\centering\small
+\caption{Exact squared frame bounds and numbers of terminal intervals. Class \(k\) is the smaller defect from a row or a column, truncated at three. \(N\) counts pairs. \(F_{\rm col},l_{\rm col}\) use \eqref{eq:b2}--\eqref{eq:b4}. \(F_{\rm str},l_{\rm str}\) use \eqref{eq:g13} with the two supplementary column trials, the damping of \refsec{sec:damping} and the deletion bound \eqref{eq:g9}.}
+\label{tab:high}
+\renewcommand{\arraystretch}{1.80}
+\setlength{\tabcolsep}{5pt}
+\begin{lrbox}{\tabledata}
+\begin{tabular}{@{}rrrcrcr@{}}
+\toprule \(n\)&\(k\)&\(N\)&\(F_{\rm col}\)&\(l_{\rm col}\)&\(F_{\rm str}\)&\(l_{\rm str}\)\\\midrule
+13 & 1 & 1 & \(\dfrac{7132769280000}{2357947691}\) & 17 & \(\dfrac{48173125}{20736}\) & 19\\[5pt]
+ & 2 & 2 & \(\dfrac{44154880}{255879}\) & 15 & \(\dfrac{3160365465600}{30653319983}\) & 15\\[5pt]
+ & 3 & 45 & \(\dfrac{5346000}{218491}\) & 13 & \(\dfrac{2357586}{203125}\) & 13\\
+\midrule
+14 & 1 & 1 & \(\dfrac{25939375}{1872}\) & 17 & \(\dfrac{3212195459235840000}{302875106592253}\) & 19\\[5pt]
+ & 2 & 2 & \(\dfrac{114633792}{171875}\) & 14 & \(\dfrac{56875}{144}\) & 16\\[5pt]
+ & 3 & 62 & \(\dfrac{259875}{3328}\) & 13 & \(\dfrac{1114767360000}{30653319983}\) & 13\\
+\midrule
+15 & 1 & 1 & \(\dfrac{122915642572800000}{1792160394037}\) & 17 & \(\dfrac{724495800600000}{13841287201}\) & 18\\[5pt]
+ & 2 & 2 & \(\dfrac{6657251328000}{2357947691}\) & 17 & \(\dfrac{2974255054848000}{1792160394037}\) & 17\\[5pt]
+ & 3 & 82 & \(\dfrac{16400384}{59049}\) & 14 & \(\dfrac{55055}{432}\) & 14\\
+\midrule
+16 & 1 & 1 & \(\dfrac{103039402752000}{282475249}\) & 23 & \(\dfrac{3294914293006336}{11865234375}\) & 18\\[5pt]
+ & 2 & 2 & \(\dfrac{129696875}{9984}\) & 18 & \(\dfrac{2143478700000}{282475249}\) & 19\\[5pt]
+ & 3 & 109 & \(\dfrac{936175968}{859375}\) & 14 & \(\dfrac{884902330368000}{1792160394037}\) & 13\\
+\midrule
+17 & 1 & 1 & \(\dfrac{109401451134976}{52734375}\) & 20 & \(\dfrac{6930877756193015625}{4398046511104}\) & 21\\[5pt]
+ & 2 & 2 & \(\dfrac{1966650281164800000}{30466726698629}\) & 17 & \(\dfrac{33621574418432}{896484375}\) & 21\\[5pt]
+ & 3 & 142 & \(\dfrac{187235193600000}{40085110747}\) & 14 & \(\dfrac{10062441675000}{4802079233}\) & 16\\
+\midrule
+18 & 1 & 1 & \(\dfrac{3669288223866890625}{292057776128}\) & 24 & \(\dfrac{7879736460553110945792000000}{827240261886336764177}\) & 20\\[5pt]
+ & 2 & 2 & \(\dfrac{97314991488000}{282475249}\) & 18 & \(\dfrac{3422655682070625}{17179869184}\) & 22\\[5pt]
+ & 3 & 186 & \(\dfrac{129696875}{5967}\) & 15 & \(\dfrac{77986137112576}{8068359375}\) & 16\\
+\midrule
+19 & 1 & 1 & \(\dfrac{231041655479180722176000000}{2862423051509815793}\) & 23 & \(\dfrac{17254232771776000000}{282429536481}\) & 20\\[5pt]
+ & 2 & 2 & \(\dfrac{218802902269952}{111328125}\) & 21 & \(\dfrac{61560441098071179264000000}{54386037978686500067}\) & 26\\[5pt]
+ & 3 & 238 & \(\dfrac{3714783864422400000}{34051047486703}\) & 15 & \(\dfrac{15716276091140625}{326417514496}\) & 18\\
+\midrule
+\multicolumn{2}{@{}l}{Total}&885&&359&&374\\
+\bottomrule\end{tabular}
+\end{lrbox}
+\showtabledata
+\end{table}
+In the strip calculation the maximum is taken over all shapes of the class, including self-transposes with the factor four, whether or not they are needed for the pair count. In the column calculation the maximum for a pair uses both members, and the maxima for self-transposes are checked separately. The count \(374\) excludes the additional \(19\) intervals for the duplicated cubic calculation. This completes the proof of Proposition~\ref{prop:large}.
+\FloatBarrier
+
+\section{Exact examples and the scope of verification}\label{app:witness}
+\subsection{Induction, normality and multipliers}
+Even the trivial character of a nonnormal subgroup may lose information under induction. For \(G=S_3,\ H=\langle(12)\rangle\) the roots \(e_1,e_1,e_2\) give the three relabeled values \(2,1,1\) and the induced value \(4/3\).
+
+For a normal example let \(r=(1234),s=(24)\) and \(G=\langle r,s\rangle=D_8\) with blocks \(\{1,3\},\{2,4\}\). In \(H=\langle r\rangle\) take \(\chi_l(r)=i^l\). On the roots
+\[
+ x_1=x_2=(1,0),\qquad x_3=(1,1),\qquad x_4=(1,i)
+\]
+the four monomials in power order are \(4,1+i,1,1-i\). Fourier summation gives \(7,1,3,5\) in character order. The two conjugate characters with \(l=1,3\) induce the same irreducible, of normalized value \(3\). Thus \(5>3\) even for a normal subgroup of index two. Every lift in \(H\) of the packet swap has order four.
+
+The central subgroup \(\langle r^2\rangle\) of \(G\) has quotient \(V_4\). The weight taking \(r^2\) to \(-1\) has no linear extension since \([s,r]=r^2\). The two possible orders of multiplying the lifts of the generators differ by that central element. Their scalar factors therefore differ by a sign. This explains why the inverse multiplier in \eqref{eq:g20} cannot be omitted.
+
+An index also gives no uniform saving on a Gram. On \(I_{10}\) the diagonal \(A_5\) of order \(60\) and \(A_5^2\) of order \(3600\) both give one for every normalized character. This persists on adjoining the block interchange. Moreover on two copies of the Gram \(\left(\begin{smallmatrix}2&1\\1&2\end{smallmatrix}\right)\) the common swap gives an absolute sum of \(4^2+1=17\), whereas the product of the separate sums is \(25\).
+
+\subsection{Cancellation and split characters}
+The example \(3I_3-J_3\) in \refsec{sec:obstructions} gives \(16>12\) already on three singletons. We now examine the loss of cancellation inside packets. We give the Grams before unit normalization. The verifier uses quadratic-field pairs \(r+s u\), \(u^2=-3,\ \overline u=-u\), with rational components allowed for \(\omega=(-1+u)/2\).
+\begin{enumerate}
+\item For \(e_1,e_2\) followed by \(e_1+e_2,e_1-e_2\), the cross block has permanent 0 and determinant \(-2\). The two diagonal permanents and determinants are \(1,4\). The four-root permanent is 12 from \(z_1z_2(z_1^2-z_2^2)\). Thus \(E_{12}\le B_{12}\) is false, the exterior absolute permanent is 8 and the normalized physical ratio is 3 at plane overlap one. This makes the coefficient 2 in \eqref{eq:a9} of Appendix~\ref{app:area} sharp. Appending orthonormal common directions to the two packets keeps the cross failure in every greater degree.
+\item Fix a unit vector \(e\) perpendicular to the plane containing \(v_1=(1,0)\), \(v_2=(1,1)\) and \(v_3=(-1,2)\). For the packets \((e,v_i)\), the determinant Gram is \((v_i^*v_j)\). The triangle product is \(-1\). The signed and absolute permanents are 16 and 20. The physical permanent is \(3!\cdot16\). Thus the absolute step can be strict even on genuine exterior data.
+\item The Hermitian cubic Gram with diagonal 4 and cyclic entries \(1,1,u\) is positive definite by strict diagonal dominance. Its permanent, determinant and trivial cyclic sum are \(84,44,64\). The other two cyclic sums are \(61,67\). This shows why conjugate lines and odd arrows must be handled explicitly. The larger diagonal exceeds one after unit normalization.
+\item Consider the tetrahedral example of~\cite{WuPeng2026LogWreath} in the scaling \(G=3I+uK\), with
+\[
+\FitDisplay{K=\begin{pmatrix}
+ 0&1&1&-1\\-1&0&1&1\\-1&-1&0&-1\\1&-1&1&0
+ \end{pmatrix}.}
+\]
+One has \(G=G^*,\,G^2=6G\), hence \(G\) is PSD of rank two. The permanent, determinant and trivial alternating sum are \(216,0,108\). The two nontrivial lines give \(0,216\), with normalized maximum \(216/3^4=8/3\). To check the sums, partition \(A_4\) into \(V_4,(123)V_4,(132)V_4\). Their monomial sums are \(108,-54+54u,-54-54u\) in some order. The line sums are obtained by multiplying by \(1,\omega,\bar\omega\) or their conjugates. The parent \(22\) has normalized value 108. The example rules out a strict local loss, including a loss inferred solely from the parent. It also obstructs direct reuse of \eqref{eq:s4.3} with this diagonal. On unit roots all four self variances for the unweighted frame equal two. At zero external load take \(s=1\), \(x=(1+\sqrt5)/2<13/8\) and \(y=0\). Even using this exact self bound, \(2g(1)\le 2g(s(13/8))<\log(8/3)\), certified in the verifier. This endpoint only tests the scalar estimate in the limit of zero movement. The packet itself satisfies the comparison.
+\item On \(C=\{000,011,101,110\}\), the all-ones vector defines the trivial weight. The coset \(\{001,110\}\) defines a nontrivial weight with two different support sizes. On the length-four even code the coset \(\{0011,1100\}\) is invariant under swapping the halves although neither word is fixed. Hence a binary weight need not define separate invariant plus and minus sets. The simultaneous swap on two disjoint pairs generates just a diagonal group of order two, illustrating why one cannot assert a direct product of orbit images.
+\end{enumerate}
+For each \(m\ge2\) the exponent \(m/(m-1)\) in \eqref{eq:s6.3} is best possible for arbitrary nonnegative functions. On the even code take all factors to be indicators of zero. The two sides are \(2^{1-m}\) and \(2^{-m/p}\). This yields the claimed obstruction for smaller \(p\).
+
+At five letters take an ordered orthonormal basis and the same basis with two columns interchanged. Then \(G^+\) consists of ones while \(G^-\) has diagonal one and off-diagonal \(-1\). Thus \(B_1\) in \eqref{eq:g17} has eigenvalues \(1,-1\). On an individual arrow, choosing \(u=1,v=i\) shows that \(|(u+v)/2|+|(u-v)/2|\) can exceed \(\max(|u|,|v|)\). This is why the two moving factors in the common-sign estimate matter.
+
+Two further distinctions concern the kernels. The action of \(S_m\), \(m\ge3\), on ordered pairs of distinct letters, grouped by first letter, has trivial packet kernel but stabilizer image \(S_{m-1}\). The translation code \(\{(x,y,z)\in\F_3^3:x+y+z=0\}\) has order nine with full pair projections, excluding a product of diagonal strips. In six positions the two vectors \((1,1,1,0,0,0)\) and \((0,0,0,-1,-1,-1)\) have disjoint supports and agree modulo constants. The spare letter in the cocycle calculation cannot simply be dropped.
+
+\subsection{What the finite checks establish}
+The standalone script \texttt{verify.py} uses integer and rational arithmetic. Its three parts check the following finite assertions.
+\begin{itemize}
+\item The reciprocal estimates include the redistributed matching counts, the angular thresholds and \(900\) cells for the quadratic three-packet calculation, the principal-moment iterations, the rank-one iteration and every cap in Table~\ref{tab:cap}. The separate tests on \(2666\) exact or enclosed inputs include \(2000\) coordinate changes. They are examples only.
+\item The exterior and color checks include \(30\) scalar intervals for the unit frame, \(1771,737,749\) rectangles for the three power means, \(2392,70361,5859\) boxes for the entropy estimates and \(958,17243,929\) for the area estimates. They include the four spectral ranks at degree four and the column calculation in Tables~\ref{tab:split} and~\ref{tab:high}.
+\item The subdirect calculation checks the second set of class bounds, the \(19\) cubic intervals, the \(90\) stored primitive actions with base and order witnesses, cyclic lifts, character examples and finite group identities. Both character calculations test all binary subspaces through length four, with \(18\,264\) filter evaluations in each. The subgroup catalogue relies on the library for completeness.
+\end{itemize}
+The three parts include \(71,89,73\) negative controls respectively. The interval arguments extend the checked inequalities to their stated real domains. The Gaussian identities, representation theory, induction in the number of packets and use of the cited theorems are analytic or algebraic arguments. The script does not prove the cited inputs, the two additional hypotheses, or the remaining signed tests.

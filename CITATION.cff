@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this preprint or its exact-rational verification suite, please cite it as below."
+type: article
+title: "Imprimitive permanental dominance in small block degrees: giant kernels, nontrivial base characters, and nonsplit extensions"
+abstract: >-
+  We prove Lieb's permanental dominance inequality for every irreducible character of a transitive imprimitive group with blocks of size 5, 6, 7, 8, 9, 10, 11, 13, 17, or 19. The number of blocks and the rank of the complex Gram matrix are arbitrary. In all degrees from five through nineteen we treat every primitive local action, including all subdirect kernels with alternating coordinate projections or larger. The decisive case of five letters uses a conditional average over a parity class, replacing the maximum of the permanent and determinant moduli by their power mean of order 3/2. We also prove an absolute determinant comparison for packets of every size at least two, a reciprocal square comparison in every size except possibly two, fractional-power reciprocal packet inequalities down to exponents 49/20, 2, 9/5, 7/4, and 17/10, and bounded-rank, sparse-support, and matching-plus-cap raw reciprocal bounds. We specify two further packet hypotheses sufficient to include block sizes twelve, fourteen, and fifteen, and describe the remaining local actions in sizes sixteen and eighteen as well as exact terminal reductions for block sizes two, three, and four.
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+authors:
+  - family-names: Peng
+    given-names: Qian
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+keywords:
+  - "Lieb's permanental dominance conjecture"
+  - "generalized matrix functions"
+  - "immanants"
+  - "positive semidefinite matrices"
+  - "imprimitive permutation groups"
+  - "wreath products"
+  - "Clifford theory"
+  - "Bargmann-Fock space"
